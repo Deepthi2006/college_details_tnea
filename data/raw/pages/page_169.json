@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 169,
+  "text": "1441 A K T Memorial College of Engineering and Technology, Neelamangalam Village,\nKallakurichi Post & Taluk, Kallakurichi District 606202\nName of the Dr.T.R.CHINNUSAMY Bank A/c No. 775666036\nPrincipal/Dean\nAddress AKT Nagar, Neelamangalam Bank Name INDIAN BANK\nDistance in KM from 3\nDist.HQ\nNearest Railway Station Chinnasalem\nTaluk Kallakurichi\nDistrict Kallakurichi Distance in KM from 18\nNearest Railway Station\nPincode 606202\nMinority Status No\nPhone/Fax 04151 223577\nAutonomous Status No\nEmail-Id aktengg@yahoo.in\nWebsite www.aktmcet.in\nAntiphone 9894469844\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2009 No -\nPermanent or Permanent Permanent\n2 CS 60 2012 No -\nRental (P/R)\n3 EC 60 2009 No -\nType of Both Both\n4 EE 60 2009 No -\nMess(Veg/NV)\n5 ME 120 2009 No -\nMess Bill 4000 4000\nRoom Rent 0 0\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 5610\nCharges\nMax Transport 18320\nCharges\n122",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.T.R.CHINNUSAMY"
+      ],
+      [
+        "Address",
+        "AKT Nagar, Neelamangalam"
+      ],
+      [
+        "Taluk",
+        "Kallakurichi"
+      ],
+      [
+        "District",
+        "Kallakurichi"
+      ],
+      [
+        "Pincode",
+        "606202"
+      ],
+      [
+        "Phone/Fax",
+        "04151 223577"
+      ],
+      [
+        "Email-Id",
+        "aktengg@yahoo.in"
+      ],
+      [
+        "Website",
+        "www.aktmcet.in"
+      ],
+      [
+        "Antiphone",
+        "9894469844"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "775666036"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "3"
+      ],
+      [
+        "Nearest Railway Station",
+        "Chinnasalem"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "18"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4000",
+        "4000"
+      ],
+      [
+        "Room Rent",
+        "0",
+        "0"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5610",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18320",
+        null
+      ]
+    ]
+  ]
+}

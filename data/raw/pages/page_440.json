@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 440,
+  "text": "4937 A R College of Engineering and Technology, Kadayam-Alangulam Road,\nTherikkumadathoor Post, Tirunelveli District 627423\nName of the Dr.S.Arumugom Bank A/c No. 910010023807641\nPrincipal/Dean\nAddress A R Nagar, Kadayam-Alangulam Bank Name Axis Bank\nRoad, Therkumadathur P.O.,\nDistance in KM from 22\nDist.HQ\nNearest Railway Station Kadayam\nTaluk Tenkasi\nDistrict Tenkasi Distance in KM from 2\nNearest Railway Station\nPincode 627423\nMinority Status No\nPhone/Fax 7373033001\nAutonomous Status No\nEmail-Id arcet937@gmail.com\nWebsite www.arcet.org\nAntiphone 7373033002\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2009 No -\nPermanent or Permanent Permanent\n2 CS 60 2009 No -\nRental (P/R)\n3 EC 60 2009 No -\nType of Both Both\n4 ME 60 2009 No -\nMess(Veg/NV)\n5 EE 45 2011 No -\nMess Bill 2500 2500\n6 MC 45 2012 No -\nRoom Rent 1100 1100\nElectricity Charges 150 150\nCaution Deposit 5000\nEstablishment 2000\nCharges\nAdmission Fee 3000\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 15000\nCharges\n393",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.S.Arumugom"
+      ],
+      [
+        "Address",
+        "A R Nagar, Kadayam-Alangulam\nRoad, Therkumadathur P.O.,"
+      ],
+      [
+        "Taluk",
+        "Tenkasi"
+      ],
+      [
+        "District",
+        "Tenkasi"
+      ],
+      [
+        "Pincode",
+        "627423"
+      ],
+      [
+        "Phone/Fax",
+        "7373033001"
+      ],
+      [
+        "Email-Id",
+        "arcet937@gmail.com"
+      ],
+      [
+        "Website",
+        "www.arcet.org"
+      ],
+      [
+        "Antiphone",
+        "7373033002"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "910010023807641"
+      ],
+      [
+        "Bank Name",
+        "Axis Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "22"
+      ],
+      [
+        "Nearest Railway Station",
+        "Kadayam"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "2"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EE",
+        "45",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "MC",
+        "45",
+        "2012",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "1100",
+        "1100"
+      ],
+      [
+        "Electricity Charges",
+        "150",
+        "150"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "3000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "15000",
+        null
+      ]
+    ]
+  ]
+}

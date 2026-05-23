@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 99,
+  "text": "1212 Rajiv Gandhi College of Engineering, Nemili, Sriperumpudur Taluk, Kancheepuram\nDistrict 602105\nName of the Dr. MADHU MANOHARAN Bank A/c No. 3203612110195000\nPrincipal/Dean\nAddress Sriperumbudur Bank Name The Catholic Syrian Bank\nLtd.\nDistance in KM from 35\nDist.HQ\nNearest Railway Station Tiruvallur\nTaluk Sriperumbudur\nDistrict Kanchipuram Distance in KM from 17\nNearest Railway Station\nPincode 602105\nMinority Status Yes\nPhone/Fax 42693949\nAutonomous Status No\nEmail-Id gresrgce@gmail.com\nWebsite www.rgcesri.org\nAntiphone 26194729\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AU 30 2012 No -\nPermanent or Permanent Permanent\n2 BM 60 2002 No -\nRental (P/R)\n3 CS 30 2001 No -\nType of Non-Veg Non-Veg\n4 EC 30 2001 No -\nMess(Veg/NV)\n5 EE 30 2005 No -\nMess Bill 1500 1500\n6 ME 60 2005 No -\nRoom Rent 2750 2750\n7 PE 30 2005 No -\nElectricity Charges 100 100\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 10000\nCharges\nMax Transport 25000\nCharges\n52",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. MADHU MANOHARAN"
+      ],
+      [
+        "Address",
+        "Sriperumbudur"
+      ],
+      [
+        "Taluk",
+        "Sriperumbudur"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "602105"
+      ],
+      [
+        "Phone/Fax",
+        "42693949"
+      ],
+      [
+        "Email-Id",
+        "gresrgce@gmail.com"
+      ],
+      [
+        "Website",
+        "www.rgcesri.org"
+      ],
+      [
+        "Antiphone",
+        "26194729"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "3203612110195000"
+      ],
+      [
+        "Bank Name",
+        "The Catholic Syrian Bank\nLtd."
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "35"
+      ],
+      [
+        "Nearest Railway Station",
+        "Tiruvallur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "17"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AU",
+        "30",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "BM",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "30",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "30",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EE",
+        "30",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "60",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "PE",
+        "30",
+        "2005",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Non-Veg",
+        "Non-Veg"
+      ],
+      [
+        "Mess Bill",
+        "1500",
+        "1500"
+      ],
+      [
+        "Room Rent",
+        "2750",
+        "2750"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "10000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "25000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "physical_page_num": 73,
+  "text": "1127 St. Peters College of Engineering and Technology, College Road, Avadi, Chennai 600\n054\nName of the Dr. C. V. Jayakumar Bank A/c No. 780468796\nPrincipal/Dean\nAddress College Road, Avadi, Chennai - Bank Name Indian Bank\n600054\nDistance in KM from 25\nDist.HQ\nNearest Railway Station Annanur\nTaluk Poonamallee\nDistrict Tiruvallur Distance in KM from 1\nNearest Railway Station\nPincode 600054\nMinority Status No\nPhone/Fax 044-26558091\nAutonomous Status No\nEmail-Id spcet2008@gmail.com\nWebsite www.spcet.ac.in\nAntiphone 9444693784\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 30 2011 No -\nPermanent or Permanent Permanent\n2 AR 40 2012 No -\nRental (P/R)\n3 BT 60 2014 No -\nType of Both Both\n4 CE 30 2010 No -\nMess(Veg/NV)\n5 CH 60 2014 No -\nMess Bill 3400 3400\n6 CS 60 2008 No -\nRoom Rent 2100 2100\n7 EC 60 2008 No -\nElectricity Charges 0 0 8 EE 30 2009 No -\n9 IT 30 2008 No -\nCaution Deposit 0\n10 ME 60 2008 No -\nEstablishment 0\nCharges\nAdmission Fee 250\nTransport Yes\nFacilities(Y/N)\nMin Transport 18500\nCharges\nMax Transport 35000\nCharges\n26",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. C. V. Jayakumar"
+      ],
+      [
+        "Address",
+        "College Road, Avadi, Chennai -\n600054"
+      ],
+      [
+        "Taluk",
+        "Poonamallee"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "600054"
+      ],
+      [
+        "Phone/Fax",
+        "044-26558091"
+      ],
+      [
+        "Email-Id",
+        "spcet2008@gmail.com"
+      ],
+      [
+        "Website",
+        "www.spcet.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9444693784"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "780468796"
+      ],
+      [
+        "Bank Name",
+        "Indian Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "25"
+      ],
+      [
+        "Nearest Railway Station",
+        "Annanur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "1"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "30",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "AR",
+        "40",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "BT",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CE",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "CH",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "EC",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "EE",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "9",
+        "IT",
+        "30",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "10",
+        "ME",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3400",
+        "3400"
+      ],
+      [
+        "Room Rent",
+        "2100",
+        "2100"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "250",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "18500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "35000",
+        null
+      ]
+    ]
+  ]
+}

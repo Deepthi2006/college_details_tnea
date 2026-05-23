@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 321,
+  "text": "2741 P A College of Engineering and Technology (Autonomous), Palladam Road, Pollachi,\nCoimbatore District 642002\nName of the Dr. T. Manigandan Bank A/c No. 10310200000202\nPrincipal/Dean\nAddress Palladam Road, Pollachi Bank Name BANK OF BARODA\nDistance in KM from 45\nDist.HQ\nNearest Railway Station Pollachi\nTaluk Pollachi\nDistrict Coimbatore Distance in KM from 6\nNearest Railway Station\nPincode 642002\nMinority Status No\nPhone/Fax 4259221386\nAutonomous Status Yes\nEmail-Id pacollege@yahoo.com\nWebsite https://www.pacolleges.org\nAntiphone 9486661800\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2014 No -\nPermanent or Permanent Permanent\n2 CS 120 2008 Yes 2023\nRental (P/R)\n3 EC 120 2008 Yes 2023\nType of Veg Veg\n4 EE 60 2008 Yes 2023\nMess(Veg/NV)\n5 ME 60 2009 Yes 2023\nMess Bill 2000 2000\nRoom Rent 900 900\nElectricity Charges 0 0\nCaution Deposit 2000\nEstablishment 7500\nCharges\nAdmission Fee 100\nTransport Yes\nFacilities(Y/N)\nMin Transport 7000\nCharges\nMax Transport 20000\nCharges\n274",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. T. Manigandan"
+      ],
+      [
+        "Address",
+        "Palladam Road, Pollachi"
+      ],
+      [
+        "Taluk",
+        "Pollachi"
+      ],
+      [
+        "District",
+        "Coimbatore"
+      ],
+      [
+        "Pincode",
+        "642002"
+      ],
+      [
+        "Phone/Fax",
+        "4259221386"
+      ],
+      [
+        "Email-Id",
+        "pacollege@yahoo.com"
+      ],
+      [
+        "Website",
+        "https://www.pacolleges.org"
+      ],
+      [
+        "Antiphone",
+        "9486661800"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "10310200000202"
+      ],
+      [
+        "Bank Name",
+        "BANK OF BARODA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "45"
+      ],
+      [
+        "Nearest Railway Station",
+        "Pollachi"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "6"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "120",
+        "2008",
+        "Yes",
+        "2023"
+      ],
+      [
+        "3",
+        "EC",
+        "120",
+        "2008",
+        "Yes",
+        "2023"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2008",
+        "Yes",
+        "2023"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2009",
+        "Yes",
+        "2023"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "2000",
+        "2000"
+      ],
+      [
+        "Room Rent",
+        "900",
+        "900"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "7500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "100",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "7000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "20000",
+        null
+      ]
+    ]
+  ]
+}

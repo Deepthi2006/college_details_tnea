@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 433,
+  "text": "4927 Maria College of Engineering and Technology, Attoor Puliyamoodu Junction,\nThiruvattar Post, Kanyakumari District 629177\nName of the DR. Y. SUJAR., B.E., M.TECH., Ph.D Bank A/c No. 18781450000017\nPrincipal/Dean\nAddress ATTOOR, THIRUVATTAR POST, Bank Name HDFC\nKANYAKUMARI DISTRICT\nDistance in KM from 26\nDist.HQ\nNearest Railway Station KUZHITHURAI\nTaluk THIRUVATTAR\nDistrict Kanyakumari Distance in KM from 4\nNearest Railway Station\nPincode 629177\nMinority Status Yes\nPhone/Fax 9442520352\nAutonomous Status No\nEmail-Id maria.college.of.engineering@gmail.\ncom\nWebsite www.mcet.org\nAntiphone 9842646190\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AU 30 2012 No -\nPermanent or Temporary Temporary\n2 CS 60 2008 No -\nRental (P/R)\n3 CE 60 2009 No -\nType of Non-Veg Non-Veg\n4 EE 30 2008 No -\nMess(Veg/NV)\n5 EC 30 2008 No -\nMess Bill 1750 1750\n6 ME 120 2009 No -\nRoom Rent 400 400\nElectricity Charges 100 100\nCaution Deposit 0\nEstablishment 1000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 4000\nCharges\nMax Transport 14000\nCharges\n386",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR. Y. SUJAR., B.E., M.TECH., Ph.D"
+      ],
+      [
+        "Address",
+        "ATTOOR, THIRUVATTAR POST,\nKANYAKUMARI DISTRICT"
+      ],
+      [
+        "Taluk",
+        "THIRUVATTAR"
+      ],
+      [
+        "District",
+        "Kanyakumari"
+      ],
+      [
+        "Pincode",
+        "629177"
+      ],
+      [
+        "Phone/Fax",
+        "9442520352"
+      ],
+      [
+        "Email-Id",
+        "maria.college.of.engineering@gmail.\ncom"
+      ],
+      [
+        "Website",
+        "www.mcet.org"
+      ],
+      [
+        "Antiphone",
+        "9842646190"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "18781450000017"
+      ],
+      [
+        "Bank Name",
+        "HDFC"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "26"
+      ],
+      [
+        "Nearest Railway Station",
+        "KUZHITHURAI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "4"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AU",
+        "30",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "30",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "120",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Temporary",
+        "Temporary"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Non-Veg",
+        "Non-Veg"
+      ],
+      [
+        "Mess Bill",
+        "1750",
+        "1750"
+      ],
+      [
+        "Room Rent",
+        "400",
+        "400"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "4000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "14000",
+        null
+      ]
+    ]
+  ]
+}

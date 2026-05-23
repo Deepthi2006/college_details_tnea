@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 394,
+  "text": "3829 M.A.M. College of Engineering and Technology, Trichy-Chennai Trunk Road,\nSiruganur, Tiruchirappalli District 621105\nName of the Dr. M A MALUK MOHAMED, Bank A/c No. 620401070229\nPrincipal/Dean M.E.,Ph.D.,\nAddress Trichy - Chennai Trunk Road, Bank Name ICICI Bank\nSiruganur, Tiruchirappalli.\nDistance in KM from 25\nDist.HQ\nNearest Railway Station Srirangam\nTaluk Manachanallur\nDistrict Tiruchirappalli Distance in KM from 15\nNearest Railway Station\nPincode 621105\nMinority Status Yes\nPhone/Fax 8754049223\nAutonomous Status No\nEmail-Id principal@mamcet.com\nWebsite www.mamcet.com\nAntiphone 9952681358\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C r e h t e h\nB\nW\nN d\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2010 No -\nPermanent or Permanent Permanent\n2 CS 60 2008 No -\nRental (P/R)\n3 EC 60 2008 No -\nType of Both Both\n4 ME 120 2009 No -\nMess(Veg/NV)\n5 IT 60 2008 No -\nMess Bill 2400 2400\n6 EE 60 2008 No -\nRoom Rent 1150 1150\nElectricity Charges 500 500\nCaution Deposit 0\nEstablishment 1000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 18000\nCharges\n347",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. M A MALUK MOHAMED,\nM.E.,Ph.D.,"
+      ],
+      [
+        "Address",
+        "Trichy - Chennai Trunk Road,\nSiruganur, Tiruchirappalli."
+      ],
+      [
+        "Taluk",
+        "Manachanallur"
+      ],
+      [
+        "District",
+        "Tiruchirappalli"
+      ],
+      [
+        "Pincode",
+        "621105"
+      ],
+      [
+        "Phone/Fax",
+        "8754049223"
+      ],
+      [
+        "Email-Id",
+        "principal@mamcet.com"
+      ],
+      [
+        "Website",
+        "www.mamcet.com"
+      ],
+      [
+        "Antiphone",
+        "9952681358"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "620401070229"
+      ],
+      [
+        "Bank Name",
+        "ICICI Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "25"
+      ],
+      [
+        "Nearest Railway Station",
+        "Srirangam"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "15"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "120",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "IT",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "EE",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2400",
+        "2400"
+      ],
+      [
+        "Room Rent",
+        "1150",
+        "1150"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

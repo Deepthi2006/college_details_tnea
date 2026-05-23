@@ -1,0 +1,164 @@
+{
+  "physical_page_num": 42,
+  "text": "Tagore Engineering College, Rathnamangalam, Vandalur Post,\n419 1420 107\nChennai 600048\nTagore Institute of Engineering and Technology, Deviyakurichi,\n420 2646 224\nAttur Taluk, Salem District 636112\nTamilnadu College of Engineering, Karumathampatti Post,\n421 2721 256\nCoimbatore District 641659\nTamilnadu School of Architecture, Karumathampatti Post,\n422 2728 Coimbatore District 641659 262\nThamirabharani Engineering College, Chathirampudukulam\n423 4669 371\nVillage, Thatchanallur, Tirunelveli District 625358\n424 1319 Thangavelu Engineering College, Karappakkam, Chennai 600097 85\nThanthai Periyar Government Institute of Technology, Bagayam,\n425 1516 140\nVellore District 632002\nThe Kavery Engineering College, M Kalipatti Post, Mecheri, Salem\n426 2625 208\nDistrict 634456\nTheni Kammavar Sangam College of Technology, Theni Main\n427 5988 475\nRoad, Koduvillarpatti Post, Theni District 625534\nThiagarajar College of Engineering\n428 5008 438\n(Autonomous),Tirupparankundram, Madurai District 625015\nThirumalai Engineering College, Kilambi, Kancheepuram District\n429 1517 141\n631551\nThiruvalluvar College of Engineering and Technology, Vandavasi,\n430 1518 142\nThiruvannamalai District 604505\nTrichy Engineering College, Konalai, Tiruchirappalli District\n431 3820 341\n621132\nUdaya School of Engineering, Ammandivilai Post, Kanyakumari\n432 4978 423\nDistrict 629204\nUltra College of Engineering and Technology, Kodikulam, 1 Bit\n433 5942 473\nVillage, Madurai-Chennai Highway, Madurai District 625104\nUnited Institute of Technology, Gadalore Village,\n434 2761 287\nPerianaickenpalayam, Coimbatore District 641020\nUniversal College of Engineering and Technology, Anbagam\n435 4675 375\nCampus, Radhapuram Road, Vallioor, Tirunelveli District 627117\nUniversity College of Engineering, Ariyalur, Kathankudikadu\n436 3016 299\nVillage, Thelur Post, Ariyalur District 621704\nUniversity College of Engineering, Arni, Arni to Devikapuram\n437 1015 8\nRoad, Thatchur, Arni, Thiruvannamalai District 632326\nUniversity College of Engineering, Dindigul, Mangarai Pirivu,\n438 5022 443\nReddiyarchathiram, Dindigul District 624622\nUniversity College of Engineering, Kancheepuram, Ponnerikarai\n439 1026 Campus, NH4, Chennai-Bangalore Highway, Karaipettai Village & 9\nPost, Kancheepuram District 631552\nUniversity College of Engineering, Nagercoil, Nagercoil Industrial\n440 4023 369\nEstate, Konam, Kanyakumari District 629004\nUniversity College of Engineering, Panruti, Chennai-\n441 3019 Kumbakonam Highway, Panikkankuppam, Panruti, Cuddalore 301\nDistrict 607106\nUniversity College of Engineering, Pattukkottai, ECR Road,\n442 3021 302\nRajamadam, Pattukkottai Taluk, Thanjavur District 614701\nUniversity College of Engineering, Ramanathapuram, Pullangudi,\n443 5017 442\nRamanathapuram District 623513\nUniversity College of Engineering, Thirukkuvalai, Nagappattinam\n444 3018 300\nDistrict 610204\nxli",
+  "tables": [
+    [
+      [
+        "419",
+        "1420",
+        "Tagore Engineering College, Rathnamangalam, Vandalur Post,\nChennai 600048",
+        "107"
+      ],
+      [
+        "420",
+        "2646",
+        "Tagore Institute of Engineering and Technology, Deviyakurichi,\nAttur Taluk, Salem District 636112",
+        "224"
+      ],
+      [
+        "421",
+        "2721",
+        "Tamilnadu College of Engineering, Karumathampatti Post,\nCoimbatore District 641659",
+        "256"
+      ],
+      [
+        "422",
+        "2728",
+        "Tamilnadu School of Architecture, Karumathampatti Post,\nCoimbatore District 641659",
+        "262"
+      ],
+      [
+        "423",
+        "4669",
+        "Thamirabharani Engineering College, Chathirampudukulam\nVillage, Thatchanallur, Tirunelveli District 625358",
+        "371"
+      ],
+      [
+        "424",
+        "1319",
+        "Thangavelu Engineering College, Karappakkam, Chennai 600097",
+        "85"
+      ],
+      [
+        "425",
+        "1516",
+        "Thanthai Periyar Government Institute of Technology, Bagayam,\nVellore District 632002",
+        "140"
+      ],
+      [
+        "426",
+        "2625",
+        "The Kavery Engineering College, M Kalipatti Post, Mecheri, Salem\nDistrict 634456",
+        "208"
+      ],
+      [
+        "427",
+        "5988",
+        "Theni Kammavar Sangam College of Technology, Theni Main\nRoad, Koduvillarpatti Post, Theni District 625534",
+        "475"
+      ],
+      [
+        "428",
+        "5008",
+        "Thiagarajar College of Engineering\n(Autonomous),Tirupparankundram, Madurai District 625015",
+        "438"
+      ],
+      [
+        "429",
+        "1517",
+        "Thirumalai Engineering College, Kilambi, Kancheepuram District\n631551",
+        "141"
+      ],
+      [
+        "430",
+        "1518",
+        "Thiruvalluvar College of Engineering and Technology, Vandavasi,\nThiruvannamalai District 604505",
+        "142"
+      ],
+      [
+        "431",
+        "3820",
+        "Trichy Engineering College, Konalai, Tiruchirappalli District\n621132",
+        "341"
+      ],
+      [
+        "432",
+        "4978",
+        "Udaya School of Engineering, Ammandivilai Post, Kanyakumari\nDistrict 629204",
+        "423"
+      ],
+      [
+        "433",
+        "5942",
+        "Ultra College of Engineering and Technology, Kodikulam, 1 Bit\nVillage, Madurai-Chennai Highway, Madurai District 625104",
+        "473"
+      ],
+      [
+        "434",
+        "2761",
+        "United Institute of Technology, Gadalore Village,\nPerianaickenpalayam, Coimbatore District 641020",
+        "287"
+      ],
+      [
+        "435",
+        "4675",
+        "Universal College of Engineering and Technology, Anbagam\nCampus, Radhapuram Road, Vallioor, Tirunelveli District 627117",
+        "375"
+      ],
+      [
+        "436",
+        "3016",
+        "University College of Engineering, Ariyalur, Kathankudikadu\nVillage, Thelur Post, Ariyalur District 621704",
+        "299"
+      ],
+      [
+        "437",
+        "1015",
+        "University College of Engineering, Arni, Arni to Devikapuram\nRoad, Thatchur, Arni, Thiruvannamalai District 632326",
+        "8"
+      ],
+      [
+        "438",
+        "5022",
+        "University College of Engineering, Dindigul, Mangarai Pirivu,\nReddiyarchathiram, Dindigul District 624622",
+        "443"
+      ],
+      [
+        "439",
+        "1026",
+        "University College of Engineering, Kancheepuram, Ponnerikarai\nCampus, NH4, Chennai-Bangalore Highway, Karaipettai Village &\nPost, Kancheepuram District 631552",
+        "9"
+      ],
+      [
+        "440",
+        "4023",
+        "University College of Engineering, Nagercoil, Nagercoil Industrial\nEstate, Konam, Kanyakumari District 629004",
+        "369"
+      ],
+      [
+        "441",
+        "3019",
+        "University College of Engineering, Panruti, Chennai-\nKumbakonam Highway, Panikkankuppam, Panruti, Cuddalore\nDistrict 607106",
+        "301"
+      ],
+      [
+        "442",
+        "3021",
+        "University College of Engineering, Pattukkottai, ECR Road,\nRajamadam, Pattukkottai Taluk, Thanjavur District 614701",
+        "302"
+      ],
+      [
+        "443",
+        "5017",
+        "University College of Engineering, Ramanathapuram, Pullangudi,\nRamanathapuram District 623513",
+        "442"
+      ],
+      [
+        "444",
+        "3018",
+        "University College of Engineering, Thirukkuvalai, Nagappattinam\nDistrict 610204",
+        "300"
+      ]
+    ]
+  ]
+}

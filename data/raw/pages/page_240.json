@@ -1,0 +1,223 @@
+{
+  "physical_page_num": 240,
+  "text": "2608 M Kumarasamy College of Engineering (Autonomous), Thalavapalayam, Karur District\n639113\nName of the Dr.N.Ramesh Babu Bank A/c No. 123010100164436\nPrincipal/Dean\nAddress Thalavapalayam,Punjai Bank Name Axis Bank\nThottakkurichi,Karur.\nDistance in KM from 12\nDist.HQ\nNearest Railway Station Karur\nTaluk Velayuthampalayam\nDistrict Karur Distance in KM from 12\nNearest Railway Station\nPincode 639113\nMinority Status No\nPhone/Fax 04324272155/270755 Fax\n04324272457 Autonomous Status Yes\nEmail-Id principal@mkce.ac.in\nWebsite www.mkce.ac.in\nAntiphone 9842565377\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2009 No -\nPermanent or Permanent Permanent\n2 EC 240 2000 No -\nRental (P/R)\n3 EE 120 2001 No -\nType of Both Both\n4 IT 120 2001 No -\nMess(Veg/NV)\n5 ME 120 2000 No -\nMess Bill 3000 3000\n6 CB 60 2020 No -\nRoom Rent 1750 1750\n7 AD 60 2020 No -\nElectricity Charges 250 250 8 AL 60 2021 No -\n9 CS 120 2000 Yes 2022\nCaution Deposit 5000\nEstablishment\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 7000\nCharges\nMax Transport 18000\nCharges\n193",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.N.Ramesh Babu"
+      ],
+      [
+        "Address",
+        "Thalavapalayam,Punjai\nThottakkurichi,Karur."
+      ],
+      [
+        "Taluk",
+        "Velayuthampalayam"
+      ],
+      [
+        "District",
+        "Karur"
+      ],
+      [
+        "Pincode",
+        "639113"
+      ],
+      [
+        "Phone/Fax",
+        "04324272155/270755 Fax\n04324272457"
+      ],
+      [
+        "Email-Id",
+        "principal@mkce.ac.in"
+      ],
+      [
+        "Website",
+        "www.mkce.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9842565377"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "123010100164436"
+      ],
+      [
+        "Bank Name",
+        "Axis Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "12"
+      ],
+      [
+        "Nearest Railway Station",
+        "Karur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "12"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "240",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "IT",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CB",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "AD",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "AL",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ],
+      [
+        "9",
+        "CS",
+        "120",
+        "2000",
+        "Yes",
+        "2022"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1750",
+        "1750"
+      ],
+      [
+        "Electricity Charges",
+        "250",
+        "250"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "7000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

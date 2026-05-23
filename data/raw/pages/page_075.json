@@ -1,0 +1,175 @@
+{
+  "physical_page_num": 75,
+  "text": "1129 Jaya School of Architecture, Poonamallee Bypass, Poonamallee, Thiruvallur District\n600056\nName of the Ganesh Babu.S Bank A/c No.\nPrincipal/Dean\nAddress JAYA SCHOOL OF ARCHITECTURE, Bank Name\nPOONAMALLE BY-PASS ROAD,\nPOONAMALLE, CHENNAI-56 Distance in KM from\nDist.HQ\nNearest Railway Station\nTaluk THIRUVALLUR\nDistrict Tiruvallur Distance in KM from\nNearest Railway Station\nPincode 600056\nMinority Status\nPhone/Fax 9841026779\nAutonomous Status\nEmail-Id jayaarchitecture@gmail.com\nWebsite www.jayaarchitecture.com\nAntiphone 9940741018\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s Boys Girls o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C r e h t e h\nB\nW\nNd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\nPermanent or\n1\n2\nRental (P/R)\n3\nType of\nMess(Veg/NV)\nMess Bill\nRoom Rent\nElectricity Charges\nCaution Deposit\nEstablishment\nCharges\nAdmission Fee\nTransport\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n28",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Ganesh Babu.S"
+      ],
+      [
+        "Address",
+        "JAYA SCHOOL OF ARCHITECTURE,\nPOONAMALLE BY-PASS ROAD,\nPOONAMALLE, CHENNAI-56"
+      ],
+      [
+        "Taluk",
+        "THIRUVALLUR"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "600056"
+      ],
+      [
+        "Phone/Fax",
+        "9841026779"
+      ],
+      [
+        "Email-Id",
+        "jayaarchitecture@gmail.com"
+      ],
+      [
+        "Website",
+        "www.jayaarchitecture.com"
+      ],
+      [
+        "Antiphone",
+        "9940741018"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        ""
+      ],
+      [
+        "Bank Name",
+        ""
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        ""
+      ],
+      [
+        "Nearest Railway Station",
+        ""
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        ""
+      ],
+      [
+        "Minority Status",
+        ""
+      ],
+      [
+        "Autonomous Status",
+        ""
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "2",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "3",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "",
+        ""
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "",
+        ""
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "",
+        ""
+      ],
+      [
+        "Mess Bill",
+        "",
+        ""
+      ],
+      [
+        "Room Rent",
+        "",
+        ""
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

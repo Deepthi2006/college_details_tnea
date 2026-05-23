@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 167,
+  "text": "1437 Rrase College of Engineering, Padappai, Chennai 601301\nName of the RANGANATH MUTHU Bank A/c No. 812360000000106\nPrincipal/Dean\nAddress VANCHUVANCHERRY,SH 48 Bank Name LAKSHMI VILAS BANK\nVADALUR - ORAGADAM\nHIGHWAY,PADAPPAI Distance in KM from 35\nDist.HQ\nNearest Railway Station VANDALUR\nTaluk SRIPERUMADUR\nDistrict Kanchipuram Distance in KM from 8\nNearest Railway Station\nPincode 601301\nMinority Status No\nPhone/Fax 044-22210203\nAutonomous Status No\nEmail-Id rrasecoe@gmail.com\nWebsite www.rrase.com\nAntiphone 9788042545\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 30 2010 No -\nPermanent or Permanent Permanent\n2 CS 60 2008 No -\nRental (P/R)\n3 EC 60 2008 No -\nType of Both Both\n4 EE 30 2008 No -\nMess(Veg/NV)\n5 ME 60 2010 No -\nMess Bill 2500 2400\n6 IT 60 2008 No -\nRoom Rent 500 500\nElectricity Charges 50 50\nCaution Deposit 5000\nEstablishment 2900\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 20000\nCharges\n120",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "RANGANATH MUTHU"
+      ],
+      [
+        "Address",
+        "VANCHUVANCHERRY,SH 48\nVADALUR - ORAGADAM\nHIGHWAY,PADAPPAI"
+      ],
+      [
+        "Taluk",
+        "SRIPERUMADUR"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "601301"
+      ],
+      [
+        "Phone/Fax",
+        "044-22210203"
+      ],
+      [
+        "Email-Id",
+        "rrasecoe@gmail.com"
+      ],
+      [
+        "Website",
+        "www.rrase.com"
+      ],
+      [
+        "Antiphone",
+        "9788042545"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "812360000000106"
+      ],
+      [
+        "Bank Name",
+        "LAKSHMI VILAS BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "35"
+      ],
+      [
+        "Nearest Railway Station",
+        "VANDALUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "8"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2400"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "50",
+        "50"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2900",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "20000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 508,
+  "text": "5902 Bharath Niketan Engineering College, Thimmarasanaickanoor, Aundipatti, Theni\nDistrict 625536\nName of the Dr P V ARUL KUMAR Bank A/c No. 1193115000006260\nPrincipal/Dean\nAddress BHARATH NIKETAN ENGINEERING Bank Name KARUR VYSYA BANK,\nCOLLEGE, SRI GOWRI NAGAR, THENI\nMadurai - Cochin National Highway, Distance in KM from 20\nAundipatti Dist.HQ\nNearest Railway Station Aundipatti\nTaluk Aundipatti\nDistrict Theni Distance in KM from 7\nNearest Railway Station\nPincode 625536\nMinority Status No\nPhone/Fax 04546-242970\nAutonomous Status No\nEmail-Id bnecadmin@gmail.com\nWebsite www.bnec.ac.in\nAntiphone 9003750504\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2012 No -\nPermanent or Permanent Permanent\n2 CS 60 1998 No -\nRental (P/R)\n3 EC 60 1998 No -\nType of Veg Veg\n4 EE 60 2007 No -\nMess(Veg/NV)\n5 ME 120 1998 No -\nMess Bill 2500 2500\n6 IT 30 2007 No -\nRoom Rent 1500 1500\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 5000\nCharges\nMax Transport 21000\nCharges\n461",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr P V ARUL KUMAR"
+      ],
+      [
+        "Address",
+        "BHARATH NIKETAN ENGINEERING\nCOLLEGE, SRI GOWRI NAGAR,\nMadurai - Cochin National Highway,\nAundipatti"
+      ],
+      [
+        "Taluk",
+        "Aundipatti"
+      ],
+      [
+        "District",
+        "Theni"
+      ],
+      [
+        "Pincode",
+        "625536"
+      ],
+      [
+        "Phone/Fax",
+        "04546-242970"
+      ],
+      [
+        "Email-Id",
+        "bnecadmin@gmail.com"
+      ],
+      [
+        "Website",
+        "www.bnec.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9003750504"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1193115000006260"
+      ],
+      [
+        "Bank Name",
+        "KARUR VYSYA BANK,\nTHENI"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "Aundipatti"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "30",
+        "2007",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "1500",
+        "1500"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "21000",
+        null
+      ]
+    ]
+  ]
+}

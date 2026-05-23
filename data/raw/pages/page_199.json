@@ -1,0 +1,183 @@
+{
+  "physical_page_num": 199,
+  "text": "1605 Idhaya Engineering College for Women, Chinnasalem, Kallakurichi District 606201\nName of the DR R GURUMANI Bank A/c No. 530319761\nPrincipal/Dean\nAddress IDHAYA ENGG. COLLEGE FOR Bank Name INDIAN BANK,\nWOMEN, CHINNASALEM, CHINNASALEM\nKALLAKURICHI DISTRICT - 606201 Distance in KM from 15\nDist.HQ\nNearest Railway Station CHINNASALEM\nTaluk CHINNASALEM\nDistrict Kallakurichi Distance in KM from 4\nNearest Railway Station\nPincode 606201\nMinority Status Yes\nPhone/Fax 4151258325\nAutonomous Status No\nEmail-Id idhaya@iecw.edu.in\nWebsite www.iecw.edu.in\nAntiphone 9843808020\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B N o o y s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\nPermanent or Permanent\n1 CS 60 2001 No -\n2 EE 60 2012 No -\nRental (P/R)\n3 EC 60 2001 No -\nType of Both\n4 IT 60 2001 No -\nMess(Veg/NV)\nMess Bill 2500\nRoom Rent 750\nElectricity Charges 250\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 200\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 26000\nCharges\n152",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR R GURUMANI"
+      ],
+      [
+        "Address",
+        "IDHAYA ENGG. COLLEGE FOR\nWOMEN, CHINNASALEM,\nKALLAKURICHI DISTRICT - 606201"
+      ],
+      [
+        "Taluk",
+        "CHINNASALEM"
+      ],
+      [
+        "District",
+        "Kallakurichi"
+      ],
+      [
+        "Pincode",
+        "606201"
+      ],
+      [
+        "Phone/Fax",
+        "4151258325"
+      ],
+      [
+        "Email-Id",
+        "idhaya@iecw.edu.in"
+      ],
+      [
+        "Website",
+        "www.iecw.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9843808020"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "530319761"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK,\nCHINNASALEM"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "15"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHINNASALEM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "4"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "IT",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "No",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "",
+        "750"
+      ],
+      [
+        "Electricity Charges",
+        "",
+        "250"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "200",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "26000",
+        null
+      ]
+    ]
+  ]
+}

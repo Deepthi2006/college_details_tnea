@@ -1,0 +1,183 @@
+{
+  "physical_page_num": 56,
+  "text": "1026 University College of Engineering, Kancheepuram, Ponnerikarai Campus, NH4,\nChennai-Bangalore Highway, Karaipettai Village & Post, Kancheepuram District\n631552\nName of the P. SAKTHIVEL Bank A/c No. 2916101008115\nPrincipal/Dean\nAddress NH4, Chennai to Bangalore Highway, Bank Name Canara Bank\nPonnerikkarai, Karaipettai (Village\nand Post ) Distance in KM from 7\nDist.HQ\nNearest Railway Station Kanchipuram\nTaluk Kanchipuram\nDistrict Kanchipuram Distance in KM from 3\nNearest Railway Station\nPincode 631552\nMinority Status No\nPhone/Fax 044-27277220\nAutonomous Status No\nEmail-Id ucekdean@gmail.com\nWebsite http://www.aucek.in/\nAntiphone 27277240\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 ME 60 2010 No -\nPermanent or Permanent Permanent\n2 CS 60 2010 No -\nRental (P/R)\n3 EE 60 2010 No -\nType of Both Both\n4 EC 60 2010 No -\nMess(Veg/NV)\nMess Bill 3500 3500\nRoom Rent 50 50\nElectricity Charges 50 50\nCaution Deposit 5000\nEstablishment 15000\nCharges\nAdmission Fee 500\nTransport No\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n9",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "P. SAKTHIVEL"
+      ],
+      [
+        "Address",
+        "NH4, Chennai to Bangalore Highway,\nPonnerikkarai, Karaipettai (Village\nand Post )"
+      ],
+      [
+        "Taluk",
+        "Kanchipuram"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "631552"
+      ],
+      [
+        "Phone/Fax",
+        "044-27277220"
+      ],
+      [
+        "Email-Id",
+        "ucekdean@gmail.com"
+      ],
+      [
+        "Website",
+        "http://www.aucek.in/"
+      ],
+      [
+        "Antiphone",
+        "27277240"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "2916101008115"
+      ],
+      [
+        "Bank Name",
+        "Canara Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "7"
+      ],
+      [
+        "Nearest Railway Station",
+        "Kanchipuram"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "ME",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "50",
+        "50"
+      ],
+      [
+        "Electricity Charges",
+        "50",
+        "50"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "15000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

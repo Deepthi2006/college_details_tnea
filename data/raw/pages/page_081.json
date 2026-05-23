@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 81,
+  "text": "1137 Annai Mira College of Engineering and Technology, Arcot Road, Arappakkam Village,\nWalaja Taulk, Vellore District 632 517\nName of the Dr. T.K. Gopinathan Bank A/c No. 316109000194220\nPrincipal/Dean\nAddress NH-46, Chennai-Bengaluru National Bank Name City Union Bank\nHighways, Arapakkam\nDistance in KM from 10\nDist.HQ\nNearest Railway Station Katpadi\nTaluk Walaja\nDistrict Ranipet Distance in KM from 12\nNearest Railway Station\nPincode 632517\nMinority Status No\nPhone/Fax 04172-292925 / 26 / 27\nAutonomous Status No\nEmail-Id amcet.rtet@gmail.com\nWebsite www.amcet.in\nAntiphone 9952542341\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2012 No -\nPermanent or Permanent Permanent\n2 CS 60 2012 No -\nRental (P/R)\n3 EC 60 2012 No -\nType of Both Both\n4 EE 60 2012 No -\nMess(Veg/NV)\n5 ME 120 2012 No -\nMess Bill 5000 5000\nRoom Rent 1700 1700\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 9000\nCharges\nMax Transport 18000\nCharges\n34",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. T.K. Gopinathan"
+      ],
+      [
+        "Address",
+        "NH-46, Chennai-Bengaluru National\nHighways, Arapakkam"
+      ],
+      [
+        "Taluk",
+        "Walaja"
+      ],
+      [
+        "District",
+        "Ranipet"
+      ],
+      [
+        "Pincode",
+        "632517"
+      ],
+      [
+        "Phone/Fax",
+        "04172-292925 / 26 / 27"
+      ],
+      [
+        "Email-Id",
+        "amcet.rtet@gmail.com"
+      ],
+      [
+        "Website",
+        "www.amcet.in"
+      ],
+      [
+        "Antiphone",
+        "9952542341"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "316109000194220"
+      ],
+      [
+        "Bank Name",
+        "City Union Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "10"
+      ],
+      [
+        "Nearest Railway Station",
+        "Katpadi"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "12"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "2012",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "5000",
+        "5000"
+      ],
+      [
+        "Room Rent",
+        "1700",
+        "1700"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "9000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

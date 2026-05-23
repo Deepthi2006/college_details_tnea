@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 141,
+  "text": "1401 Adhiparasakthi Engineering College, Melmaruvathur, Chengalpattu District 603319\nName of the Dr.J.RAJA Bank A/c No. 1396202317\nPrincipal/Dean\nAddress ADHIPARASAKTHI ENGINEERING Bank Name CENTRAL BANK OF INDIA,\nCOLLEGE, MELMARUVATHUR MELMARUVATHUR\nDistance in KM from 30\nDist.HQ\nNearest Railway Station MELMARUVATHUR\nTaluk Cheyyur\nDistrict Chengalpattu Distance in KM from 1\nNearest Railway Station\nPincode 603319\nMinority Status No\nPhone/Fax 044-27529247\nAutonomous Status No\nEmail-Id principal@adhiparasakthi.in\nWebsite adhiparasakthi.in\nAntiphone 9600880162\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 1984 No -\nPermanent or Permanent Permanent\n2 ME 120 1984 No -\nRental (P/R)\n3 EE 60 1993 No -\nType of Both Both\n4 EC 90 1984 No -\nMess(Veg/NV)\n5 CS 90 1993 No -\nMess Bill 3750 3750\n6 CH 40 1997 No -\nRoom Rent 750 750\n7 IT 30 1998 No -\nElectricity Charges 250 250\nCaution Deposit 0\nEstablishment 500\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 7000\nCharges\nMax Transport 18000\nCharges\n94",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.J.RAJA"
+      ],
+      [
+        "Address",
+        "ADHIPARASAKTHI ENGINEERING\nCOLLEGE, MELMARUVATHUR"
+      ],
+      [
+        "Taluk",
+        "Cheyyur"
+      ],
+      [
+        "District",
+        "Chengalpattu"
+      ],
+      [
+        "Pincode",
+        "603319"
+      ],
+      [
+        "Phone/Fax",
+        "044-27529247"
+      ],
+      [
+        "Email-Id",
+        "principal@adhiparasakthi.in"
+      ],
+      [
+        "Website",
+        "adhiparasakthi.in"
+      ],
+      [
+        "Antiphone",
+        "9600880162"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1396202317"
+      ],
+      [
+        "Bank Name",
+        "CENTRAL BANK OF INDIA,\nMELMARUVATHUR"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "30"
+      ],
+      [
+        "Nearest Railway Station",
+        "MELMARUVATHUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "1"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "1984",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "ME",
+        "120",
+        "1984",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "1993",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "90",
+        "1984",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "CS",
+        "90",
+        "1993",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CH",
+        "40",
+        "1997",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "IT",
+        "30",
+        "1998",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3750",
+        "3750"
+      ],
+      [
+        "Room Rent",
+        "750",
+        "750"
+      ],
+      [
+        "Electricity Charges",
+        "250",
+        "250"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "7000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

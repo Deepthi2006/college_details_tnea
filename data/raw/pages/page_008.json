@@ -1,0 +1,158 @@
+{
+  "physical_page_num": 8,
+  "text": "University College of Engineering, Ramanathapuram, Pullangudi,\n37 5017\nRamanathapuram District 623513 442\nUniversity College of Engineering, Dindigul, Mangarai Pirivu,\n38 5022\nReddiyarchathiram, Dindigul District 624622 443\nSELF FINANCING ENGINEERING COLLEGES\nAalim Muhammed Salegh College of Engineering, Muthapudupet,\n39 1101 10\nAvadi IAF, Chennai 600055\n40 1106 Jaya Engineering College, Thirunindravur, Chennai 602024 11\nJaya Institute of Technology, Kanchipadi Post, Thiruvallur-Tiruttani\n41 1107 12\nNH Road, Thiruvallur District 631204\nPrathyusha Engineering college, Aranvoyalkuppam, Thiruvallur\n42 1110 13\nDistrict 602025\nR M D Engineering College, Kavaraipettai, Gummidipoondi,\n43 1112 14\nThiruvallur District 601206\nR M K Engineering College (Autonomous), Kavaraipettai,\n44 1113 15\nGummidipoondi, Thiruvallur District 601206\nS A Engineering College (Autonomous), Thiruverkadu, Chennai\n45 1114 16\n600077\nSri Ram Engineering College, Perumalpattu, Veppampattu (R S),\n46 1115 17\nThiruvallur District 602 024\nSri Venkateswara College of Engineering and Technology,\n47 1116 18\nThirupachur, Thiruvallur District 631203\nVel Tech Multi Tech Dr. Rangarajan Dr. Sakunthala Engineering\n48 1118 19\nCollege (Autonomous), Avadi-Alamathi Road, Chennai 600 062\nVelammal Engineering College (Autonomous), Ambattur-Redhills\n49 1120 20\nRoad, Chennai 600066\nVel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering\n50 1122 21\nCollege, Avadi-Alamathi Road, Chennai 600 062\n51 1123 Gojan School of Business and Technology, Alamathi, Chennai 600062 22\nSAMS College of Engineering and Technology, Panappakkam,\n52 1124 Chennai-Tirupathi Road, Uthukkottai Taluk, Thiruvallur District 23\n601102\nP M R Engineering College, Adayalampattu, Maduravoyal ,\n53 1125 24\nVanagaram, Chennai 600095\nJ N N Institute of Engineering, Ushaa Garden, Kannigaipair Village,\n54 1126 25\nUthukottai Taluk, Thiruvallur District 601102\nSt. Peters College of Engineering and Technology, College Road,\n55 1127 26\nAvadi, Chennai 600 054\nR M K College of Engineering and Technology, Puduvoyal,\n56 1128 27\nGummidipoondi Taluk, Thiruvallur District 601206\nJaya School of Architecture, Poonamallee Bypass,\n57 1129 28\nPoonamallee, Thiruvallur District 600056\nMARG Instiute of Design & Architecture Swarnabhoomi (MIDAS),\n58 Marg Swarnabhoomi, Velur Village, Cheyyur Post, Kancheepuram 29\n1130\nDistrict 603302\nRajalakshmi School of Architecture, Thandalam, Sriperumpudur Taluk,\n59 30\n1132 Kancheepuram District 602105\nAnnai Veilankannis College of Engineering, Gandhi Road,\n60 31\n1133 Nedungundram, Chennai 600048\nvii",
+  "tables": [
+    [
+      [
+        "37",
+        "5017",
+        "University College of Engineering, Ramanathapuram, Pullangudi,\nRamanathapuram District 623513",
+        "442"
+      ],
+      [
+        "38",
+        "5022",
+        "University College of Engineering, Dindigul, Mangarai Pirivu,\nReddiyarchathiram, Dindigul District 624622",
+        "443"
+      ],
+      [
+        "SELF FINANCING ENGINEERING COLLEGES",
+        null,
+        null,
+        null
+      ],
+      [
+        "39",
+        "1101",
+        "Aalim Muhammed Salegh College of Engineering, Muthapudupet,\nAvadi IAF, Chennai 600055",
+        "10"
+      ],
+      [
+        "40",
+        "1106",
+        "Jaya Engineering College, Thirunindravur, Chennai 602024",
+        "11"
+      ],
+      [
+        "41",
+        "1107",
+        "Jaya Institute of Technology, Kanchipadi Post, Thiruvallur-Tiruttani\nNH Road, Thiruvallur District 631204",
+        "12"
+      ],
+      [
+        "42",
+        "1110",
+        "Prathyusha Engineering college, Aranvoyalkuppam, Thiruvallur\nDistrict 602025",
+        "13"
+      ],
+      [
+        "43",
+        "1112",
+        "R M D Engineering College, Kavaraipettai, Gummidipoondi,\nThiruvallur District 601206",
+        "14"
+      ],
+      [
+        "44",
+        "1113",
+        "R M K Engineering College (Autonomous), Kavaraipettai,\nGummidipoondi, Thiruvallur District 601206",
+        "15"
+      ],
+      [
+        "45",
+        "1114",
+        "S A Engineering College (Autonomous), Thiruverkadu, Chennai\n600077",
+        "16"
+      ],
+      [
+        "46",
+        "1115",
+        "Sri Ram Engineering College, Perumalpattu, Veppampattu (R S),\nThiruvallur District 602 024",
+        "17"
+      ],
+      [
+        "47",
+        "1116",
+        "Sri Venkateswara College of Engineering and Technology,\nThirupachur, Thiruvallur District 631203",
+        "18"
+      ],
+      [
+        "48",
+        "1118",
+        "Vel Tech Multi Tech Dr. Rangarajan Dr. Sakunthala Engineering\nCollege (Autonomous), Avadi-Alamathi Road, Chennai 600 062",
+        "19"
+      ],
+      [
+        "49",
+        "1120",
+        "Velammal Engineering College (Autonomous), Ambattur-Redhills\nRoad, Chennai 600066",
+        "20"
+      ],
+      [
+        "50",
+        "1122",
+        "Vel Tech High Tech Dr. Rangarajan Dr. Sakunthala Engineering\nCollege, Avadi-Alamathi Road, Chennai 600 062",
+        "21"
+      ],
+      [
+        "51",
+        "1123",
+        "Gojan School of Business and Technology, Alamathi, Chennai 600062",
+        "22"
+      ],
+      [
+        "52",
+        "1124",
+        "SAMS College of Engineering and Technology, Panappakkam,\nChennai-Tirupathi Road, Uthukkottai Taluk, Thiruvallur District\n601102",
+        "23"
+      ],
+      [
+        "53",
+        "1125",
+        "P M R Engineering College, Adayalampattu, Maduravoyal ,\nVanagaram, Chennai 600095",
+        "24"
+      ],
+      [
+        "54",
+        "1126",
+        "J N N Institute of Engineering, Ushaa Garden, Kannigaipair Village,\nUthukottai Taluk, Thiruvallur District 601102",
+        "25"
+      ],
+      [
+        "55",
+        "1127",
+        "St. Peters College of Engineering and Technology, College Road,\nAvadi, Chennai 600 054",
+        "26"
+      ],
+      [
+        "56",
+        "1128",
+        "R M K College of Engineering and Technology, Puduvoyal,\nGummidipoondi Taluk, Thiruvallur District 601206",
+        "27"
+      ],
+      [
+        "57",
+        "1129",
+        "Jaya School of Architecture, Poonamallee Bypass,\nPoonamallee, Thiruvallur District 600056",
+        "28"
+      ],
+      [
+        "58",
+        "1130",
+        "MARG Instiute of Design & Architecture Swarnabhoomi (MIDAS),\nMarg Swarnabhoomi, Velur Village, Cheyyur Post, Kancheepuram\nDistrict 603302",
+        "29"
+      ],
+      [
+        "59",
+        "1132",
+        "Rajalakshmi School of Architecture, Thandalam, Sriperumpudur Taluk,\nKancheepuram District 602105",
+        "30"
+      ],
+      [
+        "60",
+        "1133",
+        "Annai Veilankannis College of Engineering, Gandhi Road,\nNedungundram, Chennai 600048",
+        "31"
+      ]
+    ]
+  ]
+}

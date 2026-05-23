@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 184,
+  "text": "1511 Ranippettai Engineering College, Thenkadappanthangal, Vellore District 632513\nName of the M.MANJUNATHAN Bank A/c No. 520387439\nPrincipal/Dean\nAddress THENKADAPPANTHANGAL, WALAJA Bank Name INDIAN BANK\nTALUK, RANIPET DISTRICT\nDistance in KM from 15\nDist.HQ\nNearest Railway Station WALAJA ROAD\nTaluk WALAJA\nDistrict Ranipet Distance in KM from 7\nNearest Railway Station\nPincode 632513\nMinority Status No\nPhone/Fax 4172299501\nAutonomous Status No\nEmail-Id recwalaja@yahoo.com\nWebsite RANIPPETTAI.EDU.IN\nAntiphone 8056455179\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 45 1999 No -\nPermanent or Permanent Permanent\n2 CE 45 2013 No -\nRental (P/R)\n3 EE 60 1999 No -\nType of Both Both\n4 EC 60 1999 No -\nMess(Veg/NV)\n5 ME 90 1999 No -\nMess Bill 12000 12000\nRoom Rent 3000 3000\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 5000\nCharges\nMax Transport 18000\nCharges\n137",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "M.MANJUNATHAN"
+      ],
+      [
+        "Address",
+        "THENKADAPPANTHANGAL, WALAJA\nTALUK, RANIPET DISTRICT"
+      ],
+      [
+        "Taluk",
+        "WALAJA"
+      ],
+      [
+        "District",
+        "Ranipet"
+      ],
+      [
+        "Pincode",
+        "632513"
+      ],
+      [
+        "Phone/Fax",
+        "4172299501"
+      ],
+      [
+        "Email-Id",
+        "recwalaja@yahoo.com"
+      ],
+      [
+        "Website",
+        "RANIPPETTAI.EDU.IN"
+      ],
+      [
+        "Antiphone",
+        "8056455179"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "520387439"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "15"
+      ],
+      [
+        "Nearest Railway Station",
+        "WALAJA ROAD"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "45",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "45",
+        "2013",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "90",
+        "1999",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "12000",
+        "12000"
+      ],
+      [
+        "Room Rent",
+        "3000",
+        "3000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

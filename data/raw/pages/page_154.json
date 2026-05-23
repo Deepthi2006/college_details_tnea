@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 154,
+  "text": "1420 Tagore Engineering College, Rathnamangalam, Vandalur Post, Chennai 600048\nName of the DR.D.Ravindran M.E.,Ph.D. Bank A/c No. 3958002100004100\nPrincipal/Dean\nAddress Vandalur-Kelambakkam Road, Bank Name PUNJAB NATIONAL BANK\nChennai - 600 127\nDistance in KM from 36\nDist.HQ\nNearest Railway Station VANDALUR\nTaluk Vandalur\nDistrict Chengalpattu Distance in KM from 9\nNearest Railway Station\nPincode 600127\nMinority Status No\nPhone/Fax 044-22299400\nAutonomous Status No\nEmail-Id principal@tagore-engg.ac.in\nWebsite www.tagore-engg.ac.in\nAntiphone 9840897226\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 30 2005 No -\nPermanent or Permanent Permanent\n2 CS 60 1998 No -\nRental (P/R)\n3 EC 60 1998 No -\nType of Both Both\n4 IT 60 1998 No -\nMess(Veg/NV)\n5 ME 30 1998 No -\nMess Bill 3500 3500\nRoom Rent 2210 2210\nElectricity Charges 750 750\nCaution Deposit 0\nEstablishment 2500\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 15000\nCharges\nMax Transport 30000\nCharges\n107",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR.D.Ravindran M.E.,Ph.D."
+      ],
+      [
+        "Address",
+        "Vandalur-Kelambakkam Road,\nChennai - 600 127"
+      ],
+      [
+        "Taluk",
+        "Vandalur"
+      ],
+      [
+        "District",
+        "Chengalpattu"
+      ],
+      [
+        "Pincode",
+        "600127"
+      ],
+      [
+        "Phone/Fax",
+        "044-22299400"
+      ],
+      [
+        "Email-Id",
+        "principal@tagore-engg.ac.in"
+      ],
+      [
+        "Website",
+        "www.tagore-engg.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9840897226"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "3958002100004100"
+      ],
+      [
+        "Bank Name",
+        "PUNJAB NATIONAL BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "36"
+      ],
+      [
+        "Nearest Railway Station",
+        "VANDALUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "9"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "30",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "IT",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "30",
+        "1998",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "2210",
+        "2210"
+      ],
+      [
+        "Electricity Charges",
+        "750",
+        "750"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "15000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "30000",
+        null
+      ]
+    ]
+  ]
+}

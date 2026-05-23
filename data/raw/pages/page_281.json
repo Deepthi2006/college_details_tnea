@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 281,
+  "text": "2659 Salem College of Engineering and Technology, Salem-Attur Main Road, NH-68,\nMettupatty Perumapalayam, Salem District 636111\nName of the Dr.R.A.SANKARAN Bank A/c No. 510101002594780\nPrincipal/Dean\nAddress SALEM ATTUR MAIN ROAD, Bank Name UNION BANK OF INDIA\nM.PERUMAPALAYAM, SELLIAMMAN\nNAGAR, NEAR SU TOLL PLAZA Distance in KM from 22\nDist.HQ\nNearest Railway Station SALEM JUNCTION\nTaluk VAZHAPPADY\nDistrict Salem Distance in KM from 22\nNearest Railway Station\nPincode 636111\nMinority Status No\nPhone/Fax 9715252012\nAutonomous Status No\nEmail-Id salemcollege09@gmail.com\nWebsite www.salemcollege.org\nAntiphone 9715252012\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BM 60 2014 No -\nPermanent or Permanent Permanent\n2 ME 120 2009 No -\nRental (P/R)\n3 CE 60 2009 No -\nType of Both Both\n4 EC 60 2009 No -\nMess(Veg/NV)\n5 CS 60 2009 No -\nMess Bill 2500 2500\n6 EE 60 2010 No -\nRoom Rent 500 500\nElectricity Charges 500 500\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 4500\nCharges\nMax Transport 14000\nCharges\n234",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.R.A.SANKARAN"
+      ],
+      [
+        "Address",
+        "SALEM ATTUR MAIN ROAD,\nM.PERUMAPALAYAM, SELLIAMMAN\nNAGAR, NEAR SU TOLL PLAZA"
+      ],
+      [
+        "Taluk",
+        "VAZHAPPADY"
+      ],
+      [
+        "District",
+        "Salem"
+      ],
+      [
+        "Pincode",
+        "636111"
+      ],
+      [
+        "Phone/Fax",
+        "9715252012"
+      ],
+      [
+        "Email-Id",
+        "salemcollege09@gmail.com"
+      ],
+      [
+        "Website",
+        "www.salemcollege.org"
+      ],
+      [
+        "Antiphone",
+        "9715252012"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "510101002594780"
+      ],
+      [
+        "Bank Name",
+        "UNION BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "22"
+      ],
+      [
+        "Nearest Railway Station",
+        "SALEM JUNCTION"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "22"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BM",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "ME",
+        "120",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "CS",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "EE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "4500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "14000",
+        null
+      ]
+    ]
+  ]
+}

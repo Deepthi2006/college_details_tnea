@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 464,
+  "text": "4969 SCAD College of Engineering and Technology, Cheranmahadevi, Tirunelveli District\n627414\nName of the Dr.K.JEYAKUMAR Bank A/c No. 778235552\nPrincipal/Dean\nAddress SCAD Nagar,Cheranmahadevi Bank Name INDIAN BANK\nDistance in KM from 20\nDist.HQ\nNearest Railway Station CHERANMAHADEVI\nTaluk Cheranmahadevi\nDistrict Tirunelveli Distance in KM from 2\nNearest Railway Station\nPincode 627414\nMinority Status Yes\nPhone/Fax 04634-261701/04634-261703\nAutonomous Status No\nEmail-Id principal@scadengineering.ac.in\nWebsite www.scadengineering.ac.in\nAntiphone 9942978676\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2012 No -\nPermanent or Permanent Permanent\n2 CS 120 2001 No -\nRental (P/R)\n3 EC 120 2001 No -\nType of Both Both\n4 EE 60 2002 No -\nMess(Veg/NV)\n5 ME 120 2003 No -\nMess Bill 2600 2600\nRoom Rent 1000 1000\nElectricity Charges 210 210\nCaution Deposit 0\nEstablishment 3000\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 34800\nCharges\n417",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.K.JEYAKUMAR"
+      ],
+      [
+        "Address",
+        "SCAD Nagar,Cheranmahadevi"
+      ],
+      [
+        "Taluk",
+        "Cheranmahadevi"
+      ],
+      [
+        "District",
+        "Tirunelveli"
+      ],
+      [
+        "Pincode",
+        "627414"
+      ],
+      [
+        "Phone/Fax",
+        "04634-261701/04634-261703"
+      ],
+      [
+        "Email-Id",
+        "principal@scadengineering.ac.in"
+      ],
+      [
+        "Website",
+        "www.scadengineering.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9942978676"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "778235552"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHERANMAHADEVI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "2"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "2003",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2600",
+        "2600"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "210",
+        "210"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "34800",
+        null
+      ]
+    ]
+  ]
+}

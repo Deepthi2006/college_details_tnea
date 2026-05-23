@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 185,
+  "text": "1512 S K P Engineering College, Thiruvannamalai District 606611\nName of the DR. S. BASKARAN Bank A/c No. 50200034030311\nPrincipal/Dean\nAddress BANGALORE - PONDICHERRY Bank Name HDFC Bank Limited\nNATIONAL HIGHWAY,\nChinnakangiyanur, Tiruvannamalai - Distance in KM from 4\n606611 Dist.HQ\nNearest Railway Station 4\nTaluk Tiruvannamalai Taluk\nDistrict Tiruvannamalai Distance in KM from 4\nNearest Railway Station\nPincode 606611\nMinority Status Yes\nPhone/Fax 9443222833\nAutonomous Status No\nEmail-Id skpengineeringcollege@gmail.com\nWebsite www.skpec.edu.in\nAntiphone 9894304247\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2009 No -\nPermanent or Permanent Permanent\n2 CS 120 1999 No -\nRental (P/R)\n3 EC 120 1999 No -\nType of Non-Veg Non-Veg\n4 EE 60 2001 No -\nMess(Veg/NV)\n5 IT 60 1999 No -\nMess Bill 20000 20000\n6 ME 120 2003 No -\nRoom Rent 20000 20000\n7 RM 60 2019 No -\nElectricity Charges 10000 10000\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 15000\nCharges\nMax Transport 20000\nCharges\n138",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR. S. BASKARAN"
+      ],
+      [
+        "Address",
+        "BANGALORE - PONDICHERRY\nNATIONAL HIGHWAY,\nChinnakangiyanur, Tiruvannamalai -\n606611"
+      ],
+      [
+        "Taluk",
+        "Tiruvannamalai Taluk"
+      ],
+      [
+        "District",
+        "Tiruvannamalai"
+      ],
+      [
+        "Pincode",
+        "606611"
+      ],
+      [
+        "Phone/Fax",
+        "9443222833"
+      ],
+      [
+        "Email-Id",
+        "skpengineeringcollege@gmail.com"
+      ],
+      [
+        "Website",
+        "www.skpec.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9894304247"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "50200034030311"
+      ],
+      [
+        "Bank Name",
+        "HDFC Bank Limited"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "4"
+      ],
+      [
+        "Nearest Railway Station",
+        "4"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "4"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "120",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "120",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "IT",
+        "60",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "120",
+        "2003",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "RM",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Non-Veg",
+        "Non-Veg"
+      ],
+      [
+        "Mess Bill",
+        "20000",
+        "20000"
+      ],
+      [
+        "Room Rent",
+        "20000",
+        "20000"
+      ],
+      [
+        "Electricity Charges",
+        "10000",
+        "10000"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "15000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "20000",
+        null
+      ]
+    ]
+  ]
+}

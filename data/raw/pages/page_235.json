@@ -1,0 +1,239 @@
+{
+  "physical_page_num": 235,
+  "text": "2601 Adhiyamaan College of Engineering (Autonomous), Hosur, Krishnagiri District 635109\nName of the Dr G RANGANATH Bank A/c No. 86902000000102\nPrincipal/Dean\nAddress Dr M G R NAGAR, HOSUR Bank Name INDIAN OVERSEAS BANK\nDistance in KM from 40\nDist.HQ\nNearest Railway Station HOSUR\nTaluk HOSUR\nDistrict Krishnagiri Distance in KM from 6\nNearest Railway Station\nPincode 635130\nMinority Status No\nPhone/Fax 4344261001\nAutonomous Status Yes\nEmail-Id principal@adhiyamaan.ac.in\nWebsite www.adhiyamaan.ac.in\nAntiphone 4344261038\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y g n it r a\nf\nt\no\nS e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 60 2009 No -\nPermanent or Permanent Permanent\n2 AR 120 1993 No -\nRental (P/R)\n3 BM 60 2003 Yes 2022\nType of Both Both\n4 BT 60 2003 Yes 2022\nMess(Veg/NV)\n5 CE 60 1993 No -\nMess Bill 3000 2500\n6 CH 60 1993 Yes 2022\nRoom Rent 1500 1500\n7 CS 180 1991 Yes 2024\nElectricity Charges 100 100 8 EC 180 1991 No -\n9 EE 60 1992 No -\nCaution Deposit 100\n10 IT 60 2001 No -\nEstablishment 100\n11 ME 120 1991 Yes 2022\nCharges\nAdmission Fee 25\nTransport Yes\nFacilities(Y/N)\nMin Transport 5000\nCharges\nMax Transport 19500\nCharges\n188",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr G RANGANATH"
+      ],
+      [
+        "Address",
+        "Dr M G R NAGAR, HOSUR"
+      ],
+      [
+        "Taluk",
+        "HOSUR"
+      ],
+      [
+        "District",
+        "Krishnagiri"
+      ],
+      [
+        "Pincode",
+        "635130"
+      ],
+      [
+        "Phone/Fax",
+        "4344261001"
+      ],
+      [
+        "Email-Id",
+        "principal@adhiyamaan.ac.in"
+      ],
+      [
+        "Website",
+        "www.adhiyamaan.ac.in"
+      ],
+      [
+        "Antiphone",
+        "4344261038"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "86902000000102"
+      ],
+      [
+        "Bank Name",
+        "INDIAN OVERSEAS BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "40"
+      ],
+      [
+        "Nearest Railway Station",
+        "HOSUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "6"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "AR",
+        "120",
+        "1993",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "BM",
+        "60",
+        "2003",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "BT",
+        "60",
+        "2003",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "CE",
+        "60",
+        "1993",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CH",
+        "60",
+        "1993",
+        "Yes",
+        "2022"
+      ],
+      [
+        "7",
+        "CS",
+        "180",
+        "1991",
+        "Yes",
+        "2024"
+      ],
+      [
+        "8",
+        "EC",
+        "180",
+        "1991",
+        "No",
+        "-"
+      ],
+      [
+        "9",
+        "EE",
+        "60",
+        "1992",
+        "No",
+        "-"
+      ],
+      [
+        "10",
+        "IT",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "11",
+        "ME",
+        "120",
+        "1991",
+        "Yes",
+        "2022"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "1500",
+        "1500"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "100",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "100",
+        null
+      ],
+      [
+        "Admission Fee",
+        "25",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "19500",
+        null
+      ]
+    ]
+  ]
+}

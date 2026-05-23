@@ -1,0 +1,159 @@
+{
+  "physical_page_num": 90,
+  "text": "1152 CAAD - Chennai Academy of Architecture and Design, No.24, Thumbakkam, Chennai-\nThirupathi Highway, Near Periyapalayam Amman Temple, Chennai 601102\nName of the VINODH VIJAYAKUMAR, Bank A/c No. 6283085603\nPrincipal/Dean B.Arch.,M.Plan.,MAUD\nAddress No.24, Thumbakkam, Chennai Bank Name Indian Bank\nThirupathi Highway, Near\nPeriyapalayam Amman Temple, Distance in KM from 28\nChennai-601102 Dist.HQ\nNearest Railway Station Chennai Central\nTaluk Uthukkotai\nDistrict Tiruvallur Distance in KM from 32\nNearest Railway Station\nPincode 601102\nMinority Status Yes\nPhone/Fax 9710554545\nAutonomous Status No\nEmail-Id director@caad.ac.in\nWebsite WWW.CAAD.AC.IN\nAntiphone 9710930025\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AR 80 2014 No -\nPermanent or Permanent Permanent\nRental (P/R)\nType of Both Both\nMess(Veg/NV)\nMess Bill 50000 50000\nRoom Rent 60000 60000\nElectricity Charges 7500 7500\nCaution Deposit 5000\nEstablishment 7500\nCharges\nAdmission Fee 5000\nTransport Yes\nFacilities(Y/N)\nMin Transport 30000\nCharges\nMax Transport 60000\nCharges\n43",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "VINODH VIJAYAKUMAR,\nB.Arch.,M.Plan.,MAUD"
+      ],
+      [
+        "Address",
+        "No.24, Thumbakkam, Chennai\nThirupathi Highway, Near\nPeriyapalayam Amman Temple,\nChennai-601102"
+      ],
+      [
+        "Taluk",
+        "Uthukkotai"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "601102"
+      ],
+      [
+        "Phone/Fax",
+        "9710554545"
+      ],
+      [
+        "Email-Id",
+        "director@caad.ac.in"
+      ],
+      [
+        "Website",
+        "WWW.CAAD.AC.IN"
+      ],
+      [
+        "Antiphone",
+        "9710930025"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "6283085603"
+      ],
+      [
+        "Bank Name",
+        "Indian Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "28"
+      ],
+      [
+        "Nearest Railway Station",
+        "Chennai Central"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "32"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AR",
+        "80",
+        "2014",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "50000",
+        "50000"
+      ],
+      [
+        "Room Rent",
+        "60000",
+        "60000"
+      ],
+      [
+        "Electricity Charges",
+        "7500",
+        "7500"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "7500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "5000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "30000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "60000",
+        null
+      ]
+    ]
+  ]
+}

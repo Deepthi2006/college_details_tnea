@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 449,
+  "text": "4952 C S I Institute of Technology, Thovalai, Kanyakumari District 629302\nName of the Dr. K. DHINESH KUMAR M.E., Ph.D. Bank A/c No. 22301000060006\nPrincipal/Dean\nAddress C.S.I. INSTITUTE OF TECHNOLOGY, Bank Name INDIAN OVERSEAS BANK,\nTHOVALAI & PO, THOVALAI\nDistance in KM from 12\nDist.HQ\nNearest Railway Station THOVALAI\nTaluk Thovalai\nDistrict Kanyakumari Distance in KM from 3\nNearest Railway Station\nPincode 629302\nMinority Status Yes\nPhone/Fax 04652-263176, 8903762146\nAutonomous Status No\nEmail-Id csiit_thovalai@yahoo.com\nWebsite www.csiit.ac.in\nAntiphone 9486472101\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2005 No -\nPermanent or Permanent Permanent\n2 CS 120 1995 No -\nRental (P/R)\n3 EE 60 1995 No -\nType of Both Both\n4 EC 120 1999 No -\nMess(Veg/NV)\n5 ME 120 1995 No -\nMess Bill 2800 2800\n6 IT 60 2000 No -\nRoom Rent 150 150\nElectricity Charges 50 50\nCaution Deposit 3000\nEstablishment 6500\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 2000\nCharges\nMax Transport 24000\nCharges\n402",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. K. DHINESH KUMAR M.E., Ph.D."
+      ],
+      [
+        "Address",
+        "C.S.I. INSTITUTE OF TECHNOLOGY,\nTHOVALAI & PO,"
+      ],
+      [
+        "Taluk",
+        "Thovalai"
+      ],
+      [
+        "District",
+        "Kanyakumari"
+      ],
+      [
+        "Pincode",
+        "629302"
+      ],
+      [
+        "Phone/Fax",
+        "04652-263176, 8903762146"
+      ],
+      [
+        "Email-Id",
+        "csiit_thovalai@yahoo.com"
+      ],
+      [
+        "Website",
+        "www.csiit.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9486472101"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "22301000060006"
+      ],
+      [
+        "Bank Name",
+        "INDIAN OVERSEAS BANK,\nTHOVALAI"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "12"
+      ],
+      [
+        "Nearest Railway Station",
+        "THOVALAI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "120",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "120",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2800",
+        "2800"
+      ],
+      [
+        "Room Rent",
+        "150",
+        "150"
+      ],
+      [
+        "Electricity Charges",
+        "50",
+        "50"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "6500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "2000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "24000",
+        null
+      ]
+    ]
+  ]
+}

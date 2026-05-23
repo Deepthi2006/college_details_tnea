@@ -1,0 +1,44 @@
+{
+  "physical_page_num": 47,
+  "text": "RM Robotics and Automation\nRP Rubber and Plastic Tech.\nComputer Science and Engineering\nSB\n(Internet of Things and Cyber Security including Block Chain Technology)\nTC Textile Chemistry\nTS Computer science and Technology\nTT Textile Technology (SS)\nTX Textile Technology\nXC Civil Engineering (Tamil Medium)\nXM Mechanical Engineering (Tamil Medium)\nxlvi",
+  "tables": [
+    [
+      [
+        "RM",
+        "Robotics and Automation"
+      ],
+      [
+        "RP",
+        "Rubber and Plastic Tech."
+      ],
+      [
+        "SB",
+        "Computer Science and Engineering\n(Internet of Things and Cyber Security including Block Chain Technology)"
+      ],
+      [
+        "TC",
+        "Textile Chemistry"
+      ],
+      [
+        "TS",
+        "Computer science and Technology"
+      ],
+      [
+        "TT",
+        "Textile Technology (SS)"
+      ],
+      [
+        "TX",
+        "Textile Technology"
+      ],
+      [
+        "XC",
+        "Civil Engineering (Tamil Medium)"
+      ],
+      [
+        "XM",
+        "Mechanical Engineering (Tamil Medium)"
+      ]
+    ]
+  ]
+}

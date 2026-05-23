@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 443,
+  "text": "4943 Satyam College of Engineering & Technology, Kannappannallur, Aralvaimozhi,\nKanyakumari District 629301\nName of the Dr.M. SURESH KUMAR Bank A/c No. 309002000000055\nPrincipal/Dean\nAddress Satyam Bank Name INDIAN OVERSEAS\nnagar,kannappannallur,Aralvoimozhi BANK,A.N KUDY\n,kanyakumari district Distance in KM from 12\nDist.HQ\nNearest Railway Station ARALVOIMOZHI\nTaluk Thovalai\nDistrict Kanyakumari Distance in KM from 3\nNearest Railway Station\nPincode 629301\nMinority Status No\nPhone/Fax 04652-\n644224/9788860322/04652262711 Autonomous Status No\nEmail-Id satyamcet@yahoo.com\nWebsite www.satyamedu.in\nAntiphone 9488866550\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 54 2010 No -\nPermanent or Permanent Permanent\n2 CE 54 2009 No -\nRental (P/R)\n3 CS 54 2011 No -\nType of Both Both\n4 EC 45 2009 No -\nMess(Veg/NV)\n5 EE 45 2009 No -\nMess Bill 20000 20000\n6 ME 54 2009 No -\nRoom Rent 20000 20000\nElectricity Charges\nCaution Deposit 5000\nEstablishment\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 2500\nCharges\nMax Transport 7000\nCharges\n396",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.M. SURESH KUMAR"
+      ],
+      [
+        "Address",
+        "Satyam\nnagar,kannappannallur,Aralvoimozhi\n,kanyakumari district"
+      ],
+      [
+        "Taluk",
+        "Thovalai"
+      ],
+      [
+        "District",
+        "Kanyakumari"
+      ],
+      [
+        "Pincode",
+        "629301"
+      ],
+      [
+        "Phone/Fax",
+        "04652-\n644224/9788860322/04652262711"
+      ],
+      [
+        "Email-Id",
+        "satyamcet@yahoo.com"
+      ],
+      [
+        "Website",
+        "www.satyamedu.in"
+      ],
+      [
+        "Antiphone",
+        "9488866550"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "309002000000055"
+      ],
+      [
+        "Bank Name",
+        "INDIAN OVERSEAS\nBANK,A.N KUDY"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "12"
+      ],
+      [
+        "Nearest Railway Station",
+        "ARALVOIMOZHI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "54",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "54",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "54",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "45",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EE",
+        "45",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "54",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "20000",
+        "20000"
+      ],
+      [
+        "Room Rent",
+        "20000",
+        "20000"
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "2500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "7000",
+        null
+      ]
+    ]
+  ]
+}

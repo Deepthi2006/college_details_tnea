@@ -1,0 +1,164 @@
+{
+  "physical_page_num": 27,
+  "text": "Angel College of Engineering and Technology, P.K.Palayam,\n24 2733 266\nUgayanur Village, Tirupur District 641 665\nAnjalai Ammal-Mahalingam Engineering College, Kovilvenni,\n25 3803 326\nThiruvarur District 614403\nAnna University Regional Campus - Coimbatore, Maruthamalai\n26 2025 Main Road, Navavoor Bharathiyar University Post, 156\nSomayampalayam, Coimbatore District 641046\nAnna University Regional Campus - Madurai, Kanyakumari\n27 5010 440\nNational Highway, Keelakuilkudi, Madurai District 625019\nAnna University Regional Campus - Tirunelveli, Trivandrum Road,\n28 4020 368\nPalayamkottai, Tirunelveli District 627007\nAnnai College of Engineering and Technology, Kovilacheri,\n29 3849 355\nKumbakonam, Thanjavur District 612503\nAnnai Mathammal Sheela Enginereing College, Erumapatty Post,\n30 2602 189\nNamakkal District 637013\nAnnai Mira College of Engineering and Technology, Arcot Road,\n31 1137 34\nArappakkam Village, Walaja Taulk, Ranipet District 632 517\nAnnai Terasa College of Engineering, Thirunavalur, Kallakkurichi\n32 1402 95\nDistrict 607204\nAnnai Vailankanni College of Engineering, Pothaiyadi Salai,\n33 4999 437\nPottalkulam, Azhagappapuram, Kanyakumari District 629401\nAnnai Veilankannis College of Engineering, Gandhi Road,\n34 1133 31\nNedungundram, Chennai 600048\nAnnamalai University Faculty of Engineering and\n35 5 5\nTechnology,Annamalai nagar,Cuddalore\nAnnamalaiar College of Engineering, Modaiyur Village, Polur\n36 1524 146\nTaluk, Thiruvannamalai District 606902\nAnnapoorana Engineering College, Sankari Main Road, NH-47,\n37 2648 226\nPeriaseeragapadi, Salem District 636308\nApollo Engineering College, Mevaloorkuppam, Valarpuram Post,\n38 1230 63\nSriperumpudur, Kancheepuram District 602105\nArasu Engineering College, Chennai Main Road, Kumbakonam,\n39 3804 327\nThanjavur District 612501\nArifa Institute of Technology(Formerly Haji sheik Ismail\n40 3461 Engineering College), Esanoor, Keelaiyur Post, Thirukkuvalai 310\nTaluk, Nagapattinam\nAriyalur Engineering College, NH-227, Trichy-Chithambaram NH,\n41 3462 311\nKaruppur-Senapathy Post, Ariyalur District 621707\nArjun College of Technology, Chettiyakkapalayam,\n42 2367 182\nKinathukadavu, Coimbatore District 642120\nArulmigu Meenakshi Amman College of Engineering,\n43 1503 131\nVadamavandal,Thiruvannamalai District 604410\nArulmurugan College of Engineering, Karvazhi Road, Thennilai\n44 2356 176\nPost, Karur District 639206\nArunachala College of Engineering for Women, Thanka Gardens,\n45 4944 395\nManavilai, Vellichanthai, Nagercoil, Kanyakumari District 629203\nArunai Engineering College, Mathur, Thiruvannamalai District\n46 1504 132\n606603\nAsan Memorial College of Engineering and\n47 1423 110\nTechnology,Chengalpattu-603 001.\nAsian College of Engineering and Technology, Asian College\n48 2338 Road, Kondayampalayam, Near Saravanampatti, Coimbatore 163\nDistrict 641110\nAs-Salam College of Engineering and Technology,\n49 3855 Thirumangalakudi, Aduthurai, Thiruvidaimaruthur, Thanjavur 359\nDistrict 612102\nxxvi",
+  "tables": [
+    [
+      [
+        "24",
+        "2733",
+        "Angel College of Engineering and Technology, P.K.Palayam,\nUgayanur Village, Tirupur District 641 665",
+        "266"
+      ],
+      [
+        "25",
+        "3803",
+        "Anjalai Ammal-Mahalingam Engineering College, Kovilvenni,\nThiruvarur District 614403",
+        "326"
+      ],
+      [
+        "26",
+        "2025",
+        "Anna University Regional Campus - Coimbatore, Maruthamalai\nMain Road, Navavoor Bharathiyar University Post,\nSomayampalayam, Coimbatore District 641046",
+        "156"
+      ],
+      [
+        "27",
+        "5010",
+        "Anna University Regional Campus - Madurai, Kanyakumari\nNational Highway, Keelakuilkudi, Madurai District 625019",
+        "440"
+      ],
+      [
+        "28",
+        "4020",
+        "Anna University Regional Campus - Tirunelveli, Trivandrum Road,\nPalayamkottai, Tirunelveli District 627007",
+        "368"
+      ],
+      [
+        "29",
+        "3849",
+        "Annai College of Engineering and Technology, Kovilacheri,\nKumbakonam, Thanjavur District 612503",
+        "355"
+      ],
+      [
+        "30",
+        "2602",
+        "Annai Mathammal Sheela Enginereing College, Erumapatty Post,\nNamakkal District 637013",
+        "189"
+      ],
+      [
+        "31",
+        "1137",
+        "Annai Mira College of Engineering and Technology, Arcot Road,\nArappakkam Village, Walaja Taulk, Ranipet District 632 517",
+        "34"
+      ],
+      [
+        "32",
+        "1402",
+        "Annai Terasa College of Engineering, Thirunavalur, Kallakkurichi\nDistrict 607204",
+        "95"
+      ],
+      [
+        "33",
+        "4999",
+        "Annai Vailankanni College of Engineering, Pothaiyadi Salai,\nPottalkulam, Azhagappapuram, Kanyakumari District 629401",
+        "437"
+      ],
+      [
+        "34",
+        "1133",
+        "Annai Veilankannis College of Engineering, Gandhi Road,\nNedungundram, Chennai 600048",
+        "31"
+      ],
+      [
+        "35",
+        "5",
+        "Annamalai University Faculty of Engineering and\nTechnology,Annamalai nagar,Cuddalore",
+        "5"
+      ],
+      [
+        "36",
+        "1524",
+        "Annamalaiar College of Engineering, Modaiyur Village, Polur\nTaluk, Thiruvannamalai District 606902",
+        "146"
+      ],
+      [
+        "37",
+        "2648",
+        "Annapoorana Engineering College, Sankari Main Road, NH-47,\nPeriaseeragapadi, Salem District 636308",
+        "226"
+      ],
+      [
+        "38",
+        "1230",
+        "Apollo Engineering College, Mevaloorkuppam, Valarpuram Post,\nSriperumpudur, Kancheepuram District 602105",
+        "63"
+      ],
+      [
+        "39",
+        "3804",
+        "Arasu Engineering College, Chennai Main Road, Kumbakonam,\nThanjavur District 612501",
+        "327"
+      ],
+      [
+        "40",
+        "3461",
+        "Arifa Institute of Technology(Formerly Haji sheik Ismail\nEngineering College), Esanoor, Keelaiyur Post, Thirukkuvalai\nTaluk, Nagapattinam",
+        "310"
+      ],
+      [
+        "41",
+        "3462",
+        "Ariyalur Engineering College, NH-227, Trichy-Chithambaram NH,\nKaruppur-Senapathy Post, Ariyalur District 621707",
+        "311"
+      ],
+      [
+        "42",
+        "2367",
+        "Arjun College of Technology, Chettiyakkapalayam,\nKinathukadavu, Coimbatore District 642120",
+        "182"
+      ],
+      [
+        "43",
+        "1503",
+        "Arulmigu Meenakshi Amman College of Engineering,\nVadamavandal,Thiruvannamalai District 604410",
+        "131"
+      ],
+      [
+        "44",
+        "2356",
+        "Arulmurugan College of Engineering, Karvazhi Road, Thennilai\nPost, Karur District 639206",
+        "176"
+      ],
+      [
+        "45",
+        "4944",
+        "Arunachala College of Engineering for Women, Thanka Gardens,\nManavilai, Vellichanthai, Nagercoil, Kanyakumari District 629203",
+        "395"
+      ],
+      [
+        "46",
+        "1504",
+        "Arunai Engineering College, Mathur, Thiruvannamalai District\n606603",
+        "132"
+      ],
+      [
+        "47",
+        "1423",
+        "Asan Memorial College of Engineering and\nTechnology,Chengalpattu-603 001.",
+        "110"
+      ],
+      [
+        "48",
+        "2338",
+        "Asian College of Engineering and Technology, Asian College\nRoad, Kondayampalayam, Near Saravanampatti, Coimbatore\nDistrict 641110",
+        "163"
+      ],
+      [
+        "49",
+        "3855",
+        "As-Salam College of Engineering and Technology,\nThirumangalakudi, Aduthurai, Thiruvidaimaruthur, Thanjavur\nDistrict 612102",
+        "359"
+      ]
+    ]
+  ]
+}

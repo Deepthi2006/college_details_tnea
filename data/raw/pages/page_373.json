@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 373,
+  "text": "3802 Shri Angalamman College of Engineering and Technology Siruganoor, Tiruchirappalli\nDistrict 621105\nName of the Dr.W.CHRISTRAJ Bank A/c No. 6368307000347\nPrincipal/Dean\nAddress RAMANAN NAGAR, Bank Name CANARABANK\nSIRUGANOOR(POST),TIRUCHIRAPPAL\nLI-621105 Distance in KM from 21\nDist.HQ\nNearest Railway Station SRIRANGAM\nTaluk MANACHANALLUR\nDistrict Tiruchirappalli Distance in KM from 15\nNearest Railway Station\nPincode 621105\nMinority Status No\nPhone/Fax 9790141513\nAutonomous Status No\nEmail-Id admin@sacet.edu.in\nWebsite WWW.SACET.EDU.IN.\nAntiphone 9790141513\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y g n it r a\nf\nt\no\nS e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2009 No -\nPermanent or Permanent Temporary\n2 CS 60 1993 No -\nRental (P/R)\n3 EE 30 2012 No -\nType of Veg Veg\n4 EC 30 1991 No -\nMess(Veg/NV)\n5 ME 120 1991 No -\nMess Bill 2500 2500\nRoom Rent 1250 1250\nElectricity Charges 500 500\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 12000\nCharges\n326",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.W.CHRISTRAJ"
+      ],
+      [
+        "Address",
+        "RAMANAN NAGAR,\nSIRUGANOOR(POST),TIRUCHIRAPPAL\nLI-621105"
+      ],
+      [
+        "Taluk",
+        "MANACHANALLUR"
+      ],
+      [
+        "District",
+        "Tiruchirappalli"
+      ],
+      [
+        "Pincode",
+        "621105"
+      ],
+      [
+        "Phone/Fax",
+        "9790141513"
+      ],
+      [
+        "Email-Id",
+        "admin@sacet.edu.in"
+      ],
+      [
+        "Website",
+        "WWW.SACET.EDU.IN."
+      ],
+      [
+        "Antiphone",
+        "9790141513"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "6368307000347"
+      ],
+      [
+        "Bank Name",
+        "CANARABANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "21"
+      ],
+      [
+        "Nearest Railway Station",
+        "SRIRANGAM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "15"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "1993",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "30",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "30",
+        "1991",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "1991",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Temporary"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "1250",
+        "1250"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "12000",
+        null
+      ]
+    ]
+  ]
+}

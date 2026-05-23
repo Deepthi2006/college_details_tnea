@@ -1,0 +1,215 @@
+{
+  "physical_page_num": 305,
+  "text": "2723 Velalar College of Engineering and Technology (Autonomous), Thindal Post, Erode\nDistrict 638009\nName of the DR M Jayaraman ME PhD FIE Bank A/c No. 12821152213\nPrincipal/Dean\nAddress Perundurai Road,Thindal Post,Erode Bank Name THE KARUR VYSYA BANK\nLIMITED\nDistance in KM from 4\nDist.HQ\nNearest Railway Station ERODE\nTaluk Erode\nDistrict Erode Distance in KM from 7\nNearest Railway Station\nPincode 638012\nMinority Status No\nPhone/Fax 4242244201\nAutonomous Status Yes\nEmail-Id principal@velalarengg.ac.in\nWebsite www.velalarengg.ac.in\nAntiphone 4242244202\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BM 120 2005 Yes 2022\nPermanent or Permanent Permanent\n2 CE 60 2012 No -\nRental (P/R)\n3 EC 180 2001 Yes 2022\nType of Veg Veg\n4 CS 120 2001 Yes 2022\nMess(Veg/NV)\n5 EE 60 2001 Yes 2022\nMess Bill 3000 3000\n6 MD 60 2018 No -\nRoom Rent 1000 1000\n7 ME 60 2012 No -\nElectricity Charges 100 100 8 IT 120 2002 Yes 2022\nCaution Deposit 0\nEstablishment 5800\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 4000\nCharges\nMax Transport 12000\nCharges\n258",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR M Jayaraman ME PhD FIE"
+      ],
+      [
+        "Address",
+        "Perundurai Road,Thindal Post,Erode"
+      ],
+      [
+        "Taluk",
+        "Erode"
+      ],
+      [
+        "District",
+        "Erode"
+      ],
+      [
+        "Pincode",
+        "638012"
+      ],
+      [
+        "Phone/Fax",
+        "4242244201"
+      ],
+      [
+        "Email-Id",
+        "principal@velalarengg.ac.in"
+      ],
+      [
+        "Website",
+        "www.velalarengg.ac.in"
+      ],
+      [
+        "Antiphone",
+        "4242244202"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "12821152213"
+      ],
+      [
+        "Bank Name",
+        "THE KARUR VYSYA BANK\nLIMITED"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "4"
+      ],
+      [
+        "Nearest Railway Station",
+        "ERODE"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BM",
+        "120",
+        "2005",
+        "Yes",
+        "2022"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "180",
+        "2001",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "CS",
+        "120",
+        "2001",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "EE",
+        "60",
+        "2001",
+        "Yes",
+        "2022"
+      ],
+      [
+        "6",
+        "MD",
+        "60",
+        "2018",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "ME",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "IT",
+        "120",
+        "2002",
+        "Yes",
+        "2022"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "5800",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "4000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "12000",
+        null
+      ]
+    ]
+  ]
+}

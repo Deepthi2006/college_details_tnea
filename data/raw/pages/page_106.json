@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 106,
+  "text": "1225 Loyola Institute of Technology, Mevaloorkuppam, B Village, Palanchoor, Nazarethpet\nPost, Chennai 600123\nName of the Dr. SUJATHA JAMUNA ANAND Bank A/c No. 551901010050518\nPrincipal/Dean\nAddress MEVALUR KUPPAM \"B\" VILLAGE, Bank Name UNION BANK OF INDIA\nPALANCHUR, NAZARETHPET POST\nDistance in KM from 20\nDist.HQ\nNearest Railway Station CHENNAI CENTRAL\nTaluk SRIPERUMBUDUR\nDistrict Kanchipuram Distance in KM from 25\nNearest Railway Station\nPincode 600123\nMinority Status Yes\nPhone/Fax 044 26811552 / 044 26811541\nAutonomous Status No\nEmail-Id litprincipaloffice@gmail.com\nWebsite www.litedu.in\nAntiphone 9840696274\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y g n it r a\nf\nt\no\nS e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2007 No -\nPermanent or Permanent Permanent\n2 EC 60 2003 No -\nRental (P/R)\n3 EE 60 2003 No -\nType of Both Both\n4 IT 60 2006 No -\nMess(Veg/NV)\n5 ME 60 2007 No -\nMess Bill 3500 3500\nRoom Rent 2000 2000\nElectricity Charges 200 200\nCaution Deposit 0\nEstablishment 1000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 25000\nCharges\nMax Transport 30000\nCharges\n59",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. SUJATHA JAMUNA ANAND"
+      ],
+      [
+        "Address",
+        "MEVALUR KUPPAM \"B\" VILLAGE,\nPALANCHUR, NAZARETHPET POST"
+      ],
+      [
+        "Taluk",
+        "SRIPERUMBUDUR"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "600123"
+      ],
+      [
+        "Phone/Fax",
+        "044 26811552 / 044 26811541"
+      ],
+      [
+        "Email-Id",
+        "litprincipaloffice@gmail.com"
+      ],
+      [
+        "Website",
+        "www.litedu.in"
+      ],
+      [
+        "Antiphone",
+        "9840696274"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "551901010050518"
+      ],
+      [
+        "Bank Name",
+        "UNION BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHENNAI CENTRAL"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "25"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2003",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2003",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "IT",
+        "60",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "2000",
+        "2000"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "25000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "30000",
+        null
+      ]
+    ]
+  ]
+}

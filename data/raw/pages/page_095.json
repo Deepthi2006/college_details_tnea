@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 95,
+  "text": "1207 Kings Engineering College, Sriperumpudur Taluk, Kancheepuram District 602105\nName of the Dr. T. JOHN ORAL BHASKAR Bank A/c No. 30419256944\nPrincipal/Dean\nAddress IRUNGATTUKOTTAI Bank Name STATEBANK OF INDIA\nDistance in KM from 34\nDist.HQ\nNearest Railway Station CHENNAI CENTRAL\nTaluk SRIPERUMBUDUR\nDistrict Kanchipuram Distance in KM from 35\nNearest Railway Station\nPincode 602117\nMinority Status Yes\nPhone/Fax 044-71224402\nAutonomous Status No\nEmail-Id principal@kingsedu.ac.in\nWebsite www.kingsedu.ac.in\nAntiphone 9444047238\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AD 60 2021 No -\nPermanent or Permanent Permanent\nRental (P/R) 2 BM 60 2019 No -\n3 CS 120 2001 Yes 2022\nType of Both Both\n4 EC 90 2001 Yes 2021\nMess(Veg/NV)\n5 IT 120 2006 No -\nMess Bill 2200 2200\n6 ME 60 2001 No -\nRoom Rent 2000 2000\n7 RM 30 2019 No -\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 0\nCharges\nMax Transport 0\nCharges\n48",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. T. JOHN ORAL BHASKAR"
+      ],
+      [
+        "Address",
+        "IRUNGATTUKOTTAI"
+      ],
+      [
+        "Taluk",
+        "SRIPERUMBUDUR"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "602117"
+      ],
+      [
+        "Phone/Fax",
+        "044-71224402"
+      ],
+      [
+        "Email-Id",
+        "principal@kingsedu.ac.in"
+      ],
+      [
+        "Website",
+        "www.kingsedu.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9444047238"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "30419256944"
+      ],
+      [
+        "Bank Name",
+        "STATEBANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "34"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHENNAI CENTRAL"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "35"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\noe\nrk\npa\npt\nAn\nI",
+        "f\no\ng\nf o ne\nit s\nr a e r a t r u o\nYSC",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nito\nat\ntp\nidU\ned\nr c ila\nc\nAV"
+      ],
+      [
+        "1",
+        "AD",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "BM",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "120",
+        "2001",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "EC",
+        "90",
+        "2001",
+        "Yes",
+        "2021"
+      ],
+      [
+        "5",
+        "IT",
+        "120",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "RM",
+        "30",
+        "2019",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2200",
+        "2200"
+      ],
+      [
+        "Room Rent",
+        "2000",
+        "2000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "0",
+        null
+      ]
+    ]
+  ]
+}

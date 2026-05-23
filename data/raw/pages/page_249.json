@@ -1,0 +1,231 @@
+{
+  "physical_page_num": 249,
+  "text": "2618 Sona College of Technology (Autonomous), Suramangalam Post, Salem District\n636005\nName of the DR.S.R.R.SENTHIL KUMAR Bank A/c No. 500101011503129\nPrincipal/Dean\nAddress Suramangalam Main Road Bank Name City Union Bank\nDistance in KM from 3\nDist.HQ\nNearest Railway Station Salem\nTaluk Salem\nDistrict Salem Distance in KM from 1\nNearest Railway Station\nPincode 636005\nMinority Status No\nPhone/Fax 4274099999\nAutonomous Status Yes\nEmail-Id admission@sonatech.ac.in\nWebsite admission@sonatech.ac.in\nAntiphone 9443799350\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 11 60 2020 No -\nPermanent or Permanent Permanent\n2 BM 60 2019 No -\nRental (P/R)\n3 FT 60 2005 Yes 2022\nType of Veg Veg\n4 ME 150 1997 Yes 2022\nMess(Veg/NV)\n5 MC 60 2018 No -\nMess Bill 3450 3450\n6 CE 90 2003 Yes 2022\nRoom Rent 1700 1700\n7 CS 180 1997 Yes 2022\nElectricity Charges 950 950 8 EC 150 1999 Yes 2022\n9 EE 120 1997 Yes 2022\nCaution Deposit 3000\n10 IT 120 1998 Yes 2022\nEstablishment 11000\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 12500\nCharges\nMax Transport 14000\nCharges\n202",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR.S.R.R.SENTHIL KUMAR"
+      ],
+      [
+        "Address",
+        "Suramangalam Main Road"
+      ],
+      [
+        "Taluk",
+        "Salem"
+      ],
+      [
+        "District",
+        "Salem"
+      ],
+      [
+        "Pincode",
+        "636005"
+      ],
+      [
+        "Phone/Fax",
+        "4274099999"
+      ],
+      [
+        "Email-Id",
+        "admission@sonatech.ac.in"
+      ],
+      [
+        "Website",
+        "admission@sonatech.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9443799350"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "500101011503129"
+      ],
+      [
+        "Bank Name",
+        "City Union Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "3"
+      ],
+      [
+        "Nearest Railway Station",
+        "Salem"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "1"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "11",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "BM",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "FT",
+        "60",
+        "2005",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "ME",
+        "150",
+        "1997",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "MC",
+        "60",
+        "2018",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CE",
+        "90",
+        "2003",
+        "Yes",
+        "2022"
+      ],
+      [
+        "7",
+        "CS",
+        "180",
+        "1997",
+        "Yes",
+        "2022"
+      ],
+      [
+        "8",
+        "EC",
+        "150",
+        "1999",
+        "Yes",
+        "2022"
+      ],
+      [
+        "9",
+        "EE",
+        "120",
+        "1997",
+        "Yes",
+        "2022"
+      ],
+      [
+        "10",
+        "IT",
+        "120",
+        "1998",
+        "Yes",
+        "2022"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3450",
+        "3450"
+      ],
+      [
+        "Room Rent",
+        "1700",
+        "1700"
+      ],
+      [
+        "Electricity Charges",
+        "950",
+        "950"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "11000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "12500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "14000",
+        null
+      ]
+    ]
+  ]
+}

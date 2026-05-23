@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 414,
+  "text": "3920 Sudharsan Engineering College, Sathiyamangalam Post, Pudukkottai District 622501\nName of the Dr.S.KARTHIKEYAN Bank A/c No. 1216101048772\nPrincipal/Dean\nAddress Sathiyamangalam, Pudukkottai Bank Name Canara Bank\nDistance in KM from 13\nDist.HQ\nNearest Railway Station Pudukkottai\nTaluk Kulathur\nDistrict Pudukkottai Distance in KM from 15\nNearest Railway Station\nPincode 622501\nMinority Status No\nPhone/Fax 7339039290\nAutonomous Status No\nEmail-Id principal@sudharsan.net.in\nWebsite www.sec.ac.in\nAntiphone 9976048175\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 30 2005 No -\nPermanent or Permanent Permanent\n2 CS 60 2000 No -\nRental (P/R)\n3 EC 30 2000 No -\nType of Veg Veg\n4 EE 30 2000 No -\nMess(Veg/NV)\n5 ME 60 2000 No -\nMess Bill 3500 3500\n6 AD 60 2020 No -\nRoom Rent 1000 1000\nElectricity Charges 500 500\nCaution Deposit 2000\nEstablishment 3500\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 9500\nCharges\nMax Transport 23000\nCharges\n367",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.S.KARTHIKEYAN"
+      ],
+      [
+        "Address",
+        "Sathiyamangalam, Pudukkottai"
+      ],
+      [
+        "Taluk",
+        "Kulathur"
+      ],
+      [
+        "District",
+        "Pudukkottai"
+      ],
+      [
+        "Pincode",
+        "622501"
+      ],
+      [
+        "Phone/Fax",
+        "7339039290"
+      ],
+      [
+        "Email-Id",
+        "principal@sudharsan.net.in"
+      ],
+      [
+        "Website",
+        "www.sec.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9976048175"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1216101048772"
+      ],
+      [
+        "Bank Name",
+        "Canara Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "13"
+      ],
+      [
+        "Nearest Railway Station",
+        "Pudukkottai"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "15"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "30",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "30",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "AD",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "9500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "23000",
+        null
+      ]
+    ]
+  ]
+}

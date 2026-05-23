@@ -1,0 +1,183 @@
+{
+  "physical_page_num": 259,
+  "text": "2630 Chettinad College of Engineering and Technology, NH-67, Trichy Main Road, Puliyur C\nF, Karur District 639114\nName of the Dr.A.Punitha Bank A/c No. 1143115000022100\nPrincipal/Dean\nAddress Chettinad College of Engineering and Bank Name Karur Vysya Bank\nTechnology, NH-67. Karur-Trichy\nHighways, Puliyur CF Distance in KM from 8\nDist.HQ\nNearest Railway Station Karur Junction\nTaluk Karur\nDistrict Karur Distance in KM from 7\nNearest Railway Station\nPincode 639114\nMinority Status No\nPhone/Fax 9360702630\nAutonomous Status No\nEmail-Id principalccet@chettinadtech.ac.in\nWebsite www.chettinadtech.ac.in\nAntiphone 9345002630\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C r e h t e h\nB\nW\nNd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2007 No -\nPermanent or Permanent Permanent\n2 EC 60 2007 No -\nRental (P/R)\n3 EE 60 2008 No -\nType of Both Both\n4 ME 60 2011 No -\nMess(Veg/NV)\nMess Bill 3000 3000\nRoom Rent 1500 1500\nElectricity Charges 208 208\nCaution Deposit 1500\nEstablishment 1500\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 10200\nCharges\nMax Transport 10200\nCharges\n212",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.A.Punitha"
+      ],
+      [
+        "Address",
+        "Chettinad College of Engineering and\nTechnology, NH-67. Karur-Trichy\nHighways, Puliyur CF"
+      ],
+      [
+        "Taluk",
+        "Karur"
+      ],
+      [
+        "District",
+        "Karur"
+      ],
+      [
+        "Pincode",
+        "639114"
+      ],
+      [
+        "Phone/Fax",
+        "9360702630"
+      ],
+      [
+        "Email-Id",
+        "principalccet@chettinadtech.ac.in"
+      ],
+      [
+        "Website",
+        "www.chettinadtech.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9345002630"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1143115000022100"
+      ],
+      [
+        "Bank Name",
+        "Karur Vysya Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "8"
+      ],
+      [
+        "Nearest Railway Station",
+        "Karur Junction"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1500",
+        "1500"
+      ],
+      [
+        "Electricity Charges",
+        "208",
+        "208"
+      ],
+      [
+        "Caution Deposit",
+        "1500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "10200",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "10200",
+        null
+      ]
+    ]
+  ]
+}

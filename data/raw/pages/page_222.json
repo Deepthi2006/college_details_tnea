@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 222,
+  "text": "2355 Cheran College of Engineering, Karur-Coimbatore Main Road, NH-67, K.Paramathi\nPost, Aravakurichi Taluk, Karur District 639111\nName of the Dr R Baskaran Bank A/c No. 87150050800855\nPrincipal/Dean\nAddress Karur - Coimbatore Main Road,NH- Bank Name Tamilnad Mercantile Bank\n67,K.Paramathi Ltd\nDistance in KM from 20\nDist.HQ\nNearest Railway Station Karur\nTaluk Pugalur\nDistrict Karur Distance in KM from 21\nNearest Railway Station\nPincode 639111\nMinority Status No\nPhone/Fax 8754873931\nAutonomous Status No\nEmail-Id principalcheran@gmail.com\nWebsite www.cheran.ac.in\nAntiphone 8667651001\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2012 No -\nPermanent or Permanent Permanent\n2 CE 60 2012 No -\nRental (P/R)\n3 EC 60 2012 No -\nType of Both Both\n4 EE 60 2012 No -\nMess(Veg/NV)\n5 ME 60 2012 No -\nMess Bill 3500 3500\nRoom Rent 1500 1500\nElectricity Charges 0 0\nCaution Deposit 5000\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 20000\nCharges\n175",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr R Baskaran"
+      ],
+      [
+        "Address",
+        "Karur - Coimbatore Main Road,NH-\n67,K.Paramathi"
+      ],
+      [
+        "Taluk",
+        "Pugalur"
+      ],
+      [
+        "District",
+        "Karur"
+      ],
+      [
+        "Pincode",
+        "639111"
+      ],
+      [
+        "Phone/Fax",
+        "8754873931"
+      ],
+      [
+        "Email-Id",
+        "principalcheran@gmail.com"
+      ],
+      [
+        "Website",
+        "www.cheran.ac.in"
+      ],
+      [
+        "Antiphone",
+        "8667651001"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "87150050800855"
+      ],
+      [
+        "Bank Name",
+        "Tamilnad Mercantile Bank\nLtd"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "Karur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "21"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "1500",
+        "1500"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "20000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 151,
+  "text": "1415 T S M Jain College of Technology, Melur Village, Kallakurichi, Kallakurichi District\n606201\nName of the Dr.SRIMATHI Bank A/c No. 912010013735134\nPrincipal/Dean\nAddress MELUR ,KALLAKURICHI Bank Name AXIS BANK\nDistance in KM from 15\nDist.HQ\nNearest Railway Station Chinna Salem\nTaluk Chinna salem\nDistrict Kallakurichi Distance in KM from 10\nNearest Railway Station\nPincode 606201\nMinority Status No\nPhone/Fax 9444114911\nAutonomous Status No\nEmail-Id tsmjaincot@gmail.com\nWebsite www.tsmjain.in\nAntiphone 9600442778\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 30 2010 No -\nPermanent or Permanent Permanent\n2 CE 60 2010 No -\nRental (P/R)\n3 EE 60 2010 No -\nType of Veg Veg\n4 EC 30 2010 No -\nMess(Veg/NV)\n5 ME 60 2010 No -\nMess Bill 3000 3000\nRoom Rent 500 500\nElectricity Charges 250 250\nCaution Deposit 5000\nEstablishment\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 7500\nCharges\nMax Transport 15000\nCharges\n104",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.SRIMATHI"
+      ],
+      [
+        "Address",
+        "MELUR ,KALLAKURICHI"
+      ],
+      [
+        "Taluk",
+        "Chinna salem"
+      ],
+      [
+        "District",
+        "Kallakurichi"
+      ],
+      [
+        "Pincode",
+        "606201"
+      ],
+      [
+        "Phone/Fax",
+        "9444114911"
+      ],
+      [
+        "Email-Id",
+        "tsmjaincot@gmail.com"
+      ],
+      [
+        "Website",
+        "www.tsmjain.in"
+      ],
+      [
+        "Antiphone",
+        "9600442778"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "912010013735134"
+      ],
+      [
+        "Bank Name",
+        "AXIS BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "15"
+      ],
+      [
+        "Nearest Railway Station",
+        "Chinna Salem"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "10"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "250",
+        "250"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "7500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "15000",
+        null
+      ]
+    ]
+  ]
+}

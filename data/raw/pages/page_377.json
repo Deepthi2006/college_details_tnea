@@ -1,0 +1,215 @@
+{
+  "physical_page_num": 377,
+  "text": "3806 E G S Pillay Engineering College (Autonomous), Nagapattinam District 611002\nName of the Dr.S.RAMABALAN Bank A/c No. 486360000000198\nPrincipal/Dean\nAddress Old Nagore Road, Thethi Village, Bank Name Lakshmi Vilas Bank\nNagore, Nagapattinam.\nDistance in KM from 1\nDist.HQ\nNearest Railway Station Nagore\nTaluk Nagapattinam\nDistrict Nagapattinam Distance in KM from 2\nNearest Railway Station\nPincode 611002\nMinority Status No\nPhone/Fax 04365 251112\nAutonomous Status Yes\nEmail-Id principal.egspec@gmail.com\nWebsite www.egspec.org\nAntiphone 824842749\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BM 60 2019 No -\nPermanent or Permanent Permanent\n2 CE 60 2011 Yes 2022\nRental (P/R)\n3 CB 60 2020 No -\nType of Both Both\n4 CS 120 1995 Yes 2022\nMess(Veg/NV)\n5 EC 120 2004 Yes 2022\nMess Bill 2300 2300\n6 EE 60 2000 Yes 2022\nRoom Rent 500 500\n7 IT 60 2000 Yes 2022\nElectricity Charges 200 200 8 ME 120 1995 Yes 2022\nCaution Deposit 6000\nEstablishment 0\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 2800\nCharges\nMax Transport 12000\nCharges\n330",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.S.RAMABALAN"
+      ],
+      [
+        "Address",
+        "Old Nagore Road, Thethi Village,\nNagore, Nagapattinam."
+      ],
+      [
+        "Taluk",
+        "Nagapattinam"
+      ],
+      [
+        "District",
+        "Nagapattinam"
+      ],
+      [
+        "Pincode",
+        "611002"
+      ],
+      [
+        "Phone/Fax",
+        "04365 251112"
+      ],
+      [
+        "Email-Id",
+        "principal.egspec@gmail.com"
+      ],
+      [
+        "Website",
+        "www.egspec.org"
+      ],
+      [
+        "Antiphone",
+        "824842749"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "486360000000198"
+      ],
+      [
+        "Bank Name",
+        "Lakshmi Vilas Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "1"
+      ],
+      [
+        "Nearest Railway Station",
+        "Nagore"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "2"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BM",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2011",
+        "Yes",
+        "2022"
+      ],
+      [
+        "3",
+        "CB",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CS",
+        "120",
+        "1995",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "EC",
+        "120",
+        "2004",
+        "Yes",
+        "2022"
+      ],
+      [
+        "6",
+        "EE",
+        "60",
+        "2000",
+        "Yes",
+        "2022"
+      ],
+      [
+        "7",
+        "IT",
+        "60",
+        "2000",
+        "Yes",
+        "2022"
+      ],
+      [
+        "8",
+        "ME",
+        "120",
+        "1995",
+        "Yes",
+        "2022"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2300",
+        "2300"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "6000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "2800",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "12000",
+        null
+      ]
+    ]
+  ]
+}

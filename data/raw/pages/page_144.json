@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 144,
+  "text": "1407 G K M College of Engineering and Technology, Alappakkam-Mappedu Road, Chennai\n600063\nName of the DR. NS BHUVANESWARI Bank A/c No. 287050011562\nPrincipal/Dean\nAddress GKM NAGAR, ALAPAKKAM, NEW Bank Name PUNJAB NATIONAL BANK\nPERUNGALATHUR,\nDistance in KM from 25\nDist.HQ\nNearest Railway Station PERUNGALATHUR\nTaluk TAMBARAM\nDistrict Chengalpattu Distance in KM from 4\nNearest Railway Station\nPincode 600063\nMinority Status No\nPhone/Fax 4422792403\nAutonomous Status No\nEmail-Id principal@gkmcet.net.in\nWebsite www.gkmcet.net.in\nAntiphone 9444963403\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BM 60 2014 No -\nPermanent or Permanent Permanent\n2 CE 30 2009 No -\nRental (P/R)\n3 CS 60 1996 No -\nType of Both Both\n4 EC 30 1996 No -\nMess(Veg/NV)\n5 EE 30 1997 No -\nMess Bill 5250 5250\n6 ME 30 1996 No -\nRoom Rent 650 650\n7 MR 40 2006 No -\nElectricity Charges 750 750\nCaution Deposit 0\nEstablishment 1500\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 15000\nCharges\nMax Transport 23000\nCharges\n97",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR. NS BHUVANESWARI"
+      ],
+      [
+        "Address",
+        "GKM NAGAR, ALAPAKKAM, NEW\nPERUNGALATHUR,"
+      ],
+      [
+        "Taluk",
+        "TAMBARAM"
+      ],
+      [
+        "District",
+        "Chengalpattu"
+      ],
+      [
+        "Pincode",
+        "600063"
+      ],
+      [
+        "Phone/Fax",
+        "4422792403"
+      ],
+      [
+        "Email-Id",
+        "principal@gkmcet.net.in"
+      ],
+      [
+        "Website",
+        "www.gkmcet.net.in"
+      ],
+      [
+        "Antiphone",
+        "9444963403"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "287050011562"
+      ],
+      [
+        "Bank Name",
+        "PUNJAB NATIONAL BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "25"
+      ],
+      [
+        "Nearest Railway Station",
+        "PERUNGALATHUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "4"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BM",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "60",
+        "1996",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "30",
+        "1996",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EE",
+        "30",
+        "1997",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "30",
+        "1996",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "MR",
+        "40",
+        "2006",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "5250",
+        "5250"
+      ],
+      [
+        "Room Rent",
+        "650",
+        "650"
+      ],
+      [
+        "Electricity Charges",
+        "750",
+        "750"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "15000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "23000",
+        null
+      ]
+    ]
+  ]
+}

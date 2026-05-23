@@ -1,0 +1,159 @@
+{
+  "physical_page_num": 80,
+  "text": "1135 Aalim Muhammed Salegh Academy of Architecture, Muthapudupet, Avadi IAF,\nChennai 600055\nName of the PROF.GIRIRAJAN ARUMUGAM Bank A/c No. 520101021592231\nPrincipal/Dean\nAddress AALIM MUHAMMED SALEGH Bank Name UNION BANK OF INDIA\nACADEMY OF ARCHITECTURE ANNA SALAI\nMUTHAPUDUPET AVADI, I A F, Distance in KM from 20\nCHENNAI-600055. Dist.HQ\nNearest Railway Station PATTABIRAM MILITARY\nTaluk AVADI\nSIDING 'E' DEPOT\nDistrict Tiruvallur Distance in KM from 1\nNearest Railway Station\nPincode 600055\nMinority Status Yes\nPhone/Fax 044-26842333\nAutonomous Status No\nEmail-Id ams.aa.tn37@gmail.com\nWebsite www.amsarch.ac.in\nAntiphone 9551071786\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AR 80 2011 No -\nPermanent or Permanent Permanent\nRental (P/R)\nType of Both Both\nMess(Veg/NV)\nMess Bill 44000 44000\nRoom Rent 18000 18000\nElectricity Charges 3000 3000\nCaution Deposit 1000\nEstablishment 0\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 30000\nCharges\nMax Transport 35000\nCharges\n33",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "PROF.GIRIRAJAN ARUMUGAM"
+      ],
+      [
+        "Address",
+        "AALIM MUHAMMED SALEGH\nACADEMY OF ARCHITECTURE\nMUTHAPUDUPET AVADI, I A F,\nCHENNAI-600055."
+      ],
+      [
+        "Taluk",
+        "AVADI"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "600055"
+      ],
+      [
+        "Phone/Fax",
+        "044-26842333"
+      ],
+      [
+        "Email-Id",
+        "ams.aa.tn37@gmail.com"
+      ],
+      [
+        "Website",
+        "www.amsarch.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9551071786"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "520101021592231"
+      ],
+      [
+        "Bank Name",
+        "UNION BANK OF INDIA\nANNA SALAI"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "PATTABIRAM MILITARY\nSIDING 'E' DEPOT"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "1"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AR",
+        "80",
+        "2011",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "44000",
+        "44000"
+      ],
+      [
+        "Room Rent",
+        "18000",
+        "18000"
+      ],
+      [
+        "Electricity Charges",
+        "3000",
+        "3000"
+      ],
+      [
+        "Caution Deposit",
+        "1000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "30000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "35000",
+        null
+      ]
+    ]
+  ]
+}

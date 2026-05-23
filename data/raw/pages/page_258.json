@@ -1,0 +1,175 @@
+{
+  "physical_page_num": 258,
+  "text": "2629 Sengunthar College of Engineering, Tiruchengode, Namakkal District 637205\nName of the Dr.R.Satish Kumar Bank A/c No. 1194140000000020\nPrincipal/Dean\nAddress Sathinaickanpalayam, Bank Name Karur Vysya Bank\nKumaramangalam Post,\nTiruchengode , Namakkal - 637 205 Distance in KM from 31\nDist.HQ\nNearest Railway Station Erode\nTaluk Tiruchengode\nDistrict Namakkal Distance in KM from 25\nNearest Railway Station\nPincode 637205\nMinority Status No\nPhone/Fax 9366653347\nAutonomous Status No\nEmail-Id info@scew.org\nWebsite www.scew.org\nAntiphone 9366653349\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C r e h t e h\nB\nW\nNd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 IT 60 2007 No -\nPermanent or Permanent Permanent\n2 RM 60 2019 No -\nRental (P/R)\n3 MD 120 2007 No -\nType of Both Both\nMess(Veg/NV)\nMess Bill 2330 2330\nRoom Rent 1160 1160\nElectricity Charges 350 350\nCaution Deposit 0\nEstablishment 3000\nCharges\nAdmission Fee 250\nTransport Yes\nFacilities(Y/N)\nMin Transport 5000\nCharges\nMax Transport 15000\nCharges\n211",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.R.Satish Kumar"
+      ],
+      [
+        "Address",
+        "Sathinaickanpalayam,\nKumaramangalam Post,\nTiruchengode , Namakkal - 637 205"
+      ],
+      [
+        "Taluk",
+        "Tiruchengode"
+      ],
+      [
+        "District",
+        "Namakkal"
+      ],
+      [
+        "Pincode",
+        "637205"
+      ],
+      [
+        "Phone/Fax",
+        "9366653347"
+      ],
+      [
+        "Email-Id",
+        "info@scew.org"
+      ],
+      [
+        "Website",
+        "www.scew.org"
+      ],
+      [
+        "Antiphone",
+        "9366653349"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1194140000000020"
+      ],
+      [
+        "Bank Name",
+        "Karur Vysya Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "31"
+      ],
+      [
+        "Nearest Railway Station",
+        "Erode"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "25"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "IT",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "RM",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "MD",
+        "120",
+        "2007",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2330",
+        "2330"
+      ],
+      [
+        "Room Rent",
+        "1160",
+        "1160"
+      ],
+      [
+        "Electricity Charges",
+        "350",
+        "350"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "250",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "15000",
+        null
+      ]
+    ]
+  ]
+}

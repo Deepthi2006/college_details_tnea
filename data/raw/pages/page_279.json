@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 279,
+  "text": "2657 Paavai College of Technology, NH-7, Pachal Post, Namakkal District 637018\nName of the Dr. K. SELVI Bank A/c No. 510101002925884\nPrincipal/Dean\nAddress NH-44, PAAVAI NAGAR, PACHAL Bank Name UBIN0902021\nPOST, NAMAKKAL TK & DT 637018\nDistance in KM from 20\nDist.HQ\nNearest Railway Station RASIPURAM\nTaluk NAMAKKAL\nDistrict Namakkal Distance in KM from 7\nNearest Railway Station\nPincode 637018\nMinority Status No\nPhone/Fax 4286243068\nAutonomous Status No\nEmail-Id pctprincipal@paavai.edu.in\nWebsite http://pct.paavai.edu.in\nAntiphone 9842649888\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BT 60 2020 No -\nPermanent or Permanent Permanent\n2 CS 60 2011 No -\nRental (P/R)\n3 CE 60 2009 No -\nType of Veg Veg\n4 RM 60 2020 No -\nMess(Veg/NV)\n5 EC 60 2009 No -\nMess Bill 3550 3550\n6 ME 60 2009 No -\nRoom Rent 950 950\nElectricity Charges 400 400\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 3600\nCharges\nMax Transport 18700\nCharges\n232",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. K. SELVI"
+      ],
+      [
+        "Address",
+        "NH-44, PAAVAI NAGAR, PACHAL\nPOST, NAMAKKAL TK & DT 637018"
+      ],
+      [
+        "Taluk",
+        "NAMAKKAL"
+      ],
+      [
+        "District",
+        "Namakkal"
+      ],
+      [
+        "Pincode",
+        "637018"
+      ],
+      [
+        "Phone/Fax",
+        "4286243068"
+      ],
+      [
+        "Email-Id",
+        "pctprincipal@paavai.edu.in"
+      ],
+      [
+        "Website",
+        "http://pct.paavai.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9842649888"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "510101002925884"
+      ],
+      [
+        "Bank Name",
+        "UBIN0902021"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "RASIPURAM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BT",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "RM",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3550",
+        "3550"
+      ],
+      [
+        "Room Rent",
+        "950",
+        "950"
+      ],
+      [
+        "Electricity Charges",
+        "400",
+        "400"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "3600",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18700",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 163,
+  "text": "1432 Rajalakshmi Institute of Technology, Irulapalayam, Kuthampakkam Post, Thiruvallur\nDistrict 602107\nName of the Dr.P.K.Nagarajan Bank A/c No. 778346422\nPrincipal/Dean\nAddress Rajalakshmi Institute of Technology, Bank Name INDIAN BANK\nPoonamallee, Chennai - 600124\nDistance in KM from 25\nDist.HQ\nNearest Railway Station Chennai Central\nTaluk Poonamallee\nDistrict Tiruvallur Distance in KM from 32\nNearest Railway Station\nPincode 600124\nMinority Status Yes\nPhone/Fax 044-67181600/01\nAutonomous Status No\nEmail-Id mail@ritchennai.edu.in\nWebsite www.ritchennai.org\nAntiphone 9942499678\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 180 2008 Yes 2022\nPermanent or Permanent Permanent\n2 ME 60 2008 Yes 2022\nRental (P/R)\n3 EC 120 2008 Yes 2024\nType of Veg Veg\n4 CO 60 2020 No -\nMess(Veg/NV)\n5 AD 180 2020 No -\nMess Bill 3500 3500\n6 CB 60 2021 No -\nRoom Rent 2334 2334\nElectricity Charges 500 500\nCaution Deposit 0\nEstablishment 1000\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 42000\nCharges\nMax Transport 42000\nCharges\n116",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.P.K.Nagarajan"
+      ],
+      [
+        "Address",
+        "Rajalakshmi Institute of Technology,\nPoonamallee, Chennai - 600124"
+      ],
+      [
+        "Taluk",
+        "Poonamallee"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "600124"
+      ],
+      [
+        "Phone/Fax",
+        "044-67181600/01"
+      ],
+      [
+        "Email-Id",
+        "mail@ritchennai.edu.in"
+      ],
+      [
+        "Website",
+        "www.ritchennai.org"
+      ],
+      [
+        "Antiphone",
+        "9942499678"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "778346422"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "25"
+      ],
+      [
+        "Nearest Railway Station",
+        "Chennai Central"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "32"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "180",
+        "2008",
+        "Yes",
+        "2022"
+      ],
+      [
+        "2",
+        "ME",
+        "60",
+        "2008",
+        "Yes",
+        "2022"
+      ],
+      [
+        "3",
+        "EC",
+        "120",
+        "2008",
+        "Yes",
+        "2024"
+      ],
+      [
+        "4",
+        "CO",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "AD",
+        "180",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CB",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "2334",
+        "2334"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "42000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "42000",
+        null
+      ]
+    ]
+  ]
+}

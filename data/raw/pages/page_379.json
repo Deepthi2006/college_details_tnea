@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 379,
+  "text": "3808 Jayaram College of Engineering and Technology , Pagalavadi Post, Tiruchirappalli\nDistrict 621014\nName of the Dr.K.R.THANGADURAI Bank A/c No. 1224101026985\nPrincipal/Dean M.Tech.,Ph.D.,\nAddress Karattampatti- Pagalavadi (Po) Bank Name CANARA BANK\nThuraiyur - Tk Tiruchirappalli\nDistance in KM from 30\nDist.HQ\nNearest Railway Station 30\nTaluk Thuraiyur\nDistrict Tiruchirappalli Distance in KM from 30\nNearest Railway Station\nPincode 621014\nMinority Status No\nPhone/Fax 04327-230270\nAutonomous Status No\nEmail-Id principal@jayaramcet.edu.in\nWebsite www.jayaramcet.edu.in\nAntiphone 9750962261\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2010 No -\nPermanent or Permanent Permanent\n2 CS 60 1994 No -\nRental (P/R)\n3 EC 60 1994 No -\nType of Non-Veg Non-Veg\n4 EE 60 2005 No -\nMess(Veg/NV)\n5 IT 30 1996 No -\nMess Bill 2000 2000\n6 ME 60 1994 No -\nRoom Rent 1000 1000\nElectricity Charges 250 250\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 250\nTransport Yes\nFacilities(Y/N)\nMin Transport 2800\nCharges\nMax Transport 18800\nCharges\n332",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.K.R.THANGADURAI\nM.Tech.,Ph.D.,"
+      ],
+      [
+        "Address",
+        "Karattampatti- Pagalavadi (Po)\nThuraiyur - Tk Tiruchirappalli"
+      ],
+      [
+        "Taluk",
+        "Thuraiyur"
+      ],
+      [
+        "District",
+        "Tiruchirappalli"
+      ],
+      [
+        "Pincode",
+        "621014"
+      ],
+      [
+        "Phone/Fax",
+        "04327-230270"
+      ],
+      [
+        "Email-Id",
+        "principal@jayaramcet.edu.in"
+      ],
+      [
+        "Website",
+        "www.jayaramcet.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9750962261"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1224101026985"
+      ],
+      [
+        "Bank Name",
+        "CANARA BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "30"
+      ],
+      [
+        "Nearest Railway Station",
+        "30"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "30"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "1994",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "1994",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "IT",
+        "30",
+        "1996",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "60",
+        "1994",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Non-Veg",
+        "Non-Veg"
+      ],
+      [
+        "Mess Bill",
+        "2000",
+        "2000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "250",
+        "250"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "250",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "2800",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18800",
+        null
+      ]
+    ]
+  ]
+}

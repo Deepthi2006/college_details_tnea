@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 382,
+  "text": "3811 M I E T Engineering College, Trichy-Pudukkottai Road, Tiruchirappalli District 620007\nName of the Dr. A. NAVEEN SAIT, M.E.,Ph.D., Bank A/c No. 531124488\nPrincipal/Dean\nAddress Trichy - Pudukkottai Main Road Bank Name Indian Bank\nDistance in KM from 8\nDist.HQ\nNearest Railway Station Tiruchirappalli\nTaluk Tiruverumbur\nDistrict Tiruchirappalli Distance in KM from 8\nNearest Railway Station\nPincode 620007\nMinority Status Yes\nPhone/Fax 4312660302\nAutonomous Status No\nEmail-Id contact@miet.edu\nWebsite www.miet.edu\nAntiphone 9443448800\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C r e h t e h\nB\nW\nNd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2006 No -\nPermanent or Permanent Permanent\n2 CS 120 1998 Yes 2022\nRental (P/R)\n3 EE 60 1998 Yes 2022\nType of Both Both\n4 EC 60 2001 No -\nMess(Veg/NV)\n5 ME 120 1998 Yes 2022\nMess Bill 4500 4500\nRoom Rent 500 500\nElectricity Charges 500 500\nCaution Deposit 3000\nEstablishment 10000\nCharges\nAdmission Fee 3000\nTransport Yes\nFacilities(Y/N)\nMin Transport 5600\nCharges\nMax Transport 22000\nCharges\n335",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. A. NAVEEN SAIT, M.E.,Ph.D.,"
+      ],
+      [
+        "Address",
+        "Trichy - Pudukkottai Main Road"
+      ],
+      [
+        "Taluk",
+        "Tiruverumbur"
+      ],
+      [
+        "District",
+        "Tiruchirappalli"
+      ],
+      [
+        "Pincode",
+        "620007"
+      ],
+      [
+        "Phone/Fax",
+        "4312660302"
+      ],
+      [
+        "Email-Id",
+        "contact@miet.edu"
+      ],
+      [
+        "Website",
+        "www.miet.edu"
+      ],
+      [
+        "Antiphone",
+        "9443448800"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "531124488"
+      ],
+      [
+        "Bank Name",
+        "Indian Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "8"
+      ],
+      [
+        "Nearest Railway Station",
+        "Tiruchirappalli"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "8"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "120",
+        "1998",
+        "Yes",
+        "2022"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "1998",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "1998",
+        "Yes",
+        "2022"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4500",
+        "4500"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "10000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "3000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5600",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "22000",
+        null
+      ]
+    ]
+  ]
+}

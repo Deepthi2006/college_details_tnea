@@ -1,0 +1,215 @@
+{
+  "physical_page_num": 304,
+  "text": "2722 Sri Krishna College of Technology (Autonomous), Kovaipudur Post, Coimbatore\nDistrict 641042\nName of the Dr SRINIVASAN ALAVANDAR Bank A/c No. 32073956338\nPrincipal/Dean\nAddress KOVAIPUDUR COIMBATORE Bank Name STATE BANK OF INDIA\nDistance in KM from 10\nDist.HQ\nNearest Railway Station COIMBATORE\nTaluk COIMBATORE SOUTH\nDistrict Coimbatore Distance in KM from 10\nNearest Railway Station\nPincode 641042\nMinority Status No\nPhone/Fax 0422 2984567 2984568/2607359\nAutonomous Status Yes\nEmail-Id info@skct.edu.in\nWebsite www.skct.edu.in\nAntiphone 9994051191\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 1985 Yes 2022\nPermanent or Permanent Permanent\n2 CS 180 1998 Yes 2022\nRental (P/R)\n3 EC 180 1985 Yes 2022\nType of Veg Veg\n4 EE 120 2000 Yes 2022\nMess(Veg/NV)\n5 IC 60 2010 Yes 2022\nMess Bill 4000 4000\n6 IT 120 1999 No -\nRoom Rent 2500 2500\n7 ME 120 1985 No -\nElectricity Charges 1000 1000 8 AD 60 2021 No -\nCaution Deposit 0\nEstablishment 10000\nCharges\nAdmission Fee 3000\nTransport Yes\nFacilities(Y/N)\nMin Transport 20000\nCharges\nMax Transport 40000\nCharges\n257",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr SRINIVASAN ALAVANDAR"
+      ],
+      [
+        "Address",
+        "KOVAIPUDUR COIMBATORE"
+      ],
+      [
+        "Taluk",
+        "COIMBATORE SOUTH"
+      ],
+      [
+        "District",
+        "Coimbatore"
+      ],
+      [
+        "Pincode",
+        "641042"
+      ],
+      [
+        "Phone/Fax",
+        "0422 2984567 2984568/2607359"
+      ],
+      [
+        "Email-Id",
+        "info@skct.edu.in"
+      ],
+      [
+        "Website",
+        "www.skct.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9994051191"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "32073956338"
+      ],
+      [
+        "Bank Name",
+        "STATE BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "10"
+      ],
+      [
+        "Nearest Railway Station",
+        "COIMBATORE"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "10"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "1985",
+        "Yes",
+        "2022"
+      ],
+      [
+        "2",
+        "CS",
+        "180",
+        "1998",
+        "Yes",
+        "2022"
+      ],
+      [
+        "3",
+        "EC",
+        "180",
+        "1985",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "EE",
+        "120",
+        "2000",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "IC",
+        "60",
+        "2010",
+        "Yes",
+        "2022"
+      ],
+      [
+        "6",
+        "IT",
+        "120",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "ME",
+        "120",
+        "1985",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "AD",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "4000",
+        "4000"
+      ],
+      [
+        "Room Rent",
+        "2500",
+        "2500"
+      ],
+      [
+        "Electricity Charges",
+        "1000",
+        "1000"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "10000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "3000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "20000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "40000",
+        null
+      ]
+    ]
+  ]
+}

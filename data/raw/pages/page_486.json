@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 486,
+  "text": "4999 Annai Vailankanni College of Engineering, Pothaiyadi Salai, Pottalkulam,\nAzhagappapuram, Kanyakumari District 629401\nName of the Dr. A. BENHAM Bank A/c No. 1026201000662\nPrincipal/Dean\nAddress AVK Nagar, Azhagappapuram Post, Bank Name CANARA BANK\nKanyakumari District, Tamil Nadu-\n629401 Distance in KM from 14\nDist.HQ\nNearest Railway Station Kanyakumari\nTaluk Agastheeswaram\nDistrict Kanyakumari Distance in KM from 4\nNearest Railway Station\nPincode 629401\nMinority Status Yes\nPhone/Fax 9841011759\nAutonomous Status No\nEmail-Id info@avce.edu.in\nWebsite www.avce.edu.in\nAntiphone 9841017289\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 EC 60 2008 No -\nPermanent or Permanent Permanent\n2 CS 60 2008 No -\nRental (P/R)\n3 CE 60 2010 No -\nType of Non-Veg Non-Veg\n4 ME 60 2009 No -\nMess(Veg/NV)\n5 AD 60 2020 No -\nMess Bill 3500 3500\nRoom Rent 500 500\nElectricity Charges 150 150\nCaution Deposit 2000\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 3150\nCharges\nMax Transport 23000\nCharges\n439",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. A. BENHAM"
+      ],
+      [
+        "Address",
+        "AVK Nagar, Azhagappapuram Post,\nKanyakumari District, Tamil Nadu-\n629401"
+      ],
+      [
+        "Taluk",
+        "Agastheeswaram"
+      ],
+      [
+        "District",
+        "Kanyakumari"
+      ],
+      [
+        "Pincode",
+        "629401"
+      ],
+      [
+        "Phone/Fax",
+        "9841011759"
+      ],
+      [
+        "Email-Id",
+        "info@avce.edu.in"
+      ],
+      [
+        "Website",
+        "www.avce.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9841017289"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1026201000662"
+      ],
+      [
+        "Bank Name",
+        "CANARA BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "14"
+      ],
+      [
+        "Nearest Railway Station",
+        "Kanyakumari"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "4"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "EC",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "AD",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Non-Veg",
+        "Non-Veg"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "150",
+        "150"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "3150",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "23000",
+        null
+      ]
+    ]
+  ]
+}

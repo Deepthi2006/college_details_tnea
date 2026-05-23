@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 83,
+  "text": "1140 Jeppiaar Institute Of Technology, Kunnam Village, Sriperumpudur Taluk,\nKancheepuram District 631604\nName of the Dr.L.M.Merlin Livingston Bank A/c No. 6005017041\nPrincipal/Dean\nAddress Kunnam, Sunguvarchatram, Bank Name INDIAN BANK\nSriperumbudur- 631604\nDistance in KM from 20\nDist.HQ\nNearest Railway Station WALAJABAD\nTaluk Sriperumbudur\nDistrict Kanchipuram Distance in KM from 12\nNearest Railway Station\nPincode 631604\nMinority Status Yes\nPhone/Fax 044-27159000\nAutonomous Status No\nEmail-Id office@jeppiaarinstitute.org\nWebsite www.jeppiaarinstitute.org\nAntiphone 7401222007\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2011 No -\nPermanent or Permanent Permanent\n2 EC 60 2011 No -\nRental (P/R)\n3 IT 60 2011 No -\nType of Both Both\n4 ME 60 2011 No -\nMess(Veg/NV)\n5 AD 60 2021 No -\nMess Bill 2500 2500\nRoom Rent 2500 2500\nElectricity Charges\nCaution Deposit\nEstablishment\nCharges\nAdmission Fee\nTransport Yes\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n36",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.L.M.Merlin Livingston"
+      ],
+      [
+        "Address",
+        "Kunnam, Sunguvarchatram,\nSriperumbudur- 631604"
+      ],
+      [
+        "Taluk",
+        "Sriperumbudur"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "631604"
+      ],
+      [
+        "Phone/Fax",
+        "044-27159000"
+      ],
+      [
+        "Email-Id",
+        "office@jeppiaarinstitute.org"
+      ],
+      [
+        "Website",
+        "www.jeppiaarinstitute.org"
+      ],
+      [
+        "Antiphone",
+        "7401222007"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "6005017041"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "WALAJABAD"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "12"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "IT",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "AD",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "2500",
+        "2500"
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

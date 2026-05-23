@@ -1,0 +1,183 @@
+{
+  "physical_page_num": 454,
+  "text": "4957 Jayaraj Annapackiam CSI College of Engineering, Nazareth, Thoothukudi District\n628617\nName of the Dr. S. Jeyakumar Bank A/c No. 1113101020461\nPrincipal/Dean\nAddress Margoschis Nagar, Nazareth. Bank Name CANARA BANK\nDistance in KM from 45\nDist.HQ\nNearest Railway Station NAZARETH\nTaluk Tiruchendur\nDistrict Thoothukudi Distance in KM from 5\nNearest Railway Station\nPincode 628617\nMinority Status No\nPhone/Fax 9442242889\nAutonomous Status No\nEmail-Id jacsiprincipalce@gmail.com\nWebsite www.new.jacsice.in\nAntiphone 9698433185\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2001 No -\nPermanent or Permanent Permanent\n2 EC 120 2001 No -\nRental (P/R)\n3 IT 60 2001 No -\nType of Both Both\n4 ME 60 2019 No -\nMess(Veg/NV)\nMess Bill 2000 1800\nRoom Rent 800 -800\nElectricity Charges\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 4000\nCharges\nMax Transport 18000\nCharges\n407",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. S. Jeyakumar"
+      ],
+      [
+        "Address",
+        "Margoschis Nagar, Nazareth."
+      ],
+      [
+        "Taluk",
+        "Tiruchendur"
+      ],
+      [
+        "District",
+        "Thoothukudi"
+      ],
+      [
+        "Pincode",
+        "628617"
+      ],
+      [
+        "Phone/Fax",
+        "9442242889"
+      ],
+      [
+        "Email-Id",
+        "jacsiprincipalce@gmail.com"
+      ],
+      [
+        "Website",
+        "www.new.jacsice.in"
+      ],
+      [
+        "Antiphone",
+        "9698433185"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1113101020461"
+      ],
+      [
+        "Bank Name",
+        "CANARA BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "45"
+      ],
+      [
+        "Nearest Railway Station",
+        "NAZARETH"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "IT",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2000",
+        "1800"
+      ],
+      [
+        "Room Rent",
+        "800",
+        "-800"
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "4000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

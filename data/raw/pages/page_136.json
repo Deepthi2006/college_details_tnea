@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 136,
+  "text": "1325 St. Joseph College of Engineering, Trinity Campus, Nemili, Sriperumpudur Taluk,\nKancheepuram District 602105\nName of the Dr.T.Ahilan Bank A/c No. 915010012444900\nPrincipal/Dean\nAddress Nemili, Sriperumbudur, Bank Name AXIS BANK\nKanchipuram District,602117\nDistance in KM from 34\nDist.HQ\nNearest Railway Station Tambaram\nTaluk Sriperumbudur\nDistrict Kanchipuram Distance in KM from 20\nNearest Railway Station\nPincode 602117\nMinority Status Yes\nPhone/Fax 9444405813\nAutonomous Status No\nEmail-Id sjcemmi@gmail.com\nWebsite www.stjoseph.ac.in\nAntiphone 9840396564\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2008 No -\nPermanent or Permanent Permanent\n2 IT 60 2009 No -\nRental (P/R)\n3 EC 90 2008 No -\nType of Both Both\n4 ME 90 2009 No -\nMess(Veg/NV)\n5 EE 30 2008 No -\nMess Bill 3000 3000\nRoom Rent 2000 2000\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 20000\nCharges\nMax Transport 30000\nCharges\n89",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.T.Ahilan"
+      ],
+      [
+        "Address",
+        "Nemili, Sriperumbudur,\nKanchipuram District,602117"
+      ],
+      [
+        "Taluk",
+        "Sriperumbudur"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "602117"
+      ],
+      [
+        "Phone/Fax",
+        "9444405813"
+      ],
+      [
+        "Email-Id",
+        "sjcemmi@gmail.com"
+      ],
+      [
+        "Website",
+        "www.stjoseph.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9840396564"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "915010012444900"
+      ],
+      [
+        "Bank Name",
+        "AXIS BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "34"
+      ],
+      [
+        "Nearest Railway Station",
+        "Tambaram"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "20"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "IT",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "90",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "90",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EE",
+        "30",
+        "2008",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "2000",
+        "2000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "20000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "30000",
+        null
+      ]
+    ]
+  ]
+}

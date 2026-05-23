@@ -1,0 +1,239 @@
+{
+  "physical_page_num": 49,
+  "text": "0002 University Departments of Anna University, Chennai - ACT Campus, Sardar Patel Road,\nGuindy, Chennai 600 025\nName of the Dr.S. Meenakshisundaram Bank A/c No. 0\nPrincipal/Dean\nAddress Alagappa College of Technology, Bank Name x\nAnna University, Sardar Patel Road,\nChennai Distance in KM from 8\nDist.HQ\nNearest Railway Station Guindy\nTaluk Guindy\nDistrict Chennai Distance in KM from 3\nNearest Railway Station\nPincode 600025\nMinority Status No\nPhone/Fax 04422359101 / 22352642\nAutonomous Status Yes\nEmail-Id actechau@gmail.com\nWebsite https://www.annauniv.edu/act/\nAntiphone 4422359101\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AP 30 2007 No -\nPermanent or Permanent Permanent\n2 CH 60 1944 No -\nRental (P/R)\n3 CL 60 2012 No -\nType of Both Both\n4 CR 60 1996 No -\nMess(Veg/NV)\n5 IB 40 1992 No -\nMess Bill 2500 2500\n6 IS 20 2004 No -\nRoom Rent 50 50\n7 LE 60 1945 No -\nElectricity Charges 94 94 8 PM 60 2004 No -\n9 PP 60 2013 No -\nCaution Deposit 4500\n10 TX 60 1945 No -\nEstablishment 23100\n11 FS 40 2004 No -\nCharges\nAdmission Fee 600\nTransport No\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n2",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.S. Meenakshisundaram"
+      ],
+      [
+        "Address",
+        "Alagappa College of Technology,\nAnna University, Sardar Patel Road,\nChennai"
+      ],
+      [
+        "Taluk",
+        "Guindy"
+      ],
+      [
+        "District",
+        "Chennai"
+      ],
+      [
+        "Pincode",
+        "600025"
+      ],
+      [
+        "Phone/Fax",
+        "04422359101 / 22352642"
+      ],
+      [
+        "Email-Id",
+        "actechau@gmail.com"
+      ],
+      [
+        "Website",
+        "https://www.annauniv.edu/act/"
+      ],
+      [
+        "Antiphone",
+        "4422359101"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "0"
+      ],
+      [
+        "Bank Name",
+        "x"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "8"
+      ],
+      [
+        "Nearest Railway Station",
+        "Guindy"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AP",
+        "30",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CH",
+        "60",
+        "1944",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CL",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CR",
+        "60",
+        "1996",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "IB",
+        "40",
+        "1992",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IS",
+        "20",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "LE",
+        "60",
+        "1945",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "PM",
+        "60",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "9",
+        "PP",
+        "60",
+        "2013",
+        "No",
+        "-"
+      ],
+      [
+        "10",
+        "TX",
+        "60",
+        "1945",
+        "No",
+        "-"
+      ],
+      [
+        "11",
+        "FS",
+        "40",
+        "2004",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "50",
+        "50"
+      ],
+      [
+        "Electricity Charges",
+        "94",
+        "94"
+      ],
+      [
+        "Caution Deposit",
+        "4500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "23100",
+        null
+      ],
+      [
+        "Admission Fee",
+        "600",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 438,
+  "text": "4933 St. Mother Theresa Engineering College, Vagaikulam, Thoothukudi District 628102\nName of the Dr. PERIASAMY K Bank A/c No. 867214520\nPrincipal/Dean\nAddress MUDIVAITHANENDAL POST, Bank Name Indian Bank\nVAGAIKULAM\nDistance in KM from 15\nDist.HQ\nNearest Railway Station Thoothukudi\nTaluk Srivaikundam\nDistrict Thoothukudi Distance in KM from 12\nNearest Railway Station\nPincode 628102\nMinority Status Yes\nPhone/Fax 0461-2269303\nAutonomous Status No\nEmail-Id principal@mtec.ac.in\nWebsite www.mtec.ac.in\nAntiphone 7373751368\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C r e h t e h\nB\nW\nNd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2010 No -\nPermanent or Permanent Permanent\n2 CS 60 2011 No -\nRental (P/R)\n3 EC 120 2009 No -\nType of Both Both\n4 EE 60 2009 No -\nMess(Veg/NV)\n5 ME 120 2009 No -\nMess Bill 2600 2600\nRoom Rent 1000 1000\nElectricity Charges 150 150\nCaution Deposit 0\nEstablishment 3000\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 18000\nCharges\n391",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. PERIASAMY K"
+      ],
+      [
+        "Address",
+        "MUDIVAITHANENDAL POST,\nVAGAIKULAM"
+      ],
+      [
+        "Taluk",
+        "Srivaikundam"
+      ],
+      [
+        "District",
+        "Thoothukudi"
+      ],
+      [
+        "Pincode",
+        "628102"
+      ],
+      [
+        "Phone/Fax",
+        "0461-2269303"
+      ],
+      [
+        "Email-Id",
+        "principal@mtec.ac.in"
+      ],
+      [
+        "Website",
+        "www.mtec.ac.in"
+      ],
+      [
+        "Antiphone",
+        "7373751368"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "867214520"
+      ],
+      [
+        "Bank Name",
+        "Indian Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "15"
+      ],
+      [
+        "Nearest Railway Station",
+        "Thoothukudi"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "12"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "120",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2600",
+        "2600"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "150",
+        "150"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

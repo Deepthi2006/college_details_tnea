@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 471,
+  "text": "4977 Narayanaguru College of Engineering, Manjalumoodu, Kanyakumari District 629151\nName of the Dr. C.P. Jesuthanam Bank A/c No. 11345488674\nPrincipal/Dean\nAddress Chittadavu Estate, Manjalumoodu, Bank Name State Bank of India\nKanya Kumari District.\nDistance in KM from 40\nDist.HQ\nNearest Railway Station Kuzhithurai\nTaluk Vilavancode\nDistrict Kanyakumari Distance in KM from 15\nNearest Railway Station\nPincode 629151\nMinority Status Yes\nPhone/Fax 9443110007\nAutonomous Status No\nEmail-Id info@ngce.ac.in\nWebsite www.ngce.ac.in\nAntiphone 8056356216\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AU 54 2011 No -\nPermanent or Permanent Permanent\n2 CE 60 2009 No -\nRental (P/R)\n3 EC 60 2002 No -\nType of Both Both\n4 EE 54 2005 No -\nMess(Veg/NV)\n5 CS 60 2002 No -\nMess Bill 2000 2000\n6 ME 60 2009 No -\nRoom Rent 1000 1000\nElectricity Charges 500 500\nCaution Deposit 1000\nEstablishment 0\nCharges\nAdmission Fee 200\nTransport Yes\nFacilities(Y/N)\nMin Transport 500\nCharges\nMax Transport 2000\nCharges\n424",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. C.P. Jesuthanam"
+      ],
+      [
+        "Address",
+        "Chittadavu Estate, Manjalumoodu,\nKanya Kumari District."
+      ],
+      [
+        "Taluk",
+        "Vilavancode"
+      ],
+      [
+        "District",
+        "Kanyakumari"
+      ],
+      [
+        "Pincode",
+        "629151"
+      ],
+      [
+        "Phone/Fax",
+        "9443110007"
+      ],
+      [
+        "Email-Id",
+        "info@ngce.ac.in"
+      ],
+      [
+        "Website",
+        "www.ngce.ac.in"
+      ],
+      [
+        "Antiphone",
+        "8056356216"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "11345488674"
+      ],
+      [
+        "Bank Name",
+        "State Bank of India"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "40"
+      ],
+      [
+        "Nearest Railway Station",
+        "Kuzhithurai"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "15"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AU",
+        "54",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "54",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "CS",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2000",
+        "2000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "1000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "200",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "2000",
+        null
+      ]
+    ]
+  ]
+}

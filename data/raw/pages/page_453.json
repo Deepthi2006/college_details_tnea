@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 453,
+  "text": "4956 Jayamatha Engineering College, Thirurajapuram, Muppandal, Aralvaimozhi,\nKannyakumari Dt - 629 301\nName of the Dr.R.UMA Bank A/c No. 1.3103967635195E+16\nPrincipal/Dean\nAddress THIRURAJAPURAM, MUPPANDAL, Bank Name THE CATHOLIC SYRIAN\nARALVAIMOZHI BANK LTD, NAGERCOIL\nDistance in KM from 16\nDist.HQ\nNearest Railway Station ARALVAIMOZHI\nTaluk THOVALAI\nDistrict Kanyakumari Distance in KM from 3\nNearest Railway Station\nPincode 629301\nMinority Status Yes\nPhone/Fax 9943025312\nAutonomous Status No\nEmail-Id jayamathacollege@yahoo.com\nWebsite jayamatha.org\nAntiphone 9943025306\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2002 No -\nPermanent or Permanent Permanent\n2 CS 30 1995 No -\nRental (P/R)\n3 EE 34 1995 No -\nType of Both Both\n4 EC 45 1995 No -\nMess(Veg/NV)\n5 IC 34 2001 No -\nMess Bill 3200 3200\n6 ME 51 1995 No -\nRoom Rent 1400 1400\nElectricity Charges 430 430\nCaution Deposit 0\nEstablishment 2700\nCharges\nAdmission Fee 300\nTransport Yes\nFacilities(Y/N)\nMin Transport 6192\nCharges\nMax Transport 10374\nCharges\n406",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.R.UMA"
+      ],
+      [
+        "Address",
+        "THIRURAJAPURAM, MUPPANDAL,\nARALVAIMOZHI"
+      ],
+      [
+        "Taluk",
+        "THOVALAI"
+      ],
+      [
+        "District",
+        "Kanyakumari"
+      ],
+      [
+        "Pincode",
+        "629301"
+      ],
+      [
+        "Phone/Fax",
+        "9943025312"
+      ],
+      [
+        "Email-Id",
+        "jayamathacollege@yahoo.com"
+      ],
+      [
+        "Website",
+        "jayamatha.org"
+      ],
+      [
+        "Antiphone",
+        "9943025306"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1.3103967635195E+16"
+      ],
+      [
+        "Bank Name",
+        "THE CATHOLIC SYRIAN\nBANK LTD, NAGERCOIL"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "16"
+      ],
+      [
+        "Nearest Railway Station",
+        "ARALVAIMOZHI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "30",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "34",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "45",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "IC",
+        "34",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "51",
+        "1995",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3200",
+        "3200"
+      ],
+      [
+        "Room Rent",
+        "1400",
+        "1400"
+      ],
+      [
+        "Electricity Charges",
+        "430",
+        "430"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2700",
+        null
+      ],
+      [
+        "Admission Fee",
+        "300",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6192",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "10374",
+        null
+      ]
+    ]
+  ]
+}

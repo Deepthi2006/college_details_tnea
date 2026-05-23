@@ -1,0 +1,239 @@
+{
+  "physical_page_num": 120,
+  "text": "1304 Easwari Engineering College (Autonomous), Ramapuram, Chennai 600089\nName of the Dr.R S KUMAR Bank A/c No. 117109000033361\nPrincipal/Dean B.E.(Hons),M.Tech.,Ph.D.,FIE\nAddress Bharathi Salai, Ramapuram,Chennai. Bank Name CITY UNION BANK\nDistance in KM from 15\nDist.HQ\nNearest Railway Station GUINDY\nTaluk Ambattur\nDistrict Tiruvallur Distance in KM from 5\nNearest Railway Station\nPincode 600089\nMinority Status Yes\nPhone/Fax 044-43923041\nAutonomous Status Yes\nEmail-Id principal@eec.srmrmp.edu.in\nWebsite www.srmeaswari.ac.in\nAntiphone 9600396937\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\nPermanent or Permanent Permanent 1 AD 60 2020 No -\nRental (P/R) 2 AU 60 2014 No -\n3 BM 60 2020 No -\nType of Both Both\nMess(Veg/NV) 4 CE 60 2007 Yes 2023\n5 CS 180 1996 Yes 2023\nMess Bill 5000 5000\n6 EC 180 1996 Yes 2023\nRoom Rent 4000 4000\n7 EE 60 1996 Yes 2023\nElectricity Charges 500 500 8 EI 60 1996 Yes 2023\n9 IT 120 1999 Yes 2023\nCaution Deposit 0\n10 ME 180 2003 Yes 2023\nEstablishment 8000\n11 RM 60 2020 No -\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 35000\nCharges\nMax Transport 42000\nCharges\n73",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.R S KUMAR\nB.E.(Hons),M.Tech.,Ph.D.,FIE"
+      ],
+      [
+        "Address",
+        "Bharathi Salai, Ramapuram,Chennai."
+      ],
+      [
+        "Taluk",
+        "Ambattur"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "600089"
+      ],
+      [
+        "Phone/Fax",
+        "044-43923041"
+      ],
+      [
+        "Email-Id",
+        "principal@eec.srmrmp.edu.in"
+      ],
+      [
+        "Website",
+        "www.srmeaswari.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9600396937"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "117109000033361"
+      ],
+      [
+        "Bank Name",
+        "CITY UNION BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "15"
+      ],
+      [
+        "Nearest Railway Station",
+        "GUINDY"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "5"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\noe\nrk\npa\npt\nAn\nI",
+        "f\no\ng\nf o ne\nit s\nr a e r a t r u o\nYSC",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AD",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "AU",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "BM",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CE",
+        "60",
+        "2007",
+        "Yes",
+        "2023"
+      ],
+      [
+        "5",
+        "CS",
+        "180",
+        "1996",
+        "Yes",
+        "2023"
+      ],
+      [
+        "6",
+        "EC",
+        "180",
+        "1996",
+        "Yes",
+        "2023"
+      ],
+      [
+        "7",
+        "EE",
+        "60",
+        "1996",
+        "Yes",
+        "2023"
+      ],
+      [
+        "8",
+        "EI",
+        "60",
+        "1996",
+        "Yes",
+        "2023"
+      ],
+      [
+        "9",
+        "IT",
+        "120",
+        "1999",
+        "Yes",
+        "2023"
+      ],
+      [
+        "10",
+        "ME",
+        "180",
+        "2003",
+        "Yes",
+        "2023"
+      ],
+      [
+        "11",
+        "RM",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "5000",
+        "5000"
+      ],
+      [
+        "Room Rent",
+        "4000",
+        "4000"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "35000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "42000",
+        null
+      ]
+    ]
+  ]
+}

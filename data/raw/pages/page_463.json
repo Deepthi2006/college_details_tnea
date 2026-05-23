@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 463,
+  "text": "4968 Sardar Raja College of Engineering, Alangulam, Tenkasi District 627808\nName of the Kanagapandian B Bank A/c No. 40150360865001\nPrincipal/Dean\nAddress RAJA NAGAR, TENKASI - TIRUNELVELI Bank Name TAMILNAD MERCANTILE\nHIGHWAY, ALANGULAM BANK\nDistance in KM from 20\nDist.HQ\nNearest Railway Station PAVOORCHATRAM\nTaluk ALANGULAM\nDistrict Tenkasi Distance in KM from 9\nNearest Railway Station\nPincode 627808\nMinority Status No\nPhone/Fax 4633210475\nAutonomous Status No\nEmail-Id srce-principal@src.org.in\nWebsite www.src.org.in\nAntiphone 8220077060\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2000 No -\nPermanent or Permanent Permanent\n2 EC 60 2000 No -\nRental (P/R)\n3 ME 60 2000 No -\nType of Both Both\n4 CE 30 2002 No -\nMess(Veg/NV)\n5 EE 30 2006 No -\nMess Bill 2250 2250\nRoom Rent 1400 1400\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 5500\nCharges\nMax Transport 20000\nCharges\n416",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Kanagapandian B"
+      ],
+      [
+        "Address",
+        "RAJA NAGAR, TENKASI - TIRUNELVELI\nHIGHWAY, ALANGULAM"
+      ],
+      [
+        "Taluk",
+        "ALANGULAM"
+      ],
+      [
+        "District",
+        "Tenkasi"
+      ],
+      [
+        "Pincode",
+        "627808"
+      ],
+      [
+        "Phone/Fax",
+        "4633210475"
+      ],
+      [
+        "Email-Id",
+        "srce-principal@src.org.in"
+      ],
+      [
+        "Website",
+        "www.src.org.in"
+      ],
+      [
+        "Antiphone",
+        "8220077060"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "40150360865001"
+      ],
+      [
+        "Bank Name",
+        "TAMILNAD MERCANTILE\nBANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "PAVOORCHATRAM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "9"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "ME",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CE",
+        "30",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EE",
+        "30",
+        "2006",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2250",
+        "2250"
+      ],
+      [
+        "Room Rent",
+        "1400",
+        "1400"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "20000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 115,
+  "text": "1238 GRT Institute of Engineering and Technology, GRT Mahalakshmi Nagar, Chennai-\nTirupathi Highway, Tiruttani Taluk, Thiruvallur District 631209\nName of the DR.S.ARUMUGAM Bank A/c No. 913010032171552\nPrincipal/Dean\nAddress Bank Name AXIS BANK LTD\nDistance in KM from 35\nDist.HQ\nNearest Railway Station TIRUTTANI\nTaluk TIRUTTANI\nDistrict Tiruvallur Distance in KM from 3\nNearest Railway Station\nPincode 631209\nMinority Status No\nPhone/Fax 044 27887044\nAutonomous Status No\nEmail-Id grtedu@gmail.com\nWebsite www.grt.edu.in\nAntiphone 8939992754\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y g n it r a\nf\nt\no\nS e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BM 60 2014 No -\nPermanent or Permanent Permanent\n2 CS 60 2008 No -\nRental (P/R)\n3 EE 60 2008 No -\nType of Both Both\n4 ME 60 2009 No -\nMess(Veg/NV)\n5 EC 60 2008 Yes 2022\nMess Bill 4000 4000\nRoom Rent 600 600\nElectricity Charges 500 500\nCaution Deposit 5000\nEstablishment 3000\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 32000\nCharges\n68",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR.S.ARUMUGAM"
+      ],
+      [
+        "Address",
+        ""
+      ],
+      [
+        "Taluk",
+        "TIRUTTANI"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "631209"
+      ],
+      [
+        "Phone/Fax",
+        "044 27887044"
+      ],
+      [
+        "Email-Id",
+        "grtedu@gmail.com"
+      ],
+      [
+        "Website",
+        "www.grt.edu.in"
+      ],
+      [
+        "Antiphone",
+        "8939992754"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "913010032171552"
+      ],
+      [
+        "Bank Name",
+        "AXIS BANK LTD"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "35"
+      ],
+      [
+        "Nearest Railway Station",
+        "TIRUTTANI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BM",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "60",
+        "2008",
+        "Yes",
+        "2022"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4000",
+        "4000"
+      ],
+      [
+        "Room Rent",
+        "600",
+        "600"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "32000",
+        null
+      ]
+    ]
+  ]
+}

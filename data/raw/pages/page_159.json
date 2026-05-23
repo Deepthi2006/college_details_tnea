@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 159,
+  "text": "1426 Sri Ramanujar Engineering College, Vandalur, Kolappakkam, Chennai 600048\nName of the Prof. Dr. A. Dhanapal, M.E., Ph.D. Bank A/c No. 778826055\nPrincipal/Dean\nAddress Kolapakkam, Vandalur, Chennai Bank Name Indian Bank,\nNallambakkam Branch\nDistance in KM from 30\nDist.HQ\nNearest Railway Station Vandalur\nTaluk Vandalur\nDistrict Chengalpattu Distance in KM from 6\nNearest Railway Station\nPincode 600127\nMinority Status No\nPhone/Fax 9444859455\nAutonomous Status No\nEmail-Id 1426srec@gmail.com\nWebsite www.sriramanujar.ac.in\nAntiphone 7603801012\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 90 2002 No -\nPermanent or Permanent Permanent\n2 EC 60 2002 No -\nRental (P/R)\n3 EE 30 2002 No -\nType of Both Both\n4 IT 60 2008 No -\nMess(Veg/NV)\n5 ME 60 2002 No -\nMess Bill 5000 5000\nRoom Rent 800 800\nElectricity Charges 200 200\nCaution Deposit 4500\nEstablishment 1000\nCharges\nAdmission Fee 2000\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 28000\nCharges\n112",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Prof. Dr. A. Dhanapal, M.E., Ph.D."
+      ],
+      [
+        "Address",
+        "Kolapakkam, Vandalur, Chennai"
+      ],
+      [
+        "Taluk",
+        "Vandalur"
+      ],
+      [
+        "District",
+        "Chengalpattu"
+      ],
+      [
+        "Pincode",
+        "600127"
+      ],
+      [
+        "Phone/Fax",
+        "9444859455"
+      ],
+      [
+        "Email-Id",
+        "1426srec@gmail.com"
+      ],
+      [
+        "Website",
+        "www.sriramanujar.ac.in"
+      ],
+      [
+        "Antiphone",
+        "7603801012"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "778826055"
+      ],
+      [
+        "Bank Name",
+        "Indian Bank,\nNallambakkam Branch"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "30"
+      ],
+      [
+        "Nearest Railway Station",
+        "Vandalur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "6"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "90",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "30",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "IT",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "5000",
+        "5000"
+      ],
+      [
+        "Room Rent",
+        "800",
+        "800"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "4500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "2000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "28000",
+        null
+      ]
+    ]
+  ]
+}

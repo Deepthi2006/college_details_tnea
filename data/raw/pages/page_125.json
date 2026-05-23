@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 125,
+  "text": "1310 Misrimal Navajee Munoth Jain Engineering College, Rajiv Gandhi Salai (OMR),\nThorappakkam, Chennai 600096\nName of the Dr. C.C.Christopher, M.Tech., Ph.D., Bank A/c No. 466327255\nPrincipal/Dean\nAddress Guru Marudhar Kesari Building, Bank Name Indian Bank\nJyothi Nagar, Rajiv Gandhi Salai\n(OMR), Thoraipakkam,Chennai Distance in KM from 10\nDist.HQ\nNearest Railway Station Thiruvanmiyur\nTaluk Tambaram\nDistrict Kanchipuram Distance in KM from 6\nNearest Railway Station\nPincode 600097\nMinority Status Yes\nPhone/Fax 4424960101\nAutonomous Status No\nEmail-Id info@mnmjec.ac.in\nWebsite www.mnmjec.ac.in\nAntiphone 4424962273\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 30 2005 No -\nPermanent or Permanent Permanent\n2 30 2020 No -\nRental (P/R)\n3 CS 60 1994 Yes 2021\nType of Veg Veg\n4 EC 60 1994 Yes 2021\nMess(Veg/NV)\n5 EE 30 1999 Yes 2021\nMess Bill 3050 3050\n6 ME 30 1994 Yes 2021\nRoom Rent 1050 1050\n7 IT 60 1999 Yes 2021\nElectricity Charges 633 633\nCaution Deposit 5000\nEstablishment 3600\nCharges\nAdmission Fee 600\nTransport Yes\nFacilities(Y/N)\nMin Transport 21000\nCharges\nMax Transport 21000\nCharges\n78",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. C.C.Christopher, M.Tech., Ph.D.,"
+      ],
+      [
+        "Address",
+        "Guru Marudhar Kesari Building,\nJyothi Nagar, Rajiv Gandhi Salai\n(OMR), Thoraipakkam,Chennai"
+      ],
+      [
+        "Taluk",
+        "Tambaram"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "600097"
+      ],
+      [
+        "Phone/Fax",
+        "4424960101"
+      ],
+      [
+        "Email-Id",
+        "info@mnmjec.ac.in"
+      ],
+      [
+        "Website",
+        "www.mnmjec.ac.in"
+      ],
+      [
+        "Antiphone",
+        "4424962273"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "466327255"
+      ],
+      [
+        "Bank Name",
+        "Indian Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "10"
+      ],
+      [
+        "Nearest Railway Station",
+        "Thiruvanmiyur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "6"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "30",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "",
+        "30",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "60",
+        "1994",
+        "Yes",
+        "2021"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "1994",
+        "Yes",
+        "2021"
+      ],
+      [
+        "5",
+        "EE",
+        "30",
+        "1999",
+        "Yes",
+        "2021"
+      ],
+      [
+        "6",
+        "ME",
+        "30",
+        "1994",
+        "Yes",
+        "2021"
+      ],
+      [
+        "7",
+        "IT",
+        "60",
+        "1999",
+        "Yes",
+        "2021"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3050",
+        "3050"
+      ],
+      [
+        "Room Rent",
+        "1050",
+        "1050"
+      ],
+      [
+        "Electricity Charges",
+        "633",
+        "633"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3600",
+        null
+      ],
+      [
+        "Admission Fee",
+        "600",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "21000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "21000",
+        null
+      ]
+    ]
+  ]
+}

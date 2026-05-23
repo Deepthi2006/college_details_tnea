@@ -1,0 +1,223 @@
+{
+  "physical_page_num": 58,
+  "text": "1106 Jaya Engineering College, Thirunindravur, Chennai 602024\nName of the Dr.S.RAJENDRAN Bank A/c No. 146902000000004\nPrincipal/Dean\nAddress Jaya Engg College, CTH Road,Prakash Bank Name INDIAN OVERSEAS BANK\nNagar, Thiruninravur, Chennai-\n602024. Distance in KM from 15\nDist.HQ\nNearest Railway Station Nemilicherry/Jaya College\nTaluk poonamallee\nDistrict Tiruvallur Distance in KM from 1\nNearest Railway Station\nPincode 602024\nMinority Status Yes\nPhone/Fax 044-26300982/7010778793\nAutonomous Status No\nEmail-Id info@jec.ac.in\nWebsite www.jec.ac.in\nAntiphone 9840031889\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 60 2006 No -\nPermanent or Permanent Permanent\n2 CE 60 2001 No -\nRental (P/R)\n3 CS 120 1995 No -\nType of Both Both\n4 EE 60 1998 No -\nMess(Veg/NV)\n5 EC 120 1995 No -\nMess Bill 3000 3000\n6 EI 60 2002 No -\nRoom Rent 1250 1250\n7 ME 60 2002 No -\nElectricity Charges 500 500 8 IT 120 1998 No -\n9 TX 40 1995 No -\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 20000\nCharges\nMax Transport 32500\nCharges\n11",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.S.RAJENDRAN"
+      ],
+      [
+        "Address",
+        "Jaya Engg College, CTH Road,Prakash\nNagar, Thiruninravur, Chennai-\n602024."
+      ],
+      [
+        "Taluk",
+        "poonamallee"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "602024"
+      ],
+      [
+        "Phone/Fax",
+        "044-26300982/7010778793"
+      ],
+      [
+        "Email-Id",
+        "info@jec.ac.in"
+      ],
+      [
+        "Website",
+        "www.jec.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9840031889"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "146902000000004"
+      ],
+      [
+        "Bank Name",
+        "INDIAN OVERSEAS BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "15"
+      ],
+      [
+        "Nearest Railway Station",
+        "Nemilicherry/Jaya College"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "1"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "60",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "120",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "120",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "EI",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "ME",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "IT",
+        "120",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "9",
+        "TX",
+        "40",
+        "1995",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1250",
+        "1250"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "20000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "32500",
+        null
+      ]
+    ]
+  ]
+}

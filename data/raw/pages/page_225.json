@@ -1,0 +1,183 @@
+{
+  "physical_page_num": 225,
+  "text": "2360 Suguna College of Engineering, Kalappatti Road, Civil Aerodrome Post, Coimbatore\nDistrict 641014\nName of the Dr. Maguteeswaran R Bank A/c No. 6029455895\nPrincipal/Dean\nAddress Nehru Nagar West, Kalapatty Road, Bank Name Indian Bank\nCivil Aerodrome PO, Coimbatore\nDistance in KM from 10\nDist.HQ\nNearest Railway Station Coimbatore Junction\nTaluk Coimbatore\nDistrict Coimbatore Distance in KM from 10\nNearest Railway Station\nPincode 641014\nMinority Status No\nPhone/Fax 9600941234\nAutonomous Status No\nEmail-Id sugucoe@gmail.com\nWebsite www.sugunace.com\nAntiphone 9600941234\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2020 No -\nPermanent or Permanent Permanent\n2 EC 60 2012 No -\nRental (P/R)\n3 ME 60 2012 No -\nType of Both Both\n4 MC 60 2012 No -\nMess(Veg/NV)\nMess Bill 3000 3000\nRoom Rent 1200 1200\nElectricity Charges 100 100\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 3000\nTransport Yes\nFacilities(Y/N)\nMin Transport 1200\nCharges\nMax Transport 12000\nCharges\n178",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. Maguteeswaran R"
+      ],
+      [
+        "Address",
+        "Nehru Nagar West, Kalapatty Road,\nCivil Aerodrome PO, Coimbatore"
+      ],
+      [
+        "Taluk",
+        "Coimbatore"
+      ],
+      [
+        "District",
+        "Coimbatore"
+      ],
+      [
+        "Pincode",
+        "641014"
+      ],
+      [
+        "Phone/Fax",
+        "9600941234"
+      ],
+      [
+        "Email-Id",
+        "sugucoe@gmail.com"
+      ],
+      [
+        "Website",
+        "www.sugunace.com"
+      ],
+      [
+        "Antiphone",
+        "9600941234"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "6029455895"
+      ],
+      [
+        "Bank Name",
+        "Indian Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "10"
+      ],
+      [
+        "Nearest Railway Station",
+        "Coimbatore Junction"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "10"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "ME",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "MC",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1200",
+        "1200"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "3000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "1200",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "12000",
+        null
+      ]
+    ]
+  ]
+}

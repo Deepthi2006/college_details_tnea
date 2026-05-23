@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 339,
+  "text": "2767 SRG Engineering College, Aniyapuram Post, Namakkal District 637017\nName of the Dr.S.RAGUNATHAN Bank A/c No. 31012346311\nPrincipal/Dean\nAddress SH-95 MOHANUR ROAD, Bank Name STATE BANK OF INDIA\nANIYAPURAM\nDistance in KM from 7\nDist.HQ\nNearest Railway Station MOHANUR\nTaluk MOHANUR\nDistrict Namakkal Distance in KM from 9\nNearest Railway Station\nPincode 637017\nMinority Status No\nPhone/Fax 9442134279\nAutonomous Status No\nEmail-Id srgengg@gmail.com\nWebsite www.srgec.org\nAntiphone 9443663931\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2010 No -\nPermanent or Permanent Permanent\n2 CS 60 2009 No -\nRental (P/R)\n3 EE 60 2009 No -\nType of Both Both\n4 ME 60 2009 No -\nMess(Veg/NV)\n5 BM 30 2020 No -\nMess Bill 2200 2200\nRoom Rent 1200 1200\nElectricity Charges 150 150\nCaution Deposit 2000\nEstablishment 1000\nCharges\nAdmission Fee 5000\nTransport Yes\nFacilities(Y/N)\nMin Transport 4000\nCharges\nMax Transport 12000\nCharges\n292",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.S.RAGUNATHAN"
+      ],
+      [
+        "Address",
+        "SH-95 MOHANUR ROAD,\nANIYAPURAM"
+      ],
+      [
+        "Taluk",
+        "MOHANUR"
+      ],
+      [
+        "District",
+        "Namakkal"
+      ],
+      [
+        "Pincode",
+        "637017"
+      ],
+      [
+        "Phone/Fax",
+        "9442134279"
+      ],
+      [
+        "Email-Id",
+        "srgengg@gmail.com"
+      ],
+      [
+        "Website",
+        "www.srgec.org"
+      ],
+      [
+        "Antiphone",
+        "9443663931"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "31012346311"
+      ],
+      [
+        "Bank Name",
+        "STATE BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "7"
+      ],
+      [
+        "Nearest Railway Station",
+        "MOHANUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "9"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "BM",
+        "30",
+        "2020",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2200",
+        "2200"
+      ],
+      [
+        "Room Rent",
+        "1200",
+        "1200"
+      ],
+      [
+        "Electricity Charges",
+        "150",
+        "150"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "5000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "4000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "12000",
+        null
+      ]
+    ]
+  ]
+}

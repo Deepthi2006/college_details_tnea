@@ -1,0 +1,215 @@
+{
+  "physical_page_num": 132,
+  "text": "1319 Thangavelu Engineering College, Karappakkam, Chennai 600097\nName of the Dr.M.VENKATESAN M.E.,Ph.D. Bank A/c No. 801020110000119\nPrincipal/Dean\nAddress RAJIVGANDHI SALAI (OMR), Bank Name BANK OF INDIA, ADYAR,\nKARAPAKKAM, CHENNAI- CHENNAI- 600020\n600097 Distance in KM from 15\nDist.HQ\nNearest Railway Station PERUNGUDI\nTaluk Sholinganallur\nDistrict Chennai Distance in KM from 5\nNearest Railway Station\nPincode 600097\nMinority Status No\nPhone/Fax 044 29521952, 9841114834\nAutonomous Status No\nEmail-Id admin@thangavelu.edu.in\nWebsite www.thangavelu.edu.in\nAntiphone 9710435577\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2012 No -\nPermanent or Permanent Permanent\n2 CS 120 1995 No -\nRental (P/R)\n3 ME 60 1995 No -\nType of Both Both\n4 EC 60 1995 No -\nMess(Veg/NV)\n5 EI 30 2000 No -\nMess Bill 4000 4000\n6 EE 30 1995 No -\nRoom Rent 1000 1000\n7 AD 60 2020 No -\nElectricity Charges 200 200 8 IT 60 1999 No -\nCaution Deposit 2000\nEstablishment 2000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 15000\nCharges\nMax Transport 30000\nCharges\n85",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.M.VENKATESAN M.E.,Ph.D."
+      ],
+      [
+        "Address",
+        "RAJIVGANDHI SALAI (OMR),\nKARAPAKKAM, CHENNAI-\n600097"
+      ],
+      [
+        "Taluk",
+        "Sholinganallur"
+      ],
+      [
+        "District",
+        "Chennai"
+      ],
+      [
+        "Pincode",
+        "600097"
+      ],
+      [
+        "Phone/Fax",
+        "044 29521952, 9841114834"
+      ],
+      [
+        "Email-Id",
+        "admin@thangavelu.edu.in"
+      ],
+      [
+        "Website",
+        "www.thangavelu.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9710435577"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "801020110000119"
+      ],
+      [
+        "Bank Name",
+        "BANK OF INDIA, ADYAR,\nCHENNAI- 600020"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "15"
+      ],
+      [
+        "Nearest Railway Station",
+        "PERUNGUDI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "120",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "ME",
+        "60",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EI",
+        "30",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "EE",
+        "30",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "AD",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "IT",
+        "60",
+        "1999",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4000",
+        "4000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "15000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "30000",
+        null
+      ]
+    ]
+  ]
+}

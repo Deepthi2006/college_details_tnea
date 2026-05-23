@@ -1,0 +1,215 @@
+{
+  "physical_page_num": 105,
+  "text": "1222 P B College of Engineering, Irungkattukottai, Sriperumpudur Taluk, Kancheepuram\nDistrict 602105\nName of the Prof. Dr. R. Kumar Bank A/c No. 16100200000875\nPrincipal/Dean\nAddress Chennai-Bangalore Highway, Bank Name The Federal Bank\nIrungattukottai, Sriperumbudur\nTaluk, Chennai Distance in KM from 45\nDist.HQ\nNearest Railway Station Guindy\nTaluk Sriperumbudur\nDistrict Kanchipuram Distance in KM from 30\nNearest Railway Station\nPincode 602117\nMinority Status Yes\nPhone/Fax 4424766386\nAutonomous Status No\nEmail-Id pbce@pbce.co.in\nWebsite www.pbce.co.in\nAntiphone 9940026861\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\nPermanent or Permanent Permanent 1 AE 60 2007 No -\nRental (P/R) 2 AU 60 2012 No -\nType of Veg Veg 3 CE 30 2012 No -\nMess(Veg/NV) 4 CS 90 2002 No -\nMess Bill 600 600 5 EC 90 2002 No -\n6 EE 60 2002 No -\nRoom Rent 2650 2650\n7 IT 30 2007 No -\nElectricity Charges 250 250\n8 ME 60 2011 No -\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 3000\nTransport Yes\nFacilities(Y/N)\nMin Transport 10000\nCharges\nMax Transport 23000\nCharges\n58",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Prof. Dr. R. Kumar"
+      ],
+      [
+        "Address",
+        "Chennai-Bangalore Highway,\nIrungattukottai, Sriperumbudur\nTaluk, Chennai"
+      ],
+      [
+        "Taluk",
+        "Sriperumbudur"
+      ],
+      [
+        "District",
+        "Kanchipuram"
+      ],
+      [
+        "Pincode",
+        "602117"
+      ],
+      [
+        "Phone/Fax",
+        "4424766386"
+      ],
+      [
+        "Email-Id",
+        "pbce@pbce.co.in"
+      ],
+      [
+        "Website",
+        "www.pbce.co.in"
+      ],
+      [
+        "Antiphone",
+        "9940026861"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "16100200000875"
+      ],
+      [
+        "Bank Name",
+        "The Federal Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "45"
+      ],
+      [
+        "Nearest Railway Station",
+        "Guindy"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "30"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\noe\nrk\npa\npt\nAn\nI",
+        "f\no\ng\nf o ne\nit s\nr a e r a t r u o\nYSC",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nito\nat\ntp\nidU\ned\nr c ila\nc\nAV"
+      ],
+      [
+        "1",
+        "AE",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "AU",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CE",
+        "30",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CS",
+        "90",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "90",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "EE",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "IT",
+        "30",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "ME",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "600",
+        "600"
+      ],
+      [
+        "Room Rent",
+        "2650",
+        "2650"
+      ],
+      [
+        "Electricity Charges",
+        "250",
+        "250"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "3000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "10000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "23000",
+        null
+      ]
+    ]
+  ]
+}

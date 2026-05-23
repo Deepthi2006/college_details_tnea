@@ -1,0 +1,175 @@
+{
+  "physical_page_num": 270,
+  "text": "2643 Bharathiyar Institute of Engineering for Women, Deviayakurichi, Attur Taluk, Salem\nDistrict 636112\nName of the DR.R.PUNIDHA, M.E.,PH.D. Bank A/c No. 520101074816345\nPrincipal/Dean\nAddress 43/3, Deviyakurichi PO, Near Bank Name Corporation Bank\nThalaivasal\nDistance in KM from 68\nDist.HQ\nNearest Railway Station Thalaivasal\nTaluk Attur\nDistrict Salem Distance in KM from 3\nNearest Railway Station\nPincode 636112\nMinority Status No\nPhone/Fax 04282-230399\nAutonomous Status No\nEmail-Id bharathiyar@biew.ac.in\nWebsite www.biew.ac.in\nAntiphone 9655144999\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B N o o y s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\nPermanent or Permanent\n1 CS 120 2008 No -\n2 EC 120 2008 No -\nRental (P/R)\n3 EE 60 2008 No -\nType of Both\nMess(Veg/NV)\nMess Bill 2250\nRoom Rent 1000\nElectricity Charges 250\nCaution Deposit 2000\nEstablishment 100\nCharges\nAdmission Fee 250\nTransport Yes\nFacilities(Y/N)\nMin Transport 1600\nCharges\nMax Transport 18000\nCharges\n223",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR.R.PUNIDHA, M.E.,PH.D."
+      ],
+      [
+        "Address",
+        "43/3, Deviyakurichi PO, Near\nThalaivasal"
+      ],
+      [
+        "Taluk",
+        "Attur"
+      ],
+      [
+        "District",
+        "Salem"
+      ],
+      [
+        "Pincode",
+        "636112"
+      ],
+      [
+        "Phone/Fax",
+        "04282-230399"
+      ],
+      [
+        "Email-Id",
+        "bharathiyar@biew.ac.in"
+      ],
+      [
+        "Website",
+        "www.biew.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9655144999"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "520101074816345"
+      ],
+      [
+        "Bank Name",
+        "Corporation Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "68"
+      ],
+      [
+        "Nearest Railway Station",
+        "Thalaivasal"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "120",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "120",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "No",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "",
+        "2250"
+      ],
+      [
+        "Room Rent",
+        "",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "",
+        "250"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "100",
+        null
+      ],
+      [
+        "Admission Fee",
+        "250",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "1600",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 71,
+  "text": "1125 P M R Engineering College, Adayalampattu, Maduravoyal , Vanagaram, Chennai\n600095\nName of the Dr.S.Saravanakumar Bank A/c No. 781425796\nPrincipal/Dean\nAddress ADAYALAMPATTU, NEXT TO Bank Name INDIAN BANK\nMOGAPPAIR WEST, CHENNAI-\n600095 Distance in KM from 30\nDist.HQ\nNearest Railway Station AMBATTUR\nTaluk AMBATTUR\nDistrict Tiruvallur Distance in KM from 5\nNearest Railway Station\nPincode 600095\nMinority Status No\nPhone/Fax 9840062294\nAutonomous Status No\nEmail-Id principal.pmrengg@gmail.com\nWebsite pmrec.ac.in\nAntiphone 9840062213\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 30 2008 No -\nPermanent or Permanent Permanent\n2 CE 30 2012 No -\nRental (P/R)\n3 CS 60 2008 No -\nType of Both Both\n4 EE 30 2013 No -\nMess(Veg/NV)\n5 EC 60 2008 No -\nMess Bill 5000 5000\n6 ME 30 2009 No -\nRoom Rent 3500 3500\nElectricity Charges 1000 1000\nCaution Deposit 5000\nEstablishment 3000\nCharges\nAdmission Fee 5000\nTransport Yes\nFacilities(Y/N)\nMin Transport 35000\nCharges\nMax Transport 45000\nCharges\n24",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.S.Saravanakumar"
+      ],
+      [
+        "Address",
+        "ADAYALAMPATTU, NEXT TO\nMOGAPPAIR WEST, CHENNAI-\n600095"
+      ],
+      [
+        "Taluk",
+        "AMBATTUR"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "600095"
+      ],
+      [
+        "Phone/Fax",
+        "9840062294"
+      ],
+      [
+        "Email-Id",
+        "principal.pmrengg@gmail.com"
+      ],
+      [
+        "Website",
+        "pmrec.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9840062213"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "781425796"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "30"
+      ],
+      [
+        "Nearest Railway Station",
+        "AMBATTUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "30",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "30",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "2013",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "5000",
+        "5000"
+      ],
+      [
+        "Room Rent",
+        "3500",
+        "3500"
+      ],
+      [
+        "Electricity Charges",
+        "1000",
+        "1000"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "5000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "35000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "45000",
+        null
+      ]
+    ]
+  ]
+}

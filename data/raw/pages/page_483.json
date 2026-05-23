@@ -1,0 +1,175 @@
+{
+  "physical_page_num": 483,
+  "text": "4995 P S R Rengasamy College of Engineering for Women, Appayanaickenpatti, Sevalpatti,\nVirudhunagar District 626140\nName of the Dr.Sakthivel E Bank A/c No. 815821110000011\nPrincipal/Dean\nAddress Appayanaickenpatti,Sevalpatti,Virud Bank Name Bank of India\nhunagar District-626140\nDistance in KM from 60\nDist.HQ\nNearest Railway Station sattur\nTaluk Vembakottai\nDistrict Virudhunagar Distance in KM from 28\nNearest Railway Station\nPincode 626140\nMinority Status Yes\nPhone/Fax 04562-239600\nAutonomous Status No\nEmail-Id contact@psrr.edu.in\nWebsite www.psrr.edu.in\nAntiphone 6380051257\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 120 2008 No -\nPermanent or Permanent Permanent\n2 EC 60 2008 No -\nRental (P/R)\n3 EE 30 2008 No -\nType of Both Both\nMess(Veg/NV)\nMess Bill 3500 3500\nRoom Rent 500 500\nElectricity Charges 500 500\nCaution Deposit 2000\nEstablishment 6000\nCharges\nAdmission Fee 2500\nTransport Yes\nFacilities(Y/N)\nMin Transport 16000\nCharges\nMax Transport 22000\nCharges\n436",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.Sakthivel E"
+      ],
+      [
+        "Address",
+        "Appayanaickenpatti,Sevalpatti,Virud\nhunagar District-626140"
+      ],
+      [
+        "Taluk",
+        "Vembakottai"
+      ],
+      [
+        "District",
+        "Virudhunagar"
+      ],
+      [
+        "Pincode",
+        "626140"
+      ],
+      [
+        "Phone/Fax",
+        "04562-239600"
+      ],
+      [
+        "Email-Id",
+        "contact@psrr.edu.in"
+      ],
+      [
+        "Website",
+        "www.psrr.edu.in"
+      ],
+      [
+        "Antiphone",
+        "6380051257"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "815821110000011"
+      ],
+      [
+        "Bank Name",
+        "Bank of India"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "60"
+      ],
+      [
+        "Nearest Railway Station",
+        "sattur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "28"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "120",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "30",
+        "2008",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "2500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "16000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "22000",
+        null
+      ]
+    ]
+  ]
+}

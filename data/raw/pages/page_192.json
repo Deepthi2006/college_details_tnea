@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 192,
+  "text": "1523 Global Institute of Engineering and Technology, Bangalore-Chennai Highway,\nMelvisharam, Walajah Taluk, Vellore District 632506\nName of the Dr. S. Sengottaian Bank A/c No. 32212351429\nPrincipal/Dean\nAddress No. 257/1, Bangalore-Chennai Bank Name State Bank of India\nHighway\nDistance in KM from 5\nDist.HQ\nNearest Railway Station Walaja\nTaluk Walaja\nDistrict Ranipet Distance in KM from 7\nNearest Railway Station\nPincode 632509\nMinority Status No\nPhone/Fax 9443132622\nAutonomous Status No\nEmail-Id global_iet@yahoo.co.in\nWebsite www.getedu.in\nAntiphone 9487057966\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AU 30 2011 No -\nPermanent or Permanent Permanent\n2 CE 30 2010 No -\nRental (P/R)\n3 CS 60 2009 No -\nType of Both Non-Veg\n4 EE 30 2009 No -\nMess(Veg/NV)\n5 EC 60 2009 No -\nMess Bill 4600 4600\n6 ME 60 2009 No -\nRoom Rent 1250 1250\n7 IT 60 2012 No -\nElectricity Charges 500 500\nCaution Deposit 5000\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 12000\nCharges\nMax Transport 25000\nCharges\n145",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. S. Sengottaian"
+      ],
+      [
+        "Address",
+        "No. 257/1, Bangalore-Chennai\nHighway"
+      ],
+      [
+        "Taluk",
+        "Walaja"
+      ],
+      [
+        "District",
+        "Ranipet"
+      ],
+      [
+        "Pincode",
+        "632509"
+      ],
+      [
+        "Phone/Fax",
+        "9443132622"
+      ],
+      [
+        "Email-Id",
+        "global_iet@yahoo.co.in"
+      ],
+      [
+        "Website",
+        "www.getedu.in"
+      ],
+      [
+        "Antiphone",
+        "9487057966"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "32212351429"
+      ],
+      [
+        "Bank Name",
+        "State Bank of India"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "5"
+      ],
+      [
+        "Nearest Railway Station",
+        "Walaja"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AU",
+        "30",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "IT",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Non-Veg"
+      ],
+      [
+        "Mess Bill",
+        "4600",
+        "4600"
+      ],
+      [
+        "Room Rent",
+        "1250",
+        "1250"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "12000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "25000",
+        null
+      ]
+    ]
+  ]
+}

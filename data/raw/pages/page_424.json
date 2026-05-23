@@ -1,0 +1,73 @@
+{
+  "physical_page_num": 424,
+  "text": "Hostel Facilities Boys Girls\nAccommodation\navailable for UG\nPermanent or\nRental (P/R)\nType of\nMess(Veg/NV)\nMess Bill\nRoom Rent\nElectricity Charges\nCaution Deposit\nEstablishment\nCharges\nAdmission Fee\nTransport\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n377",
+  "tables": [
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "",
+        ""
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "",
+        ""
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "",
+        ""
+      ],
+      [
+        "Mess Bill",
+        "",
+        ""
+      ],
+      [
+        "Room Rent",
+        "",
+        ""
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

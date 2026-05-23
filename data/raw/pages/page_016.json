@@ -1,0 +1,164 @@
+{
+  "physical_page_num": 16,
+  "text": "Varuvan Vadivelan Institute of Technology, Nallanahalli, Dharmapuri\n240 221\n2641 District 636701\nP S V College of Engineeering and Technology, Mittapalli,\n241 222\n2642 Balinayanapalli Post, Elathagiri, Krishnagiri District 635108\nBharathiyar Institute of Engineering for Women, Deviayakurichi,\n242 223\n2643 Attur Taluk, Salem District 636112\nTagore Institute of Engineering and Technology, Deviyakurichi, Attur\n243 224\n2646 Taluk, Salem District 636112\nJ K K Nataraja College of Engineering and Technology,\n244 Komarapalayam Amani, Thattankuttai Panchayat, Namakkal District 225\n2647\n638183\nAnnapoorana Engineering College, Sankari Main Road, NH-47,\n245 226\n2648 Periaseeragapadi, Salem District 636308\nChrist the King Engineering College, Cecilia Gardens,\n246 227\n2650 Chikkarampalayam Village, Coimbatore District 641104\nJai Shriram Engineering College, Dharapuram Road, Avinashi\n247 228\n2651 Palayam, Tiruppur District 638660\nAl-Ameen Engineering College (Autonomous), Karundevan Palayam,\n248 229\n2652 Nanjai Uthukuli Post, Erode District 638104\nKnowledge Institute of Technology, KIOT Campus, Kakapalayam\n249 230\n2653 Post, Salem District 637504\nBuilders engineering college, Nathakadaiyur, Erode Road,\n250 231\n2656 Palayakottai Village, Kangeyam, Tiruppur District 638108\nPaavai College of Technology, NH-7, Pachal Post, Namakkal District\n251 232\n2657 637018\nV S A Group of Institutions, NH-47, Uthamasola Puram Post, Salem\n252 233\n2658 District 636010\nSalem College of Engineering and Technology, Salem-Attur Main\n253 234\n2659 Road, NH-68, Mettupatty Perumapalayam, Salem District 636111\nVivekanandha College of Technology for Women,\n254 Sathinaickenpalayam, Elayampalayam Village, Kumaramangalam, 235\n2661\nNamakkal District 637205\nDr. Nagarathinams College of Engineering, Anadhagoundam\n255 236\n2662 Palayam, Minakkal Post, Rasipuram, Namakkal District 637505\nMahendra Institute of Engineering and Technology, Mahendrapuri,\n256 237\n2665 Mallasamudram, Namakkal District 637503\nExcel College Of Architecture And Planning\n256 A 2667 479\nSree Sakthi Engineering College, Bettathapuram, Bilichi Village,\n257 238\n2673 Karamadai, Coimbatore District 641104\nShreenivasa Engineering College, B Pallipatti, Bommidi,\n258 239\n2683 Pappireddipatti Taluk, Dharmapuri District 635301\nBannari Amman Institute of Technology (Autonomous),\n259 240\n2702 Sathyamanagalam, Erode District 638401\nCoimbatore Institute of Engineering and Technolgoy (Autonomous),\n260 241\n2704 Narasipuram Post, Coimbatore District 641109\n261 2705 C S I College of Engineering, Ketti, The Nilgiris 643215 242\nDr. Mahalingam College of Engineering and Technology\n262 2706 (Autonomous), Mackinaickenpatti Post, Pollachi Taluk, Coimbatore 243\nDistrict 642003\nErode Sengunthar Engineering College (Autonomous), Thudupathi\n263 244\n2707 Post, Erode District 638057\nHindusthan College of Engineering and Technology (Autonomous),\n264 245\n2708 Othakkalmandapam Post, Coimbatore District 641032\nxv",
+  "tables": [
+    [
+      [
+        "240",
+        "2641",
+        "Varuvan Vadivelan Institute of Technology, Nallanahalli, Dharmapuri\nDistrict 636701",
+        "221"
+      ],
+      [
+        "241",
+        "2642",
+        "P S V College of Engineeering and Technology, Mittapalli,\nBalinayanapalli Post, Elathagiri, Krishnagiri District 635108",
+        "222"
+      ],
+      [
+        "242",
+        "2643",
+        "Bharathiyar Institute of Engineering for Women, Deviayakurichi,\nAttur Taluk, Salem District 636112",
+        "223"
+      ],
+      [
+        "243",
+        "2646",
+        "Tagore Institute of Engineering and Technology, Deviyakurichi, Attur\nTaluk, Salem District 636112",
+        "224"
+      ],
+      [
+        "244",
+        "2647",
+        "J K K Nataraja College of Engineering and Technology,\nKomarapalayam Amani, Thattankuttai Panchayat, Namakkal District\n638183",
+        "225"
+      ],
+      [
+        "245",
+        "2648",
+        "Annapoorana Engineering College, Sankari Main Road, NH-47,\nPeriaseeragapadi, Salem District 636308",
+        "226"
+      ],
+      [
+        "246",
+        "2650",
+        "Christ the King Engineering College, Cecilia Gardens,\nChikkarampalayam Village, Coimbatore District 641104",
+        "227"
+      ],
+      [
+        "247",
+        "2651",
+        "Jai Shriram Engineering College, Dharapuram Road, Avinashi\nPalayam, Tiruppur District 638660",
+        "228"
+      ],
+      [
+        "248",
+        "2652",
+        "Al-Ameen Engineering College (Autonomous), Karundevan Palayam,\nNanjai Uthukuli Post, Erode District 638104",
+        "229"
+      ],
+      [
+        "249",
+        "2653",
+        "Knowledge Institute of Technology, KIOT Campus, Kakapalayam\nPost, Salem District 637504",
+        "230"
+      ],
+      [
+        "250",
+        "2656",
+        "Builders engineering college, Nathakadaiyur, Erode Road,\nPalayakottai Village, Kangeyam, Tiruppur District 638108",
+        "231"
+      ],
+      [
+        "251",
+        "2657",
+        "Paavai College of Technology, NH-7, Pachal Post, Namakkal District\n637018",
+        "232"
+      ],
+      [
+        "252",
+        "2658",
+        "V S A Group of Institutions, NH-47, Uthamasola Puram Post, Salem\nDistrict 636010",
+        "233"
+      ],
+      [
+        "253",
+        "2659",
+        "Salem College of Engineering and Technology, Salem-Attur Main\nRoad, NH-68, Mettupatty Perumapalayam, Salem District 636111",
+        "234"
+      ],
+      [
+        "254",
+        "2661",
+        "Vivekanandha College of Technology for Women,\nSathinaickenpalayam, Elayampalayam Village, Kumaramangalam,\nNamakkal District 637205",
+        "235"
+      ],
+      [
+        "255",
+        "2662",
+        "Dr. Nagarathinams College of Engineering, Anadhagoundam\nPalayam, Minakkal Post, Rasipuram, Namakkal District 637505",
+        "236"
+      ],
+      [
+        "256",
+        "2665",
+        "Mahendra Institute of Engineering and Technology, Mahendrapuri,\nMallasamudram, Namakkal District 637503",
+        "237"
+      ],
+      [
+        "256 A",
+        "2667",
+        "Excel College Of Architecture And Planning",
+        "479"
+      ],
+      [
+        "257",
+        "2673",
+        "Sree Sakthi Engineering College, Bettathapuram, Bilichi Village,\nKaramadai, Coimbatore District 641104",
+        "238"
+      ],
+      [
+        "258",
+        "2683",
+        "Shreenivasa Engineering College, B Pallipatti, Bommidi,\nPappireddipatti Taluk, Dharmapuri District 635301",
+        "239"
+      ],
+      [
+        "259",
+        "2702",
+        "Bannari Amman Institute of Technology (Autonomous),\nSathyamanagalam, Erode District 638401",
+        "240"
+      ],
+      [
+        "260",
+        "2704",
+        "Coimbatore Institute of Engineering and Technolgoy (Autonomous),\nNarasipuram Post, Coimbatore District 641109",
+        "241"
+      ],
+      [
+        "261",
+        "2705",
+        "C S I College of Engineering, Ketti, The Nilgiris 643215",
+        "242"
+      ],
+      [
+        "262",
+        "2706",
+        "Dr. Mahalingam College of Engineering and Technology\n(Autonomous), Mackinaickenpatti Post, Pollachi Taluk, Coimbatore\nDistrict 642003",
+        "243"
+      ],
+      [
+        "263",
+        "2707",
+        "Erode Sengunthar Engineering College (Autonomous), Thudupathi\nPost, Erode District 638057",
+        "244"
+      ],
+      [
+        "264",
+        "2708",
+        "Hindusthan College of Engineering and Technology (Autonomous),\nOthakkalmandapam Post, Coimbatore District 641032",
+        "245"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 116,
+  "text": "1241 T J S Engineering College, Peruvoyal, Near Kavaraipettai, Gummidipoondi Taluk,\nThiruvallur District 601206\nName of the Dr. S. VELMURUGAN Bank A/c No. 65101089801\nPrincipal/Dean\nAddress T.J.S. NAGAR, PERUVOYAL VILLAGE, Bank Name STATE BANK OF INDIA -\nNEAR KAVARAIPETTAI, GUMMIDIPOONDI\nGUMMIDIPOONDI TALUK Distance in KM from 56\nDist.HQ\nNearest Railway Station KAVARAIPETTAI\nTaluk GUMMIDIPOONDI\nDistrict Tiruvallur Distance in KM from 4\nNearest Railway Station\nPincode 601206\nMinority Status No\nPhone/Fax 044-27967606\nAutonomous Status No\nEmail-Id tjsivanandam@gmail.com\nWebsite www.tjsec.in\nAntiphone 7373730006\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 30 2010 No -\nPermanent or Permanent Permanent\n2 CS 90 2009 No -\nRental (P/R)\n3 EC 90 2009 No -\nType of Both Both\n4 EE 30 2009 No -\nMess(Veg/NV)\n5 ME 90 2009 No -\nMess Bill 3200 3200\nRoom Rent 1500 1500\nElectricity Charges 600 600\nCaution Deposit 4000\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 20000\nCharges\n69",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. S. VELMURUGAN"
+      ],
+      [
+        "Address",
+        "T.J.S. NAGAR, PERUVOYAL VILLAGE,\nNEAR KAVARAIPETTAI,\nGUMMIDIPOONDI TALUK"
+      ],
+      [
+        "Taluk",
+        "GUMMIDIPOONDI"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "601206"
+      ],
+      [
+        "Phone/Fax",
+        "044-27967606"
+      ],
+      [
+        "Email-Id",
+        "tjsivanandam@gmail.com"
+      ],
+      [
+        "Website",
+        "www.tjsec.in"
+      ],
+      [
+        "Antiphone",
+        "7373730006"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "65101089801"
+      ],
+      [
+        "Bank Name",
+        "STATE BANK OF INDIA -\nGUMMIDIPOONDI"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "56"
+      ],
+      [
+        "Nearest Railway Station",
+        "KAVARAIPETTAI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "4"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "90",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "90",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "90",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3200",
+        "3200"
+      ],
+      [
+        "Room Rent",
+        "1500",
+        "1500"
+      ],
+      [
+        "Electricity Charges",
+        "600",
+        "600"
+      ],
+      [
+        "Caution Deposit",
+        "4000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "20000",
+        null
+      ]
+    ]
+  ]
+}

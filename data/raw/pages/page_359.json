@@ -1,0 +1,178 @@
+{
+  "physical_page_num": 359,
+  "text": "Name of the Bank A/c No.\nPrincipal/Dean\nAddress Bank Name\nDistance in KM from\nDist.HQ\nNearest Railway Station\nTaluk\nDistrict Distance in KM from\nNearest Railway Station\nPincode\nMinority Status\nPhone/Fax\nAutonomous Status\nEmail-Id\nWebsite\nAntiphone\ne A n\nHostel Facilities Boys Girls o N\nd o\nC h c n a r B\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A\no\nt p U d ila V\n1\nAccommodation\n2\navailable for UG\n3\nPermanent or\n4\nRental (P/R)\nType of\nMess(Veg/NV)\nMess Bill\nRoom Rent\nElectricity Charges\nCaution Deposit\nEstablishment\nCharges\nAdmission Fee\nTransport\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n312",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        ""
+      ],
+      [
+        "Address",
+        ""
+      ],
+      [
+        "Taluk",
+        ""
+      ],
+      [
+        "District",
+        ""
+      ],
+      [
+        "Pincode",
+        ""
+      ],
+      [
+        "Phone/Fax",
+        ""
+      ],
+      [
+        "Email-Id",
+        ""
+      ],
+      [
+        "Website",
+        ""
+      ],
+      [
+        "Antiphone",
+        ""
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        ""
+      ],
+      [
+        "Bank Name",
+        ""
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        ""
+      ],
+      [
+        "Nearest Railway Station",
+        ""
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        ""
+      ],
+      [
+        "Minority Status",
+        ""
+      ],
+      [
+        "Autonomous Status",
+        ""
+      ]
+    ],
+    [
+      [
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\noe\nrk\npa\npt\nAn\nI",
+        "f\no\ng\nf o ne\nit s\nr a e r a t r u o\nYSC",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nito\nat\ntp\nidU\ne d\nr c ila\nc\nAV"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "",
+        ""
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "",
+        ""
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "",
+        ""
+      ],
+      [
+        "Mess Bill",
+        "",
+        ""
+      ],
+      [
+        "Room Rent",
+        "",
+        ""
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

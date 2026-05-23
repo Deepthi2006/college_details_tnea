@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 475,
+  "text": "4981 Ponjesly College of Engineering, Vettornimadam Post, Nagercoil, Kanyakumari District\n629003\nName of the Dr. G. Natarajan, Ph.D. Bank A/c No. 919010037909464\nPrincipal/Dean\nAddress PONJESLY COLLEGE OF Bank Name AXIS Bank, Nagercoil\nENGINEERING, NAGERCOIL - 3\nDistance in KM from 4\nDist.HQ\nNearest Railway Station Nagercoil Junction &\nTaluk Agasteeswaram\nNagercoil Town\nDistrict Kanyakumari Distance in KM from 7\nNearest Railway Station\nPincode 629003\nMinority Status Yes\nPhone/Fax 9489986220\nAutonomous Status No\nEmail-Id ponjeslyce@yahoo.co.in\nWebsite www.ponjesly.ac.in\nAntiphone 9489986220\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 EC 60 2004 No -\nPermanent or Permanent Permanent\n2 CE 60 2012 No -\nRental (P/R)\n3 EE 60 2004 No -\nType of Non-Veg Non-Veg\n4 IT 60 2006 No -\nMess(Veg/NV)\n5 ME 60 2004 No -\nMess Bill 3200 3200\n6 CS 120 2004 No -\nRoom Rent 12000 12000\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 1000\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 650\nCharges\nMax Transport 3000\nCharges\n428",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. G. Natarajan, Ph.D."
+      ],
+      [
+        "Address",
+        "PONJESLY COLLEGE OF\nENGINEERING, NAGERCOIL - 3"
+      ],
+      [
+        "Taluk",
+        "Agasteeswaram"
+      ],
+      [
+        "District",
+        "Kanyakumari"
+      ],
+      [
+        "Pincode",
+        "629003"
+      ],
+      [
+        "Phone/Fax",
+        "9489986220"
+      ],
+      [
+        "Email-Id",
+        "ponjeslyce@yahoo.co.in"
+      ],
+      [
+        "Website",
+        "www.ponjesly.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9489986220"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "919010037909464"
+      ],
+      [
+        "Bank Name",
+        "AXIS Bank, Nagercoil"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "4"
+      ],
+      [
+        "Nearest Railway Station",
+        "Nagercoil Junction &\nNagercoil Town"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "EC",
+        "60",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "IT",
+        "60",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CS",
+        "120",
+        "2004",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Non-Veg",
+        "Non-Veg"
+      ],
+      [
+        "Mess Bill",
+        "3200",
+        "3200"
+      ],
+      [
+        "Room Rent",
+        "12000",
+        "12000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "650",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "3000",
+        null
+      ]
+    ]
+  ]
+}

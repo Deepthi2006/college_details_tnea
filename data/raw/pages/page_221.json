@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 221,
+  "text": "2354 Pollachi Institute of Engineering and Technology, Main Road, Poosaripatti, Pollachi\nTaluk, Coimbatore District 642205\nName of the Dr. A. DHANAMURUGAN Bank A/c No. 520101075261959\nPrincipal/Dean\nAddress 107/1B, Dharapuram Main Road, PIE Bank Name UNION BANK OF INDIA\nTech Campus, Poosaripatti\nDistance in KM from 55\nDist.HQ\nNearest Railway Station POLLACHI\nTaluk Pollachi\nDistrict Coimbatore Distance in KM from 12\nNearest Railway Station\nPincode 642205\nMinority Status No\nPhone/Fax 9688245777, 9688145777,\n9688445777 Autonomous Status No\nEmail-Id principal@pietech.edu.in\nWebsite www.pietech.edu.in\nAntiphone 9688245777\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2012 No -\nPermanent or Permanent Permanent\n2 CS 60 2012 No -\nRental (P/R)\n3 EC 60 2012 No -\nType of Both Both\n4 EE 60 2012 No -\nMess(Veg/NV)\n5 ME 60 2012 No -\nMess Bill 4300 4300\nRoom Rent 1000 1000\nElectricity Charges 0 0\nCaution Deposit 5000\nEstablishment 500\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 4000\nCharges\nMax Transport 12000\nCharges\n174",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. A. DHANAMURUGAN"
+      ],
+      [
+        "Address",
+        "107/1B, Dharapuram Main Road, PIE\nTech Campus, Poosaripatti"
+      ],
+      [
+        "Taluk",
+        "Pollachi"
+      ],
+      [
+        "District",
+        "Coimbatore"
+      ],
+      [
+        "Pincode",
+        "642205"
+      ],
+      [
+        "Phone/Fax",
+        "9688245777, 9688145777,\n9688445777"
+      ],
+      [
+        "Email-Id",
+        "principal@pietech.edu.in"
+      ],
+      [
+        "Website",
+        "www.pietech.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9688245777"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "520101075261959"
+      ],
+      [
+        "Bank Name",
+        "UNION BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "55"
+      ],
+      [
+        "Nearest Railway Station",
+        "POLLACHI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "12"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4300",
+        "4300"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "4000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "12000",
+        null
+      ]
+    ]
+  ]
+}

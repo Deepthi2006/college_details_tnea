@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 148,
+  "text": "1412 Mailam Engineering College, Mailam, Villupuram District 604304\nName of the Dr. S. SENTHIL., M.Tech., Ph.D., Bank A/c No. 11543717097\nPrincipal/Dean\nAddress Mailam Bank Name State Bank of India,\nMailam\nDistance in KM from 28\nDist.HQ\nNearest Railway Station Tindivanam\nTaluk Tindivanam\nDistrict Viluppuram Distance in KM from 15\nNearest Railway Station\nPincode 604304\nMinority Status No\nPhone/Fax 4147241551\nAutonomous Status No\nEmail-Id mec@mailamengg.com\nWebsite www.mailamengg.com\nAntiphone 4147241515\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C r e h t e h\nB\nW\nNd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2009 No -\nPermanent or Permanent Permanent\n2 CS 180 1998 Yes 2022\nRental (P/R)\n3 EC 180 2001 Yes 2022\nType of Both Both\n4 EE 60 1998 Yes 2022\nMess(Veg/NV)\n5 ME 120 1998 No -\nMess Bill 35000 35000\n6 IT 120 2001 No -\nRoom Rent 12500 12500\nElectricity Charges 2500 2500\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 10000\nCharges\nMax Transport 27000\nCharges\n101",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. S. SENTHIL., M.Tech., Ph.D.,"
+      ],
+      [
+        "Address",
+        "Mailam"
+      ],
+      [
+        "Taluk",
+        "Tindivanam"
+      ],
+      [
+        "District",
+        "Viluppuram"
+      ],
+      [
+        "Pincode",
+        "604304"
+      ],
+      [
+        "Phone/Fax",
+        "4147241551"
+      ],
+      [
+        "Email-Id",
+        "mec@mailamengg.com"
+      ],
+      [
+        "Website",
+        "www.mailamengg.com"
+      ],
+      [
+        "Antiphone",
+        "4147241515"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "11543717097"
+      ],
+      [
+        "Bank Name",
+        "State Bank of India,\nMailam"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "28"
+      ],
+      [
+        "Nearest Railway Station",
+        "Tindivanam"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "15"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "180",
+        "1998",
+        "Yes",
+        "2022"
+      ],
+      [
+        "3",
+        "EC",
+        "180",
+        "2001",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "1998",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "35000",
+        "35000"
+      ],
+      [
+        "Room Rent",
+        "12500",
+        "12500"
+      ],
+      [
+        "Electricity Charges",
+        "2500",
+        "2500"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "10000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "27000",
+        null
+      ]
+    ]
+  ]
+}

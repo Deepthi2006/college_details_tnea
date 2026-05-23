@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 89,
+  "text": "1150 Sri Jayaram Institute of Engineering and Technology, 51 N, Elavur, 58N, Natham,\nGummidipoondi Taluk, Thiruvallur District 601201\nName of the Dr.R.RAVIKUMAR Bank A/c No. 36145966675\nPrincipal/Dean\nAddress 51N ELAVUR, 58 N NATHAM, Bank Name STATE BANK OF INDIA\nMANGAVARAM POST,\nGUMMIDIPOONDI TALUK, Distance in KM from 45\nTHIRUVALLUR DISTRICT-601201 Dist.HQ\nNearest Railway Station ELAVUR\nTaluk GUMMIDIPOONDI\nDistrict Tiruvallur Distance in KM from 3\nNearest Railway Station\nPincode 601201\nMinority Status No\nPhone/Fax 7338940567\nAutonomous Status No\nEmail-Id sjiet.tn@gmail.com\nWebsite www.sjiet.org\nAntiphone 9442271941\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AG 60 2018 No -\nPermanent or Permanent Permanent\n2 BM 60 2018 No -\nRental (P/R)\n3 FD 60 2018 No -\nType of Veg Veg\n4 ME 60 2014 No -\nMess(Veg/NV)\n5 EC 60 2014 No -\nMess Bill 1000 1000\nRoom Rent 3500 3500\nElectricity Charges 200 200\nCaution Deposit 3000\nEstablishment 1000\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 10000\nCharges\nMax Transport 38000\nCharges\n42",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.R.RAVIKUMAR"
+      ],
+      [
+        "Address",
+        "51N ELAVUR, 58 N NATHAM,\nMANGAVARAM POST,\nGUMMIDIPOONDI TALUK,\nTHIRUVALLUR DISTRICT-601201"
+      ],
+      [
+        "Taluk",
+        "GUMMIDIPOONDI"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "601201"
+      ],
+      [
+        "Phone/Fax",
+        "7338940567"
+      ],
+      [
+        "Email-Id",
+        "sjiet.tn@gmail.com"
+      ],
+      [
+        "Website",
+        "www.sjiet.org"
+      ],
+      [
+        "Antiphone",
+        "9442271941"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "36145966675"
+      ],
+      [
+        "Bank Name",
+        "STATE BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "45"
+      ],
+      [
+        "Nearest Railway Station",
+        "ELAVUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AG",
+        "60",
+        "2018",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "BM",
+        "60",
+        "2018",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "FD",
+        "60",
+        "2018",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "1000",
+        "1000"
+      ],
+      [
+        "Room Rent",
+        "3500",
+        "3500"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "10000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "38000",
+        null
+      ]
+    ]
+  ]
+}

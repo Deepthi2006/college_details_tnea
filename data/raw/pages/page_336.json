@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 336,
+  "text": "2762 Jansons Institute of Technology, Karumathampatty, Somaur, Coimbatore District\n641659\nName of the Dr.V.Nagarajan Bank A/c No. 50200016447041\nPrincipal/Dean\nAddress SF.No. 443/1, 2, 442/1A & 442/1B, Bank Name HDFC Bank LTD\nKarumathampatti, Coimbatore -\n641659. Distance in KM from 30\nDist.HQ\nNearest Railway Station Coimbatore\nTaluk Sulur\nDistrict Coimbatore Distance in KM from 30\nNearest Railway Station\nPincode 641659\nMinority Status No\nPhone/Fax 0421-2264900\nAutonomous Status No\nEmail-Id info@jit.ac.in\nWebsite www.jit.ac.in\nAntiphone 9750053222\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 30 2009 No -\nPermanent or Permanent Permanent\n2 CS 90 2009 No -\nRental (P/R)\n3 EC 90 2009 No -\nType of Both Both\n4 ME 30 2009 No -\nMess(Veg/NV)\n5 AD 60 2020 No -\nMess Bill 3300 3300\nRoom Rent 2900 2900\nElectricity Charges\nCaution Deposit 5000\nEstablishment\nCharges\nAdmission Fee\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 28000\nCharges\n289",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.V.Nagarajan"
+      ],
+      [
+        "Address",
+        "SF.No. 443/1, 2, 442/1A & 442/1B,\nKarumathampatti, Coimbatore -\n641659."
+      ],
+      [
+        "Taluk",
+        "Sulur"
+      ],
+      [
+        "District",
+        "Coimbatore"
+      ],
+      [
+        "Pincode",
+        "641659"
+      ],
+      [
+        "Phone/Fax",
+        "0421-2264900"
+      ],
+      [
+        "Email-Id",
+        "info@jit.ac.in"
+      ],
+      [
+        "Website",
+        "www.jit.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9750053222"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "50200016447041"
+      ],
+      [
+        "Bank Name",
+        "HDFC Bank LTD"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "30"
+      ],
+      [
+        "Nearest Railway Station",
+        "Coimbatore"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "30"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "90",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "90",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "AD",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3300",
+        "3300"
+      ],
+      [
+        "Room Rent",
+        "2900",
+        "2900"
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "28000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 177,
+  "text": "1501 Adhiparasakthi College of Engineering, Kalavai, Vellore District 632506\nName of the Dr. K. BALAKANNAN Bank A/c No. 1928700105\nPrincipal/Dean\nAddress Arcot to Cheyyar Road Bank Name CENTRAL BANK OF INDIA\nDistance in KM from 20\nDist.HQ\nNearest Railway Station KATPADI and AMMOOR\nTaluk Kalavai\nDistrict Ranipet Distance in KM from 45\nNearest Railway Station\nPincode 632506\nMinority Status No\nPhone/Fax 04173-242584, 04173-242089,\n04173-242648 Autonomous Status No\nEmail-Id apce501@gmail.com\nWebsite www.apce.in\nAntiphone 9884539291\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2001 No -\nPermanent or Permanent Permanent\n2 CE 60 2012 No -\nRental (P/R)\n3 EC 60 2001 No -\nType of Both Both\n4 EE 60 2004 No -\nMess(Veg/NV)\n5 ME 60 2011 No -\nMess Bill 3000 3000\n6 IT 30 2001 No -\nRoom Rent 1000 1000\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 10000\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 3500\nCharges\nMax Transport 16500\nCharges\n130",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. K. BALAKANNAN"
+      ],
+      [
+        "Address",
+        "Arcot to Cheyyar Road"
+      ],
+      [
+        "Taluk",
+        "Kalavai"
+      ],
+      [
+        "District",
+        "Ranipet"
+      ],
+      [
+        "Pincode",
+        "632506"
+      ],
+      [
+        "Phone/Fax",
+        "04173-242584, 04173-242089,\n04173-242648"
+      ],
+      [
+        "Email-Id",
+        "apce501@gmail.com"
+      ],
+      [
+        "Website",
+        "www.apce.in"
+      ],
+      [
+        "Antiphone",
+        "9884539291"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1928700105"
+      ],
+      [
+        "Bank Name",
+        "CENTRAL BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "20"
+      ],
+      [
+        "Nearest Railway Station",
+        "KATPADI and AMMOOR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "45"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2012",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "30",
+        "2001",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "10000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "3500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "16500",
+        null
+      ]
+    ]
+  ]
+}

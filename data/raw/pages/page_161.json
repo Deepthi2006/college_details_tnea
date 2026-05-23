@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 161,
+  "text": "1430 Maha Bharathi Engineering College, A Vasudevanur, Chinnasalem, Kallakurichi Taluk,\nKallakurichi District 606201\nName of the DR R K GNANAMURTHY Bank A/c No. 510101003060021\nPrincipal/Dean\nAddress NH 79 SALEM CHENNAI HIGHWAY, Bank Name UNION BANK OF INDIA\nA.VASUDEVANUR (PO),\nCHINNASALEM (TK), KALLAKURICHI Distance in KM from 25\n(DT) - 606 201 Dist.HQ\nNearest Railway Station CHINNASALEM\nTaluk CHINNASALEM\nDistrict Kallakurichi Distance in KM from 7\nNearest Railway Station\nPincode 606201\nMinority Status No\nPhone/Fax 04151-256333\nAutonomous Status No\nEmail-Id mbec123@gmail.com\nWebsite www.mahabarathi.ac.in\nAntiphone 6385547793\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2010 No -\nPermanent or Permanent Permanent\n2 CS 60 2008 No -\nRental (P/R)\n3 EC 60 2008 No -\nType of Both Both\n4 EE 60 2008 No -\nMess(Veg/NV)\n5 ME 60 2009 No -\nMess Bill 2500 2500\nRoom Rent 750 750\nElectricity Charges 250 250\nCaution Deposit 2000\nEstablishment 2000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 750\nCharges\nMax Transport 15000\nCharges\n114",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR R K GNANAMURTHY"
+      ],
+      [
+        "Address",
+        "NH 79 SALEM CHENNAI HIGHWAY,\nA.VASUDEVANUR (PO),\nCHINNASALEM (TK), KALLAKURICHI\n(DT) - 606 201"
+      ],
+      [
+        "Taluk",
+        "CHINNASALEM"
+      ],
+      [
+        "District",
+        "Kallakurichi"
+      ],
+      [
+        "Pincode",
+        "606201"
+      ],
+      [
+        "Phone/Fax",
+        "04151-256333"
+      ],
+      [
+        "Email-Id",
+        "mbec123@gmail.com"
+      ],
+      [
+        "Website",
+        "www.mahabarathi.ac.in"
+      ],
+      [
+        "Antiphone",
+        "6385547793"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "510101003060021"
+      ],
+      [
+        "Bank Name",
+        "UNION BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "25"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHINNASALEM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "750",
+        "750"
+      ],
+      [
+        "Electricity Charges",
+        "250",
+        "250"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "750",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "15000",
+        null
+      ]
+    ]
+  ]
+}

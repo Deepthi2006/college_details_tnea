@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 194,
+  "text": "1525 Podhigai College of Engineering and Technology, Vinayakapuram, Adiyur Post,\nTirupattur Taluk, Tiruppattur District 635601\nName of the Dr.M.PRABHAKARAN Bank A/c No. 62513070002858\nPrincipal/Dean\nAddress SALEM MAIN ROAD, ADIYUR, Bank Name CANARA BANK,\nTIRUPATTUR, TIRUPATTUR DIST TIRUPATTUR\nDistance in KM from 3\nDist.HQ\nNearest Railway Station TIRUPATTUR\nTaluk TIRUPATTUR\nDistrict Thirupattur Distance in KM from 3\nNearest Railway Station\nPincode 635601\nMinority Status No\nPhone/Fax 4179225900\nAutonomous Status No\nEmail-Id podhigaitech@gmail.com\nWebsite www.podhigaitech.ac.in\nAntiphone 4179225900\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 ME 60 2009 No -\nPermanent or Permanent Permanent\n2 CS 60 2009 No -\nRental (P/R)\n3 EE 60 2009 No -\nType of Veg Veg\n4 EC 30 2009 No -\nMess(Veg/NV)\n5 CE 60 2016 No -\nMess Bill 3000 3000\nRoom Rent 500 500\nElectricity Charges 100 100\nCaution Deposit 5000\nEstablishment 1000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 3000\nCharges\nMax Transport 10000\nCharges\n147",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.M.PRABHAKARAN"
+      ],
+      [
+        "Address",
+        "SALEM MAIN ROAD, ADIYUR,\nTIRUPATTUR, TIRUPATTUR DIST"
+      ],
+      [
+        "Taluk",
+        "TIRUPATTUR"
+      ],
+      [
+        "District",
+        "Thirupattur"
+      ],
+      [
+        "Pincode",
+        "635601"
+      ],
+      [
+        "Phone/Fax",
+        "4179225900"
+      ],
+      [
+        "Email-Id",
+        "podhigaitech@gmail.com"
+      ],
+      [
+        "Website",
+        "www.podhigaitech.ac.in"
+      ],
+      [
+        "Antiphone",
+        "4179225900"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "62513070002858"
+      ],
+      [
+        "Bank Name",
+        "CANARA BANK,\nTIRUPATTUR"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "3"
+      ],
+      [
+        "Nearest Railway Station",
+        "TIRUPATTUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "CE",
+        "60",
+        "2016",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "3000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "10000",
+        null
+      ]
+    ]
+  ]
+}

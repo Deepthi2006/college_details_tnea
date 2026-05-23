@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 61,
+  "text": "1112 R M D Engineering College, Kavaraipettai, Gummidipoondi, Thiruvallur District 601206\nName of the Dr. N. Anbuchezhian Bank A/c No. 62201000034005\nPrincipal/Dean\nAddress R.S.M Bank Name INDIAN OVERSEAS BANK\nNAGAR,KAVARAIPETTAI,GUMMIDIP\nOONDI TALUK Distance in KM from 50\nDist.HQ\nNearest Railway Station KAVARAIPETTAI\nTaluk GUMMIDIPOONDI\nDistrict Tiruvallur Distance in KM from 1\nNearest Railway Station\nPincode 601206\nMinority Status Yes\nPhone/Fax 044-67919191/044-67919190\nAutonomous Status Yes\nEmail-Id principal@rmd.ac.in\nWebsite www.rmd.ac.in\nAntiphone 9790670444\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C r e h t e h\nB\nW\nNd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 180 2001 Yes 2023\nPermanent or Permanent Permanent\n2 EC 180 2001 Yes 2023\nRental (P/R)\n3 IT 60 2001 Yes 2023\nType of Both Both\n4 CB 60 2020 No -\nMess(Veg/NV)\n5 AL 60 2021 No -\nMess Bill 4900 4900\nRoom Rent 2300 2300\nElectricity Charges 1200 1200\nCaution Deposit 5000\nEstablishment 11000\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 10000\nCharges\nMax Transport 29500\nCharges\n14",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. N. Anbuchezhian"
+      ],
+      [
+        "Address",
+        "R.S.M\nNAGAR,KAVARAIPETTAI,GUMMIDIP\nOONDI TALUK"
+      ],
+      [
+        "Taluk",
+        "GUMMIDIPOONDI"
+      ],
+      [
+        "District",
+        "Tiruvallur"
+      ],
+      [
+        "Pincode",
+        "601206"
+      ],
+      [
+        "Phone/Fax",
+        "044-67919191/044-67919190"
+      ],
+      [
+        "Email-Id",
+        "principal@rmd.ac.in"
+      ],
+      [
+        "Website",
+        "www.rmd.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9790670444"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "62201000034005"
+      ],
+      [
+        "Bank Name",
+        "INDIAN OVERSEAS BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "50"
+      ],
+      [
+        "Nearest Railway Station",
+        "KAVARAIPETTAI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "1"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "180",
+        "2001",
+        "Yes",
+        "2023"
+      ],
+      [
+        "2",
+        "EC",
+        "180",
+        "2001",
+        "Yes",
+        "2023"
+      ],
+      [
+        "3",
+        "IT",
+        "60",
+        "2001",
+        "Yes",
+        "2023"
+      ],
+      [
+        "4",
+        "CB",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "AL",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4900",
+        "4900"
+      ],
+      [
+        "Room Rent",
+        "2300",
+        "2300"
+      ],
+      [
+        "Electricity Charges",
+        "1200",
+        "1200"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "11000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "10000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "29500",
+        null
+      ]
+    ]
+  ]
+}

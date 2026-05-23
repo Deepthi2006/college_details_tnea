@@ -1,0 +1,122 @@
+{
+  "physical_page_num": 7,
+  "text": "CECRI AND CIPET\nCentral Institute of Plastics Engineering and Technology (CIPET),\n20 1321 86\nGuindy, Chennai 600032\nIndian Institute of Handloom Technology, Foulke's Compound,\n21 2343 166\nThillai Nagar, Salem District 636001\nCentral Electrochemical Research Institute CECRI), Karaikudi,\n22 5012 441\nSivagangai District 630006\nCONSTITUENT COLLEGES\nUniversity College of Engineering, Villupuram, Kakuppam,\n23 1013\nVillupuram District 605103 6\nUniversity College of Engineering, Tindivanam, Melpakkam,\n24 1014\nTindivanam, Villupuram District 604001 7\nUniversity College of Engineering, Arni, Arni to Devikapuram Road,\n25 1015\nThatchur, Arni, Thiruvannamalai District 632326 8\nUniversity College of Engineering, Kancheepuram, Ponnerikarai\n26 1026 Campus, NH4, Chennai-Bangalore Highway, Karaipettai Village &\n9\nPost, Kancheepuram District 631552\nAnna University Regional Campus - Coimbatore, Maruthamalai Main\n27 2025 Road, Navavoor Bharathiyar University Post, Somayampalayam,\n156\nCoimbatore District 641046\nUniversity College of Engineering, Tiruchirappalli, (Bharathidasan\n28 3011\nInstitute of Technology), Tiruchirappalli District 620024 298\nUniversity College of Engineering, Ariyalur, Kathankudikadu Village,\n29 3016\nThelur Post, Ariyalur District 621704 299\nUniversity College of Engineering, Thirukkuvalai, Nagappattinam\n30 3018\nDistrict 610204 300\nUniversity College of Engineering, Panruti, Chennai-Kumbakonam\n31 3019\nHighway, Panikkankuppam, Panruti, Cuddalore District 607106 301\nUniversity College of Engineering, Pattukkottai, ECR Road,\n32 3021\nRajamadam, Pattukkottai Taluk, Thanjavur District 614701 302\nAnna University Regional Campus - Tirunelveli, Trivandrum Road,\n33 4020\nPalayamkottai, Tirunelveli District 627007 368\nUniversity College of Engineering, Nagercoil, Nagercoil Industrial\n34 4023\nEstate, Konam, Kanyakumari District 629004 369\nUniversity V.O.C. College of Engineering, Thoothukudi, Near V.O.C.\n35 4024\nCollege, Millerpuram, Thoothukudi District 628008 370\nAnna University Regional Campus - Madurai, Kanyakumari National\n36 5010\nHighway, Keelakuilkudi, Madurai District 625019 440\nv\nvi",
+  "tables": [
+    [
+      [
+        "CECRI AND CIPET",
+        null,
+        null,
+        null
+      ],
+      [
+        "20",
+        "1321",
+        "Central Institute of Plastics Engineering and Technology (CIPET),\nGuindy, Chennai 600032",
+        "86"
+      ],
+      [
+        "21",
+        "2343",
+        "Indian Institute of Handloom Technology, Foulke's Compound,\nThillai Nagar, Salem District 636001",
+        "166"
+      ],
+      [
+        "22",
+        "5012",
+        "Central Electrochemical Research Institute CECRI), Karaikudi,\nSivagangai District 630006",
+        "441"
+      ],
+      [
+        "CONSTITUENT COLLEGES",
+        null,
+        null,
+        null
+      ],
+      [
+        "23",
+        "1013",
+        "University College of Engineering, Villupuram, Kakuppam,\nVillupuram District 605103",
+        "6"
+      ],
+      [
+        "24",
+        "1014",
+        "University College of Engineering, Tindivanam, Melpakkam,\nTindivanam, Villupuram District 604001",
+        "7"
+      ],
+      [
+        "25",
+        "1015",
+        "University College of Engineering, Arni, Arni to Devikapuram Road,\nThatchur, Arni, Thiruvannamalai District 632326",
+        "8"
+      ],
+      [
+        "26",
+        "1026",
+        "University College of Engineering, Kancheepuram, Ponnerikarai\nCampus, NH4, Chennai-Bangalore Highway, Karaipettai Village &\nPost, Kancheepuram District 631552",
+        "9"
+      ],
+      [
+        "27",
+        "2025",
+        "Anna University Regional Campus - Coimbatore, Maruthamalai Main\nRoad, Navavoor Bharathiyar University Post, Somayampalayam,\nCoimbatore District 641046",
+        "156"
+      ],
+      [
+        "28",
+        "3011",
+        "University College of Engineering, Tiruchirappalli, (Bharathidasan\nInstitute of Technology), Tiruchirappalli District 620024",
+        "298"
+      ],
+      [
+        "29",
+        "3016",
+        "University College of Engineering, Ariyalur, Kathankudikadu Village,\nThelur Post, Ariyalur District 621704",
+        "299"
+      ],
+      [
+        "30",
+        "3018",
+        "University College of Engineering, Thirukkuvalai, Nagappattinam\nDistrict 610204",
+        "300"
+      ],
+      [
+        "31",
+        "3019",
+        "University College of Engineering, Panruti, Chennai-Kumbakonam\nHighway, Panikkankuppam, Panruti, Cuddalore District 607106",
+        "301"
+      ],
+      [
+        "32",
+        "3021",
+        "University College of Engineering, Pattukkottai, ECR Road,\nRajamadam, Pattukkottai Taluk, Thanjavur District 614701",
+        "302"
+      ],
+      [
+        "33",
+        "4020",
+        "Anna University Regional Campus - Tirunelveli, Trivandrum Road,\nPalayamkottai, Tirunelveli District 627007",
+        "368"
+      ],
+      [
+        "34",
+        "4023",
+        "University College of Engineering, Nagercoil, Nagercoil Industrial\nEstate, Konam, Kanyakumari District 629004",
+        "369"
+      ],
+      [
+        "35",
+        "4024",
+        "University V.O.C. College of Engineering, Thoothukudi, Near V.O.C.\nCollege, Millerpuram, Thoothukudi District 628008",
+        "370"
+      ],
+      [
+        "36",
+        "5010",
+        "Anna University Regional Campus - Madurai, Kanyakumari National\nHighway, Keelakuilkudi, Madurai District 625019",
+        "440"
+      ]
+    ]
+  ]
+}

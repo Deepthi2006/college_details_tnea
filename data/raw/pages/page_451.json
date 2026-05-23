@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 451,
+  "text": "4954 Dr. Sivanthi Aditanar College of Engineering, Tiruchendur, Thoothukudi District\n628215\nName of the Dr G Wiselin Jiji Bank A/c No. 6130246512\nPrincipal/Dean\nAddress Tirunelveli Road, Tiruchendur Bank Name INDIAN BANK\nDistance in KM from 45\nDist.HQ\nNearest Railway Station Tiruchendur\nTaluk Tiruchendur\nDistrict Thoothukudi Distance in KM from 5\nNearest Railway Station\nPincode 628215\nMinority Status No\nPhone/Fax 4639220702\nAutonomous Status No\nEmail-Id princyengg@aei.edu.in\nWebsite www.drsacoe.org\nAntiphone 9486250659\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 30 2002 No -\nPermanent or Permanent Permanent\n2 CS 60 1995 No -\nRental (P/R)\n3 EC 30 1999 No -\nType of Both Both\n4 EE 30 1995 No -\nMess(Veg/NV)\n5 IT 30 2001 No -\nMess Bill 2500 2250\n6 ME 30 1995 No -\nRoom Rent 167 167\nElectricity Charges 229 229\nCaution Deposit 3000\nEstablishment 10500\nCharges\nAdmission Fee 200\nTransport Yes\nFacilities(Y/N)\nMin Transport 7379\nCharges\nMax Transport 32168\nCharges\n404",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr G Wiselin Jiji"
+      ],
+      [
+        "Address",
+        "Tirunelveli Road, Tiruchendur"
+      ],
+      [
+        "Taluk",
+        "Tiruchendur"
+      ],
+      [
+        "District",
+        "Thoothukudi"
+      ],
+      [
+        "Pincode",
+        "628215"
+      ],
+      [
+        "Phone/Fax",
+        "4639220702"
+      ],
+      [
+        "Email-Id",
+        "princyengg@aei.edu.in"
+      ],
+      [
+        "Website",
+        "www.drsacoe.org"
+      ],
+      [
+        "Antiphone",
+        "9486250659"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "6130246512"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "45"
+      ],
+      [
+        "Nearest Railway Station",
+        "Tiruchendur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "30",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "30",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "1995",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "IT",
+        "30",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "ME",
+        "30",
+        "1995",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2250"
+      ],
+      [
+        "Room Rent",
+        "167",
+        "167"
+      ],
+      [
+        "Electricity Charges",
+        "229",
+        "229"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "10500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "200",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "7379",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "32168",
+        null
+      ]
+    ]
+  ]
+}

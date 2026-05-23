@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 372,
+  "text": "3801 A V C College of Engineering, Mannampandal Post, Mayiladuthurai, Nagappattinam\nDistrict 609305\nName of the Dr.Sundar Raj C Bank A/c No. 497755126\nPrincipal/Dean\nAddress Mannampandal, Mayiladuthurai Bank Name Indian Bank\nDistance in KM from 5\nDist.HQ\nNearest Railway Station Mayiladuthurai\nTaluk Mayiladuthurai\nDistrict Mayiladuthurai Distance in KM from 7\nNearest Railway Station\nPincode 609305\nMinority Status No\nPhone/Fax 04364 227202 227299\nAutonomous Status No\nEmail-Id avcce@avccengg.net\nWebsite www.avccengg.net\nAntiphone 9442075675\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y g n it r a\nf\nt\no\nS e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2011 No -\nPermanent or Permanent Permanent\n2 CS 60 1996 No -\nRental (P/R)\n3 EC 60 1996 No -\nType of Veg Veg\n4 EE 60 2011 No -\nMess(Veg/NV)\n5 IC 30 2001 No -\nMess Bill 3000 3000\n6 IT 60 1999 No -\nRoom Rent 500 500\n7 ME 60 1996 No -\nElectricity Charges 550 550\nCaution Deposit 3500\nEstablishment 3000\nCharges\nAdmission Fee 100\nTransport Yes\nFacilities(Y/N)\nMin Transport 5200\nCharges\nMax Transport 17400\nCharges\n325",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.Sundar Raj C"
+      ],
+      [
+        "Address",
+        "Mannampandal, Mayiladuthurai"
+      ],
+      [
+        "Taluk",
+        "Mayiladuthurai"
+      ],
+      [
+        "District",
+        "Mayiladuthurai"
+      ],
+      [
+        "Pincode",
+        "609305"
+      ],
+      [
+        "Phone/Fax",
+        "04364 227202 227299"
+      ],
+      [
+        "Email-Id",
+        "avcce@avccengg.net"
+      ],
+      [
+        "Website",
+        "www.avccengg.net"
+      ],
+      [
+        "Antiphone",
+        "9442075675"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "497755126"
+      ],
+      [
+        "Bank Name",
+        "Indian Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "5"
+      ],
+      [
+        "Nearest Railway Station",
+        "Mayiladuthurai"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "7"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "1996",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "1996",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "IC",
+        "30",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "60",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "ME",
+        "60",
+        "1996",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "550",
+        "550"
+      ],
+      [
+        "Caution Deposit",
+        "3500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "100",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5200",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "17400",
+        null
+      ]
+    ]
+  ]
+}

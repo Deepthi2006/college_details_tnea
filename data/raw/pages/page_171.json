@@ -1,0 +1,183 @@
+{
+  "physical_page_num": 171,
+  "text": "1444 Chendu College of Engineering & Technology, Zamin Endathur Village, Madurantakam\nTaluk, Chengalpattu District 603331\nName of the PROF.A. MOHAMED ABDUL KADHAR Bank A/c No. 1682135000001510\nPrincipal/Dean\nAddress Zamin Endathur Village & Post Bank Name KARUR VYSYA BANK\nDistance in KM from 37\nDist.HQ\nNearest Railway Station Madurantakam\nTaluk Madurantakam\nDistrict Chengalpattu Distance in KM from 6\nNearest Railway Station\nPincode 603311\nMinority Status No\nPhone/Fax 27540092\nAutonomous Status No\nEmail-Id principal@ccet.org.in\nWebsite www.chenduengg.com\nAntiphone 9445398095\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2010 No -\nPermanent or Permanent Permanent\n2 EC 120 2010 No -\nRental (P/R)\n3 ME 60 2010 No -\nType of Both Both\n4 CE 60 2010 No -\nMess(Veg/NV)\nMess Bill 3000 3000\nRoom Rent 1000 1000\nElectricity Charges 200 200\nCaution Deposit 2500\nEstablishment 1000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 30000\nCharges\n124",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "PROF.A. MOHAMED ABDUL KADHAR"
+      ],
+      [
+        "Address",
+        "Zamin Endathur Village & Post"
+      ],
+      [
+        "Taluk",
+        "Madurantakam"
+      ],
+      [
+        "District",
+        "Chengalpattu"
+      ],
+      [
+        "Pincode",
+        "603311"
+      ],
+      [
+        "Phone/Fax",
+        "27540092"
+      ],
+      [
+        "Email-Id",
+        "principal@ccet.org.in"
+      ],
+      [
+        "Website",
+        "www.chenduengg.com"
+      ],
+      [
+        "Antiphone",
+        "9445398095"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1682135000001510"
+      ],
+      [
+        "Bank Name",
+        "KARUR VYSYA BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "37"
+      ],
+      [
+        "Nearest Railway Station",
+        "Madurantakam"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "6"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "120",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "ME",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "2500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "30000",
+        null
+      ]
+    ]
+  ]
+}

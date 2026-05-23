@@ -1,0 +1,185 @@
+{
+  "physical_page_num": 411,
+  "text": "3908 MOUNT ZION COLLEGE OF ENGINEERING AND TECHNOLOGY,\nLena Vilakku, Pilivalam Post, Thirumayam Taluk, Pudukkottai-622507\nName of the Dr. P. Balamurugan, M.E., Ph.D., Bank A/c No. 10051450000052\nPrincipal/Dean\nAddress Lena Vilakku, Pilivalam Post, Bank Name HDFC BANK\nThirumayam Taluk\nDistance in KM from 10\nDist.HQ\nNearest Railway Station Namanasamuthiram\nTaluk Thirumayam\nDistrict Pudukkottai Distance in KM from 4\nNearest Railway Station\nPincode 622507\nMinority Status No\nPhone/Fax 8973510000\nAutonomous Status No\nEmail-Id info@mzcet.in\nWebsite www.mzcet.in\nAntiphone 9751078404\ne A n\nHostel Facilities Boys Girls o N\nd o\nC h c n a r B\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A\no\nt p U d ila V\n1 CE 60 2009 No NA\nAccommodation\nYes 2 CS 120 2001 No NA\navailable for UG Yes\n3 EC 60 2001 No NA\nPermanent or Permanent Permanent\n4 EE 60 2005 No NA\nRental (P/R)\n5 ME 60 2008 No NA\nType of Both Both\nMess(Veg/NV)\nMess Bill 3000 3000\nRoom Rent 1000 1000\nElectricity Charges 200 200\nCaution Deposit 0\nEstablishment 2000\nCharges\nAdmission Fee 2000\nTransport Yes\nFacilities(Y/N)\nMin Transport 7000\nCharges\nMax Transport 17000\nCharges\n364",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. P. Balamurugan, M.E., Ph.D.,"
+      ],
+      [
+        "Address",
+        "Lena Vilakku, Pilivalam Post,\nThirumayam Taluk"
+      ],
+      [
+        "Taluk",
+        "Thirumayam"
+      ],
+      [
+        "District",
+        "Pudukkottai"
+      ],
+      [
+        "Pincode",
+        "622507"
+      ],
+      [
+        "Phone/Fax",
+        "8973510000"
+      ],
+      [
+        "Email-Id",
+        "info@mzcet.in"
+      ],
+      [
+        "Website",
+        "www.mzcet.in"
+      ],
+      [
+        "Antiphone",
+        "9751078404"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "10051450000052"
+      ],
+      [
+        "Bank Name",
+        "HDFC BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "10"
+      ],
+      [
+        "Nearest Railway Station",
+        "Namanasamuthiram"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "4"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\noe\nrk\npa\npt\nAn\nI",
+        "f\no\ng\nf o ne\nit s\nr a e r a t r u o\nYSC",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nito\nat\ntp\nidU\ne d\nr c ila\nc\nAV"
+      ],
+      [
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "NA"
+      ],
+      [
+        "CS",
+        "120",
+        "2001",
+        "No",
+        "NA"
+      ],
+      [
+        "EC",
+        "60",
+        "2001",
+        "No",
+        "NA"
+      ],
+      [
+        "EE",
+        "60",
+        "2005",
+        "No",
+        "NA"
+      ],
+      [
+        "ME",
+        "60",
+        "2008",
+        "No",
+        "NA"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "2000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "7000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "17000",
+        null
+      ]
+    ]
+  ]
+}

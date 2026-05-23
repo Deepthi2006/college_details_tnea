@@ -1,0 +1,239 @@
+{
+  "physical_page_num": 51,
+  "text": "0004 University Departments of Anna University, Chennai - MIT Campus, Chrompet,\nTambaram Taluk, Kancheepuram District 600 044\nName of the Dr.T.THYAGARAJAN Bank A/c No. 0\nPrincipal/Dean\nAddress MIT Campus , Anna University, Bank Name -\nChrompet, Chennai\nDistance in KM from 33\nDist.HQ\nNearest Railway Station CHROMEPET\nTaluk Tambaram\nDistrict Chengalpattu Distance in KM from 0.5\nNearest Railway Station\nPincode 600044\nMinority Status No\nPhone/Fax 044-22516002/044-22232403\nAutonomous Status Yes\nEmail-Id dean@mitindia.edu\nWebsite www.annauniv.edu/www.mitindia.e\ndu\nAntiphone 22516004\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c\ne\nn\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nA\nB N\nr e h t e h W\nd\ne t id e r c c A\nn\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 60 1949 Yes 2022\nPermanent or Permanent Permanent\n2 AU 60 1949 Yes 2022\nRental (P/R)\n3 EC 60 1949 No -\nType of Both Both\n4 EM 60 2002 No -\nMess(Veg/NV)\n5 CS 60 2001 No -\nMess Bill 2600 2600\n6 CM 60 2008 No -\nRoom Rent 675 675\n7 MF 60 2015 No -\nElectricity Charges 1120 1120 8 PR 60 1977 No -\n9 RP 60 1988 No -\nCaution Deposit 4600\n10 EI 60 1949 Yes 2022\nEstablishment 22500\n11 IM 120 2002 No -\nCharges\nAdmission Fee 200\nTransport No\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n4",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.T.THYAGARAJAN"
+      ],
+      [
+        "Address",
+        "MIT Campus , Anna University,\nChrompet, Chennai"
+      ],
+      [
+        "Taluk",
+        "Tambaram"
+      ],
+      [
+        "District",
+        "Chengalpattu"
+      ],
+      [
+        "Pincode",
+        "600044"
+      ],
+      [
+        "Phone/Fax",
+        "044-22516002/044-22232403"
+      ],
+      [
+        "Email-Id",
+        "dean@mitindia.edu"
+      ],
+      [
+        "Website",
+        "www.annauniv.edu/www.mitindia.e\ndu"
+      ],
+      [
+        "Antiphone",
+        "22516004"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "0"
+      ],
+      [
+        "Bank Name",
+        "-"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "33"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHROMEPET"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "0.5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "60",
+        "1949",
+        "Yes",
+        "2022"
+      ],
+      [
+        "2",
+        "AU",
+        "60",
+        "1949",
+        "Yes",
+        "2022"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "1949",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EM",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "CS",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CM",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "MF",
+        "60",
+        "2015",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "PR",
+        "60",
+        "1977",
+        "No",
+        "-"
+      ],
+      [
+        "9",
+        "RP",
+        "60",
+        "1988",
+        "No",
+        "-"
+      ],
+      [
+        "10",
+        "EI",
+        "60",
+        "1949",
+        "Yes",
+        "2022"
+      ],
+      [
+        "11",
+        "IM",
+        "120",
+        "2002",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2600",
+        "2600"
+      ],
+      [
+        "Room Rent",
+        "675",
+        "675"
+      ],
+      [
+        "Electricity Charges",
+        "1120",
+        "1120"
+      ],
+      [
+        "Caution Deposit",
+        "4600",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "22500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "200",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

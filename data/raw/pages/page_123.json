@@ -1,0 +1,159 @@
+{
+  "physical_page_num": 123,
+  "text": "1308 Measi Academy of Architecture, Royapettah, Chennai 600014\nName of the Dr. MONSINGH DAVID DEVADAS Bank A/c No. 33402000059038\nPrincipal/Dean\nAddress 87 PETERS ROAD, ROYAPETTAH, Bank Name INDIAN OVERSEAS BANK\nCHENNAI 600 014\nDistance in KM from 5\nDist.HQ\nNearest Railway Station CHENNAI METRO\nTaluk MYLAPORE-TRIPLICANE\nTHOUSAND LIGHTS\nDistrict Chennai Distance in KM from 1\nNearest Railway Station\nPincode 600014\nMinority Status Yes\nPhone/Fax Phone: 044-28350445, 28351126 /\nFax: 044-42085184 Autonomous Status No\nEmail-Id archeasi@gmail.com\nWebsite www.measiarch.in\nAntiphone 9884446630\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G N ir o ls o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\nPermanent or Permanent\n1 AR 160 1999 No -\nRental (P/R)\nType of Both\nMess(Veg/NV)\nMess Bill 3750\nRoom Rent 3720\nElectricity Charges 250\nCaution Deposit 10000\nEstablishment 8000\nCharges\nAdmission Fee 1500\nTransport No\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n76",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. MONSINGH DAVID DEVADAS"
+      ],
+      [
+        "Address",
+        "87 PETERS ROAD, ROYAPETTAH,\nCHENNAI 600 014"
+      ],
+      [
+        "Taluk",
+        "MYLAPORE-TRIPLICANE"
+      ],
+      [
+        "District",
+        "Chennai"
+      ],
+      [
+        "Pincode",
+        "600014"
+      ],
+      [
+        "Phone/Fax",
+        "Phone: 044-28350445, 28351126 /\nFax: 044-42085184"
+      ],
+      [
+        "Email-Id",
+        "archeasi@gmail.com"
+      ],
+      [
+        "Website",
+        "www.measiarch.in"
+      ],
+      [
+        "Antiphone",
+        "9884446630"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "33402000059038"
+      ],
+      [
+        "Bank Name",
+        "INDIAN OVERSEAS BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "5"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHENNAI METRO\nTHOUSAND LIGHTS"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "1"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AR",
+        "160",
+        "1999",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "No"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        ""
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        ""
+      ],
+      [
+        "Mess Bill",
+        "3750",
+        ""
+      ],
+      [
+        "Room Rent",
+        "3720",
+        ""
+      ],
+      [
+        "Electricity Charges",
+        "250",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "10000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 387,
+  "text": "3817 Roever Engineering College, Elambalur, Perambalur District 621212\nName of the Prof.Dr.V.S.SREE BALAJI Bank A/c No. 11085342864\nPrincipal/Dean\nAddress Roever Engineering Bank Name STATE BANK OF INDIA\nCollege,Elambalur Post,Perambalur\nDistrict Distance in KM from 5\nDist.HQ\nNearest Railway Station ARIYALUR\nTaluk Perambalur\nDistrict Perambalur Distance in KM from 30\nNearest Railway Station\nPincode 621220\nMinority Status Yes\nPhone/Fax 9750970177\nAutonomous Status No\nEmail-Id principal@roeverengg.edu.in\nWebsite www.roeverengg.edu.in\nAntiphone 9750970112\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2007 No -\nPermanent or Permanent Permanent\n2 CS 90 2001 No -\nRental (P/R)\n3 EE 60 2001 No -\nType of Both Both\n4 EC 60 2005 No -\nMess(Veg/NV)\n5 ME 120 2005 No -\nMess Bill 3600 3600\n6 CH 60 2019 No -\nRoom Rent 0 0\n7 BT 60 2019 No -\nElectricity Charges 0 0\nCaution Deposit 0\nEstablishment 8000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 0\nCharges\nMax Transport 0\nCharges\n340",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Prof.Dr.V.S.SREE BALAJI"
+      ],
+      [
+        "Address",
+        "Roever Engineering\nCollege,Elambalur Post,Perambalur\nDistrict"
+      ],
+      [
+        "Taluk",
+        "Perambalur"
+      ],
+      [
+        "District",
+        "Perambalur"
+      ],
+      [
+        "Pincode",
+        "621220"
+      ],
+      [
+        "Phone/Fax",
+        "9750970177"
+      ],
+      [
+        "Email-Id",
+        "principal@roeverengg.edu.in"
+      ],
+      [
+        "Website",
+        "www.roeverengg.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9750970112"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "11085342864"
+      ],
+      [
+        "Bank Name",
+        "STATE BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "5"
+      ],
+      [
+        "Nearest Railway Station",
+        "ARIYALUR"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "30"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "90",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CH",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "BT",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3600",
+        "3600"
+      ],
+      [
+        "Room Rent",
+        "0",
+        "0"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "0",
+        null
+      ]
+    ]
+  ]
+}

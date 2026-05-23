@@ -1,0 +1,215 @@
+{
+  "physical_page_num": 375,
+  "text": "3804 Arasu Engineering College, Chennai Main Road, Kumbakonam, Thanjavur District\n612501\nName of the DR. T. BALAMURUGAN Bank A/c No. 121602000011111\nPrincipal/Dean\nAddress Chennai Main Road, Koranattu Bank Name Indian Overseas Bank\nKaruppur-Post, Kumbakonam\nDistance in KM from 40\nDist.HQ\nNearest Railway Station Kumbakonam\nTaluk Thiruvidaimaruthur\nDistrict Thanjavur Distance in KM from 10\nNearest Railway Station\nPincode 612501\nMinority Status No\nPhone/Fax 4352777777\nAutonomous Status No\nEmail-Id arasuengg@aec.org.in\nWebsite www.aec.org.in\nAntiphone 4352777778\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AG 60 2019 No -\nPermanent or Permanent Permanent\n2 AU 30 2014 No -\nRental (P/R)\n3 CE 30 2007 No -\nType of Both Both\n4 CS 96 2001 No -\nMess(Veg/NV)\n5 EC 60 2001 No -\nMess Bill 3000 3000\n6 EE 48 2002 Yes 2022\nRoom Rent 1000 1000\n7 ME 96 2005 Yes 2022\nElectricity Charges 150 150 8 BM 60 2019 No -\nCaution Deposit 0\nEstablishment 2400\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 9000\nCharges\nMax Transport 22000\nCharges\n328",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR. T. BALAMURUGAN"
+      ],
+      [
+        "Address",
+        "Chennai Main Road, Koranattu\nKaruppur-Post, Kumbakonam"
+      ],
+      [
+        "Taluk",
+        "Thiruvidaimaruthur"
+      ],
+      [
+        "District",
+        "Thanjavur"
+      ],
+      [
+        "Pincode",
+        "612501"
+      ],
+      [
+        "Phone/Fax",
+        "4352777777"
+      ],
+      [
+        "Email-Id",
+        "arasuengg@aec.org.in"
+      ],
+      [
+        "Website",
+        "www.aec.org.in"
+      ],
+      [
+        "Antiphone",
+        "4352777778"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "121602000011111"
+      ],
+      [
+        "Bank Name",
+        "Indian Overseas Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "40"
+      ],
+      [
+        "Nearest Railway Station",
+        "Kumbakonam"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "10"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AG",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "AU",
+        "30",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CE",
+        "30",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CS",
+        "96",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EC",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "EE",
+        "48",
+        "2002",
+        "Yes",
+        "2022"
+      ],
+      [
+        "7",
+        "ME",
+        "96",
+        "2005",
+        "Yes",
+        "2022"
+      ],
+      [
+        "8",
+        "BM",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "150",
+        "150"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2400",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "9000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "22000",
+        null
+      ]
+    ]
+  ]
+}

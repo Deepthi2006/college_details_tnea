@@ -1,0 +1,152 @@
+{
+  "physical_page_num": 6,
+  "text": "1. LIST OF COLLEGES\n(Code Number wise)\nTNEA\nS. No. Name of the College Page No.\nCode No.\nUNIVERSITY DEPARTMENTS\nUniversity Departments of Anna University, Chennai - CEG Campus,\n1 0001 Sardar Patel Road, Guindy, Chennai 600 025 1\nUniversity Departments of Anna University, Chennai - ACT Campus,\n2 0002 Sardar Patel Road, Guindy, Chennai 600 025 2\nUniversity Departments of Anna University, Chennai - SAP Campus,\n3 3\n0003 Sardar Patel Road, Guindy, Chennai 600 025\nUniversity Departments of Anna University, Chennai - MIT Campus,\n4 0004 Chrompet, Tambaram Taluk, Chengalpattu District 600 044 4\nAnnamalai University Faculty of Engineering and\n5 0005 Technology,Annamalai nagar,Cuddalore 5\nGOVERNMENT COLLEGES\nThanthai Periyar Government Institute of Technology, Bagayam,\n6 1516 Vellore District 632002 140\nGovernment College of Technology (Autonomous), Thadagam Road,\n7 2005 Coimbatore District 641013 153\nGovernment College of Engineering, Chettikkarai Post, Dharmapuri\n8 2369 District 635704 183\nGovernment College of Engineering (Autonomous), Bargur,\n9 2603 Krishnagiri District 635104 190\nGovernment College of Engineering (Autonomous), Salem District\n10 200\n2615 636011\nGovernment Engineering College, Erode District 638316\n11 246\n2709\nGovernment College of Engineering, Gandarvakottai Road,\n12 312\n3464 Sengipatti, Thanjavur District 613402\nGovernment College of Engineering, Srirangam, Sethurappatti,\n13\n3465 Tiruchirappalli District 620012 313\n14 4974 Government College of Engineering, Tirunelveli District 627007 419\nGovernment College of Engineering, Melachokkanathapuram,\n15 5009 Bodinayakkanur, Theni District 625582 439\nAlagappa Chettiar Government College of Engineering and\n16 5901 Technology (Autonomous), Karaikudi, Sivagangai District 630004 458\nGOVERNMENT AIDED COLLEGES\nPSG College of Technology (Autonomous), Peelamedu, Coimbatore\n17 2006 154\nDistrict 641004\nCoimbatore Institute of Technology (Autonomous), Civil Aerodrome\n18 2007 155\nPost, Coimbatore District 641014\nThiagarajar College of Engineering\n19 5008 438\n(Autonomous),Tirupparankundram, Madurai District 625015\nv",
+  "tables": [
+    [
+      [
+        "1. LIST OF COLLEGES\n(Code Number wise)",
+        null,
+        null,
+        null
+      ],
+      [
+        "S. No.",
+        "TNEA\nCode No.",
+        "Name of the College",
+        "Page No."
+      ],
+      [
+        "UNIVERSITY DEPARTMENTS",
+        null,
+        null,
+        null
+      ],
+      [
+        "1",
+        "0001",
+        "University Departments of Anna University, Chennai - CEG Campus,\nSardar Patel Road, Guindy, Chennai 600 025",
+        "1"
+      ],
+      [
+        "2",
+        "0002",
+        "University Departments of Anna University, Chennai - ACT Campus,\nSardar Patel Road, Guindy, Chennai 600 025",
+        "2"
+      ],
+      [
+        "3",
+        "0003",
+        "University Departments of Anna University, Chennai - SAP Campus,\nSardar Patel Road, Guindy, Chennai 600 025",
+        "3"
+      ],
+      [
+        "4",
+        "0004",
+        "University Departments of Anna University, Chennai - MIT Campus,\nChrompet, Tambaram Taluk, Chengalpattu District 600 044",
+        "4"
+      ],
+      [
+        "5",
+        "0005",
+        "Annamalai University Faculty of Engineering and\nTechnology,Annamalai nagar,Cuddalore",
+        "5"
+      ],
+      [
+        "GOVERNMENT COLLEGES",
+        null,
+        null,
+        null
+      ],
+      [
+        "6",
+        "1516",
+        "Thanthai Periyar Government Institute of Technology, Bagayam,\nVellore District 632002",
+        "140"
+      ],
+      [
+        "7",
+        "2005",
+        "Government College of Technology (Autonomous), Thadagam Road,\nCoimbatore District 641013",
+        "153"
+      ],
+      [
+        "8",
+        "2369",
+        "Government College of Engineering, Chettikkarai Post, Dharmapuri\nDistrict 635704",
+        "183"
+      ],
+      [
+        "9",
+        "2603",
+        "Government College of Engineering (Autonomous), Bargur,\nKrishnagiri District 635104",
+        "190"
+      ],
+      [
+        "10",
+        "2615",
+        "Government College of Engineering (Autonomous), Salem District\n636011",
+        "200"
+      ],
+      [
+        "11",
+        "2709",
+        "Government Engineering College, Erode District 638316",
+        "246"
+      ],
+      [
+        "12",
+        "3464",
+        "Government College of Engineering, Gandarvakottai Road,\nSengipatti, Thanjavur District 613402",
+        "312"
+      ],
+      [
+        "13",
+        "3465",
+        "Government College of Engineering, Srirangam, Sethurappatti,\nTiruchirappalli District 620012",
+        "313"
+      ],
+      [
+        "14",
+        "4974",
+        "Government College of Engineering, Tirunelveli District 627007",
+        "419"
+      ],
+      [
+        "15",
+        "5009",
+        "Government College of Engineering, Melachokkanathapuram,\nBodinayakkanur, Theni District 625582",
+        "439"
+      ],
+      [
+        "16",
+        "5901",
+        "Alagappa Chettiar Government College of Engineering and\nTechnology (Autonomous), Karaikudi, Sivagangai District 630004",
+        "458"
+      ],
+      [
+        "GOVERNMENT AIDED COLLEGES",
+        null,
+        null,
+        null
+      ],
+      [
+        "17",
+        "2006",
+        "PSG College of Technology (Autonomous), Peelamedu, Coimbatore\nDistrict 641004",
+        "154"
+      ],
+      [
+        "18",
+        "2007",
+        "Coimbatore Institute of Technology (Autonomous), Civil Aerodrome\nPost, Coimbatore District 641014",
+        "155"
+      ],
+      [
+        "19",
+        "5008",
+        "Thiagarajar College of Engineering\n(Autonomous),Tirupparankundram, Madurai District 625015",
+        "438"
+      ]
+    ]
+  ]
+}

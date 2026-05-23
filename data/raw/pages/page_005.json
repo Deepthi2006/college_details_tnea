@@ -1,0 +1,63 @@
+{
+  "physical_page_num": 5,
+  "text": "CONTENTS\nSl.No. Descriptions Page No.\n1 List of Colleges- Code Number wise v-xxiv\n2 List of Colleges-Alphabetical order wise xxv-xliii\n3. List of Course Code and its Branches xliv - xlvi\n4. College Details 1-476\nAnnexure\n5. Choice Preparation Sheet – English Version A-1\n6. Choice Preparation Sheet – Tamil Version A-2\n7. Excess Fee Committee\nA-3\n8. Fee Structure\n9. Requisition Form for Refund A-4\niv",
+  "tables": [
+    [
+      [
+        "Sl.No.",
+        "Descriptions",
+        "Page No."
+      ],
+      [
+        "1",
+        "List of Colleges- Code Number wise",
+        "v-xxiv"
+      ],
+      [
+        "2",
+        "List of Colleges-Alphabetical order wise",
+        "xxv-xliii"
+      ],
+      [
+        "3.",
+        "List of Course Code and its Branches",
+        "xliv - xlvi"
+      ],
+      [
+        "4.",
+        "College Details",
+        "1-476"
+      ],
+      [
+        "Annexure",
+        null,
+        null
+      ],
+      [
+        "5.",
+        "Choice Preparation Sheet – English Version",
+        "A-1"
+      ],
+      [
+        "6.",
+        "Choice Preparation Sheet – Tamil Version",
+        "A-2"
+      ],
+      [
+        "7.",
+        "Excess Fee Committee",
+        "A-3"
+      ],
+      [
+        "8.",
+        "Fee Structure",
+        null
+      ],
+      [
+        "9.",
+        "Requisition Form for Refund",
+        "A-4"
+      ]
+    ]
+  ]
+}

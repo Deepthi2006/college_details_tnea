@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 390,
+  "text": "3821 A R J College of Engineering and Technology, Mannargudi Taluk, Thiruvarur District\n614001\nName of the Dr R LOGANATHAN M.Tech., Ph.D., Bank A/c No. 608701020977\nPrincipal/Dean\nAddress EDAYARNATHAM, THIRUMAKOTTAI Bank Name ICICI\nMAIN ROAD,SUNDARAKOTTAI POST\nDistance in KM from 30\nDist.HQ\nNearest Railway Station MANNARGUDI\nTaluk Mannargudi\nDistrict Tiruvarur Distance in KM from 5\nNearest Railway Station\nPincode 614001\nMinority Status No\nPhone/Fax 9750988221\nAutonomous Status No\nEmail-Id principalcet@arj.edu.in\nWebsite arj,edu.in\nAntiphone 9865059703\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 90 2002 No -\nPermanent or Permanent Permanent\n2 EC 90 2002 No -\nRental (P/R)\n3 EE 60 2003 No -\nType of Non-Veg Non-Veg\n4 CE 60 2005 No -\nMess(Veg/NV)\n5 ME 120 2011 No -\nMess Bill 3500 3500\nRoom Rent 700 700\nElectricity Charges 0 0\nCaution Deposit 3000\nEstablishment 0\nCharges\nAdmission Fee 250\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 18000\nCharges\n343",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr R LOGANATHAN M.Tech., Ph.D.,"
+      ],
+      [
+        "Address",
+        "EDAYARNATHAM, THIRUMAKOTTAI\nMAIN ROAD,SUNDARAKOTTAI POST"
+      ],
+      [
+        "Taluk",
+        "Mannargudi"
+      ],
+      [
+        "District",
+        "Tiruvarur"
+      ],
+      [
+        "Pincode",
+        "614001"
+      ],
+      [
+        "Phone/Fax",
+        "9750988221"
+      ],
+      [
+        "Email-Id",
+        "principalcet@arj.edu.in"
+      ],
+      [
+        "Website",
+        "arj,edu.in"
+      ],
+      [
+        "Antiphone",
+        "9865059703"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "608701020977"
+      ],
+      [
+        "Bank Name",
+        "ICICI"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "30"
+      ],
+      [
+        "Nearest Railway Station",
+        "MANNARGUDI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "90",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "90",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2003",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CE",
+        "60",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "2011",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Non-Veg",
+        "Non-Veg"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "700",
+        "700"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "250",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

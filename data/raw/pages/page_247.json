@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 247,
+  "text": "2615 Government College of Engineering (Autonomous), Salem District 636011\nName of the Dr. C. VASANTHANAYAKI Bank A/c No. 11215748145\nPrincipal/Dean\nAddress NH 7, BANGALORE HIGH WAY, Bank Name STATE BANK OF INDIA,\nSALEM-11 OMALUR BRANCH\nDistance in KM from 10\nDist.HQ\nNearest Railway Station SALEM JUNCTION\nTaluk Omalur\nDistrict Salem Distance in KM from 8\nNearest Railway Station\nPincode 636011\nMinority Status No\nPhone/Fax 0427 2346157\nAutonomous Status Yes\nEmail-Id gcesalem.edu@gmail.com\nWebsite www.gcesalem.edu.in\nAntiphone 9385534716\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 120 1966 No -\nPermanent or Permanent Permanent\n2 CS 60 2001 No -\nRental (P/R)\n3 EC 60 1985 No -\nType of Veg Veg\n4 EE 60 1966 Yes 2021\nMess(Veg/NV)\n5 ME 120 1966 No -\nMess Bill 1750 1620\n6 MT 60 1973 No -\nRoom Rent 20 20\nElectricity Charges 25 25\nCaution Deposit 4500\nEstablishment 6800\nCharges\nAdmission Fee 200\nTransport Yes\nFacilities(Y/N)\nMin Transport 7\nCharges\nMax Transport 11\nCharges\n200",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. C. VASANTHANAYAKI"
+      ],
+      [
+        "Address",
+        "NH 7, BANGALORE HIGH WAY,\nSALEM-11"
+      ],
+      [
+        "Taluk",
+        "Omalur"
+      ],
+      [
+        "District",
+        "Salem"
+      ],
+      [
+        "Pincode",
+        "636011"
+      ],
+      [
+        "Phone/Fax",
+        "0427 2346157"
+      ],
+      [
+        "Email-Id",
+        "gcesalem.edu@gmail.com"
+      ],
+      [
+        "Website",
+        "www.gcesalem.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9385534716"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "11215748145"
+      ],
+      [
+        "Bank Name",
+        "STATE BANK OF INDIA,\nOMALUR BRANCH"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "10"
+      ],
+      [
+        "Nearest Railway Station",
+        "SALEM JUNCTION"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "8"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "120",
+        "1966",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "1985",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "1966",
+        "Yes",
+        "2021"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "1966",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "MT",
+        "60",
+        "1973",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "1750",
+        "1620"
+      ],
+      [
+        "Room Rent",
+        "20",
+        "20"
+      ],
+      [
+        "Electricity Charges",
+        "25",
+        "25"
+      ],
+      [
+        "Caution Deposit",
+        "4500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "6800",
+        null
+      ],
+      [
+        "Admission Fee",
+        "200",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "7",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "11",
+        null
+      ]
+    ]
+  ]
+}

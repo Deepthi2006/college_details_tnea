@@ -1,0 +1,158 @@
+{
+  "physical_page_num": 9,
+  "text": "Surya School of Architecture, GST Road, Vikravandi Village,\n61 32\n1134 Villupuram District 605652\nAalim Muhammed Salegh Academy of Architecture, Muthapudupet,\n62 33\n1135 Avadi IAF, Chennai 600055\nAnnai Mira College of Engineering and Technology, Arcot Road,\n63 34\n1137 Arappakkam Village, Walaja Taulk, Ranipet District 632 517\nDavinci School of Design and Architecture, Karapakkam,\n64 35\n1138 Chennai 600097\nJeppiaar Institute of Technology,kunnam Village,Sriperumpudur\n65 36\n1140 Taulk,Kancheepuram District 631604\nR V S Padmavathy School of Architecture, Senthil Pakkam Village,\n66 1144 Roshanagaram Post, Madarapakkam Via, Gummidipoondi Taluk, 37\nThiruvallur District 601202\nAnand School of Architecture, Old Mahalibalipuram Road (OMR),\n67 1145 38\nKazhipattur, Kancheepuram District 603103\nMisrimal Navajee Munoth Jain School of Architecture, Rajiv\n68 1146 Gandhi Salai (OMR), Thoraipakkam, Chennai 600096 39\n69 1147 MMES ACADEMY OF ARCHITECTURE, VELLORE 40\nSt. Joseph’s Institute of Technology, Jeppiaar Nagar, Old\n70 41\n1149 Mahabalipuram Road (OMR), Chennai 600119\nSri Jayaram Institute of Engineering and Technology, 51 N, Elavur,\n71 42\n1150 58N, Natham, Gummidipoondi Taluk, Thiruvallur District 601201\nCAAD - Chennai Academy of Architecture and Design, No.24,\n72 Thumbakkam, ChennaiThirupathi Highway, Near Periyapalayam 43\n1152\nAmman Temple, Chennai 601102\nJawahar School of Architecture Planning and Design, No.54, K K\n73 44\n1153 Road, Saligramam, Chennai 600093\nInternational Maritime Academy, No.41, Jamin Korattur,\n74 1158 45\nPudhuchatram, Chennai - 600 124\nD M I College of Engineering, Palanchoor, Nazrethpet, Chennai\n75 46\n1202 602103\nLord Venkateshwara Engineering College, Walajabad Post,\n76 47\n1205 Kancheepuram District 631605\nKings Engineering College, Sriperumpudur Taluk, Kancheepuram\n77 48\n1207 District 602105\nPallavan College of Engineering, Thimmasamudram, Kancheepuram\n78 49\n1209 District 631502\nPanimalar Engineering College, Nazarethpet, Poonamallee, Chennai\n79 50\n1210 602103\nRajalakshmi Engineering College (Autonomous), Thandalam,\n80 51\n1211 Sriperumpudur Taluk, Kancheepuram District 602105\nRajiv Gandhi College of Engineering, Nemili, Sriperumpudur Taluk,\n81 52\n1212 Kancheepuram District 602105\nSaveetha Engineering College (Autonomous), Thandalam,\n82 53\n1216 Sriperumpudur Taluk, Kancheepuram District 602105\nSree Sastha Institute of Engineering and Technology,\n83 54\n1217 Chembarambakkam, Chennai 600103\nSri Muthukumaran Institute of Technology, Near Mangadu, Chennai\n84 55\n1218 600069\nSri Venkateswara College of Engineering (Autonomous), Post Bag\n85 No.1, Chennai-Bengaluru High Road, Pennalur, Irungattukottai S.O., 56\n1219\nSriperumbudur Taluk, Kancheepuram District 602117\nviii",
+  "tables": [
+    [
+      [
+        "61",
+        "1134",
+        "Surya School of Architecture, GST Road, Vikravandi Village,\nVillupuram District 605652",
+        "32"
+      ],
+      [
+        "62",
+        "1135",
+        "Aalim Muhammed Salegh Academy of Architecture, Muthapudupet,\nAvadi IAF, Chennai 600055",
+        "33"
+      ],
+      [
+        "63",
+        "1137",
+        "Annai Mira College of Engineering and Technology, Arcot Road,\nArappakkam Village, Walaja Taulk, Ranipet District 632 517",
+        "34"
+      ],
+      [
+        "64",
+        "1138",
+        "Davinci School of Design and Architecture, Karapakkam,\nChennai 600097",
+        "35"
+      ],
+      [
+        "65",
+        "1140",
+        "Jeppiaar Institute of Technology,kunnam Village,Sriperumpudur\nTaulk,Kancheepuram District 631604",
+        "36"
+      ],
+      [
+        "66",
+        "1144",
+        "R V S Padmavathy School of Architecture, Senthil Pakkam Village,\nRoshanagaram Post, Madarapakkam Via, Gummidipoondi Taluk,\nThiruvallur District 601202",
+        "37"
+      ],
+      [
+        "67",
+        "1145",
+        "Anand School of Architecture, Old Mahalibalipuram Road (OMR),\nKazhipattur, Kancheepuram District 603103",
+        "38"
+      ],
+      [
+        "68",
+        "1146",
+        "Misrimal Navajee Munoth Jain School of Architecture, Rajiv\nGandhi Salai (OMR), Thoraipakkam, Chennai 600096",
+        "39"
+      ],
+      [
+        "69",
+        "1147",
+        "MMES ACADEMY OF ARCHITECTURE, VELLORE",
+        "40"
+      ],
+      [
+        "70",
+        "1149",
+        "St. Joseph’s Institute of Technology, Jeppiaar Nagar, Old\nMahabalipuram Road (OMR), Chennai 600119",
+        "41"
+      ],
+      [
+        "71",
+        "1150",
+        "Sri Jayaram Institute of Engineering and Technology, 51 N, Elavur,\n58N, Natham, Gummidipoondi Taluk, Thiruvallur District 601201",
+        "42"
+      ],
+      [
+        "72",
+        "1152",
+        "CAAD - Chennai Academy of Architecture and Design, No.24,\nThumbakkam, ChennaiThirupathi Highway, Near Periyapalayam\nAmman Temple, Chennai 601102",
+        "43"
+      ],
+      [
+        "73",
+        "1153",
+        "Jawahar School of Architecture Planning and Design, No.54, K K\nRoad, Saligramam, Chennai 600093",
+        "44"
+      ],
+      [
+        "74",
+        "1158",
+        "International Maritime Academy, No.41, Jamin Korattur,\nPudhuchatram, Chennai - 600 124",
+        "45"
+      ],
+      [
+        "75",
+        "1202",
+        "D M I College of Engineering, Palanchoor, Nazrethpet, Chennai\n602103",
+        "46"
+      ],
+      [
+        "76",
+        "1205",
+        "Lord Venkateshwara Engineering College, Walajabad Post,\nKancheepuram District 631605",
+        "47"
+      ],
+      [
+        "77",
+        "1207",
+        "Kings Engineering College, Sriperumpudur Taluk, Kancheepuram\nDistrict 602105",
+        "48"
+      ],
+      [
+        "78",
+        "1209",
+        "Pallavan College of Engineering, Thimmasamudram, Kancheepuram\nDistrict 631502",
+        "49"
+      ],
+      [
+        "79",
+        "1210",
+        "Panimalar Engineering College, Nazarethpet, Poonamallee, Chennai\n602103",
+        "50"
+      ],
+      [
+        "80",
+        "1211",
+        "Rajalakshmi Engineering College (Autonomous), Thandalam,\nSriperumpudur Taluk, Kancheepuram District 602105",
+        "51"
+      ],
+      [
+        "81",
+        "1212",
+        "Rajiv Gandhi College of Engineering, Nemili, Sriperumpudur Taluk,\nKancheepuram District 602105",
+        "52"
+      ],
+      [
+        "82",
+        "1216",
+        "Saveetha Engineering College (Autonomous), Thandalam,\nSriperumpudur Taluk, Kancheepuram District 602105",
+        "53"
+      ],
+      [
+        "83",
+        "1217",
+        "Sree Sastha Institute of Engineering and Technology,\nChembarambakkam, Chennai 600103",
+        "54"
+      ],
+      [
+        "84",
+        "1218",
+        "Sri Muthukumaran Institute of Technology, Near Mangadu, Chennai\n600069",
+        "55"
+      ],
+      [
+        "85",
+        "1219",
+        "Sri Venkateswara College of Engineering (Autonomous), Post Bag\nNo.1, Chennai-Bengaluru High Road, Pennalur, Irungattukottai S.O.,\nSriperumbudur Taluk, Kancheepuram District 602117",
+        "56"
+      ]
+    ]
+  ]
+}

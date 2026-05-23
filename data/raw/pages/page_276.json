@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 276,
+  "text": "2652 Al-Ameen Engineering College, Karundevan Palayam, Nanjai Uthukuli Post, Erode\nDistrict 638104\nName of the Dr. A.M.J. MD ZUBAIR RAHMAN Bank A/c No. 824203936\nPrincipal/Dean\nAddress KARUNDEVANPALAYAM, NANJAI Bank Name INDIAN BANK\nUTHUKKULI POST, ERODE\nDistance in KM from 11\nDist.HQ\nNearest Railway Station ERODE JUNCTION\nTaluk ERODE\nDistrict Erode Distance in KM from 10\nNearest Railway Station\nPincode 638104\nMinority Status No\nPhone/Fax 0424-2501354\nAutonomous Status Yes\nEmail-Id alameenengg@yahoo.co.in\nWebsite www.alameen.ac.in\nAntiphone 9677794947\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 30 2010 No -\nPermanent or Permanent Permanent\n2 CS 60 2009 No -\nRental (P/R)\n3 EE 30 2009 No -\nType of Both Both\n4 EC 30 2009 No -\nMess(Veg/NV)\n5 ME 60 2009 No -\nMess Bill 2900 2700\n6 IT 30 2020 No -\nRoom Rent 1000 1000\nElectricity Charges 200 200\nCaution Deposit 3000\nEstablishment 1000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 12000\nCharges\n229",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. A.M.J. MD ZUBAIR RAHMAN"
+      ],
+      [
+        "Address",
+        "KARUNDEVANPALAYAM, NANJAI\nUTHUKKULI POST, ERODE"
+      ],
+      [
+        "Taluk",
+        "ERODE"
+      ],
+      [
+        "District",
+        "Erode"
+      ],
+      [
+        "Pincode",
+        "638104"
+      ],
+      [
+        "Phone/Fax",
+        "0424-2501354"
+      ],
+      [
+        "Email-Id",
+        "alameenengg@yahoo.co.in"
+      ],
+      [
+        "Website",
+        "www.alameen.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9677794947"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "824203936"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "11"
+      ],
+      [
+        "Nearest Railway Station",
+        "ERODE JUNCTION"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "10"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "30",
+        "2020",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2900",
+        "2700"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "12000",
+        null
+      ]
+    ]
+  ]
+}

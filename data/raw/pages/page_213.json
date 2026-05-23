@@ -1,0 +1,167 @@
+{
+  "physical_page_num": 213,
+  "text": "2343 Indian Institute of Handloom Technology, Foulke's Compound, Thillai Nagar, Salem\nDistrict 636001\nName of the Dr. AMIN HIRENBHAI NAVINBHAI Bank A/c No. 1157635649\nPrincipal/Dean\nAddress Foulke's Compound, Thillai Nagar, Bank Name CENTRAL BANK OF INDIA\nSalem\nDistance in KM from 2\nDist.HQ\nNearest Railway Station Salem Town\nTaluk Salem\nDistrict Salem Distance in KM from 1.5\nNearest Railway Station\nPincode 636001\nMinority Status No\nPhone/Fax 4272296943\nAutonomous Status No\nEmail-Id iiht.tnslm@nic.in\nWebsite www.iihtsalem.edu.in\nAntiphone 4272295254\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 HT 60 2015 No -\nPermanent or Permanent Permanent\nRental (P/R) 2 HT 60 2015 No -\nType of Both Both\nMess(Veg/NV)\nMess Bill 1800 1800\nRoom Rent 600 600\nElectricity Charges 1120 1120\nCaution Deposit 10000\nEstablishment 8400\nCharges\nAdmission Fee 10\nTransport No\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n166",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. AMIN HIRENBHAI NAVINBHAI"
+      ],
+      [
+        "Address",
+        "Foulke's Compound, Thillai Nagar,\nSalem"
+      ],
+      [
+        "Taluk",
+        "Salem"
+      ],
+      [
+        "District",
+        "Salem"
+      ],
+      [
+        "Pincode",
+        "636001"
+      ],
+      [
+        "Phone/Fax",
+        "4272296943"
+      ],
+      [
+        "Email-Id",
+        "iiht.tnslm@nic.in"
+      ],
+      [
+        "Website",
+        "www.iihtsalem.edu.in"
+      ],
+      [
+        "Antiphone",
+        "4272295254"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1157635649"
+      ],
+      [
+        "Bank Name",
+        "CENTRAL BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "2"
+      ],
+      [
+        "Nearest Railway Station",
+        "Salem Town"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "1.5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "HT",
+        "60",
+        "2015",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "HT",
+        "60",
+        "2015",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "1800",
+        "1800"
+      ],
+      [
+        "Room Rent",
+        "600",
+        "600"
+      ],
+      [
+        "Electricity Charges",
+        "1120",
+        "1120"
+      ],
+      [
+        "Caution Deposit",
+        "10000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "8400",
+        null
+      ],
+      [
+        "Admission Fee",
+        "10",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

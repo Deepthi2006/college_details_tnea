@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 314,
+  "text": "2733 Angel College of Engineering and Technology, P.K.Palayam, Ugayanur Village, Tirupur\nDistrict 641 665\nName of the Dr. S.G. Murshidha Taj Bank A/c No. 1197115000023810\nPrincipal/Dean\nAddress Angel Nagar, Dharapuram Road, P.K. Bank Name Karur Vysya Bank\nPalayam Post, Tirupur-641605\nDistance in KM from 12\nDist.HQ\nNearest Railway Station Tirupur\nTaluk Ugayanur\nDistrict Tiruppur Distance in KM from 13\nNearest Railway Station\nPincode 641665\nMinority Status No\nPhone/Fax 99944 05029\nAutonomous Status No\nEmail-Id principal@angelcollege.edu.in\nWebsite www.angelcollege.edu.in\nAntiphone 9597690018\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2007 No -\nPermanent or Permanent Permanent\n2 ME 60 2009 No -\nRental (P/R)\n3 CE 60 2014 No -\nType of Both Both\n4 EC 60 2007 No -\nMess(Veg/NV)\n5 EE 60 2008 No -\nMess Bill 4000 4000\n6 FT 60 2007 No -\nRoom Rent 900 900\nElectricity Charges 100 100\nCaution Deposit 5000\nEstablishment 1000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 15000\nCharges\n267",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. S.G. Murshidha Taj"
+      ],
+      [
+        "Address",
+        "Angel Nagar, Dharapuram Road, P.K.\nPalayam Post, Tirupur-641605"
+      ],
+      [
+        "Taluk",
+        "Ugayanur"
+      ],
+      [
+        "District",
+        "Tiruppur"
+      ],
+      [
+        "Pincode",
+        "641665"
+      ],
+      [
+        "Phone/Fax",
+        "99944 05029"
+      ],
+      [
+        "Email-Id",
+        "principal@angelcollege.edu.in"
+      ],
+      [
+        "Website",
+        "www.angelcollege.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9597690018"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "1197115000023810"
+      ],
+      [
+        "Bank Name",
+        "Karur Vysya Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "12"
+      ],
+      [
+        "Nearest Railway Station",
+        "Tirupur"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "13"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CE",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "EE",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "FT",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4000",
+        "4000"
+      ],
+      [
+        "Room Rent",
+        "900",
+        "900"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "1000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "15000",
+        null
+      ]
+    ]
+  ]
+}

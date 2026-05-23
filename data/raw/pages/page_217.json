@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 217,
+  "text": "2347 AVS College of Technology, Attur Main Road, Near AVS College of Arts & Science,\nChinnagoundapuram, Salem District 636106\nName of the Dr. P. PALANISAMY Bank A/c No. 95302000000686\nPrincipal/Dean\nAddress ATTUR MAIN ROAD, NEAR AVS Bank Name INDIAN OVERSEAS BANK\nCOLLEGE OF ARTS AND SCIENCE,\nCHINNAGOUNDAPURAM Distance in KM from 12\nDist.HQ\nNearest Railway Station AYODHYAPATTANAM\nTaluk VALAPADY\nDistrict Salem Distance in KM from 3\nNearest Railway Station\nPincode 636106\nMinority Status No\nPhone/Fax 9442700206\nAutonomous Status No\nEmail-Id info@avstech.ac.in\nWebsite www.avstech.ac.in\nAntiphone 9843377954\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2013 No -\nPermanent or Permanent Permanent\n2 EC 60 2013 No -\nRental (P/R)\n3 EE 60 2014 No -\nType of Both Both\n4 ME 120 2013 No -\nMess(Veg/NV)\n5 AG 60 2021 No -\nMess Bill 2600 2500\nRoom Rent 1400 1400\nElectricity Charges 300 300\nCaution Deposit 4000\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 4200\nCharges\nMax Transport 14000\nCharges\n170",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. P. PALANISAMY"
+      ],
+      [
+        "Address",
+        "ATTUR MAIN ROAD, NEAR AVS\nCOLLEGE OF ARTS AND SCIENCE,\nCHINNAGOUNDAPURAM"
+      ],
+      [
+        "Taluk",
+        "VALAPADY"
+      ],
+      [
+        "District",
+        "Salem"
+      ],
+      [
+        "Pincode",
+        "636106"
+      ],
+      [
+        "Phone/Fax",
+        "9442700206"
+      ],
+      [
+        "Email-Id",
+        "info@avstech.ac.in"
+      ],
+      [
+        "Website",
+        "www.avstech.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9843377954"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "95302000000686"
+      ],
+      [
+        "Bank Name",
+        "INDIAN OVERSEAS BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "12"
+      ],
+      [
+        "Nearest Railway Station",
+        "AYODHYAPATTANAM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2013",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2013",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2014",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "120",
+        "2013",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "AG",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2600",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "1400",
+        "1400"
+      ],
+      [
+        "Electricity Charges",
+        "300",
+        "300"
+      ],
+      [
+        "Caution Deposit",
+        "4000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "4200",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "14000",
+        null
+      ]
+    ]
+  ]
+}

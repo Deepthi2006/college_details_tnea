@@ -1,0 +1,231 @@
+{
+  "physical_page_num": 246,
+  "text": "2614 S S M College of Engineering, Komarapalayam, Namakkal District 638183\nName of the Dr.S.Senguttuvan Bank A/c No. 249109000162074\nPrincipal/Dean\nAddress NH-544, Salem Main Road Bank Name City Union Bank\nDistance in KM from 63\nDist.HQ\nNearest Railway Station Erode\nTaluk Komarapalayam\nDistrict Namakkal Distance in KM from 23\nNearest Railway Station\nPincode 638183\nMinority Status No\nPhone/Fax 9894060750\nAutonomous Status No\nEmail-Id principal@ssmce.ac.in\nWebsite www.ssmce.ac.in\nAntiphone 9894026708\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2009 No -\nPermanent or Permanent Permanent\n2 CS 60 1998 No -\nRental (P/R)\n3 EC 60 1998 No -\nType of Both Both\n4 EE 60 2004 No -\nMess(Veg/NV)\n5 ME 60 1998 No -\nMess Bill 3600 3600\n6 IT 60 1999 No -\nRoom Rent 833 833\n7 TC 30 1998 No -\nElectricity Charges 100 100 8 TX 60 1998 No -\n9 PC 30 2015 No -\nCaution Deposit 3000\n10 PE 30 2016 No -\nEstablishment 6000\nCharges\nAdmission Fee 1100\nTransport Yes\nFacilities(Y/N)\nMin Transport 2700\nCharges\nMax Transport 18000\nCharges\n199",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.S.Senguttuvan"
+      ],
+      [
+        "Address",
+        "NH-544, Salem Main Road"
+      ],
+      [
+        "Taluk",
+        "Komarapalayam"
+      ],
+      [
+        "District",
+        "Namakkal"
+      ],
+      [
+        "Pincode",
+        "638183"
+      ],
+      [
+        "Phone/Fax",
+        "9894060750"
+      ],
+      [
+        "Email-Id",
+        "principal@ssmce.ac.in"
+      ],
+      [
+        "Website",
+        "www.ssmce.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9894026708"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "249109000162074"
+      ],
+      [
+        "Bank Name",
+        "City Union Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "63"
+      ],
+      [
+        "Nearest Railway Station",
+        "Erode"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "23"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "60",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "TC",
+        "30",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "TX",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "9",
+        "PC",
+        "30",
+        "2015",
+        "No",
+        "-"
+      ],
+      [
+        "10",
+        "PE",
+        "30",
+        "2016",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3600",
+        "3600"
+      ],
+      [
+        "Room Rent",
+        "833",
+        "833"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1100",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "2700",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "18000",
+        null
+      ]
+    ]
+  ]
+}

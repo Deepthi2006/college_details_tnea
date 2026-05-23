@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 320,
+  "text": "2740 Hindustan Institute of Technology, Othakkalmandapam, Coimbatore District 641032\nName of the DR. C. NATARAJAN Bank A/c No. 34109000090505\nPrincipal/Dean\nAddress Valley Campus, Pollachi Highway, Bank Name CITY UNION BANK\nOthakkalmandapam post, LIMITED\nDistance in KM from 13\nDist.HQ\nNearest Railway Station COIMBATORE\nTaluk SOUTH\nDistrict Coimbatore Distance in KM from 13\nNearest Railway Station\nPincode 641032\nMinority Status No\nPhone/Fax 0422-4242477\nAutonomous Status Yes\nEmail-Id hitprincipal@hindusthan.net\nWebsite www.hit.edu.in\nAntiphone 9994630696\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 60 2007 Yes 2022\nPermanent or Permanent Permanent\n2 CS 120 2007 Yes 2022\nRental (P/R)\n3 EC 120 2007 Yes 2022\nType of Both Both\n4 IT 60 2007 No -\nMess(Veg/NV)\n5 ME 60 2009 Yes 2022\nMess Bill 2800 2500\n6 PH 60 2019 No -\nRoom Rent 1200 1100\n7 AD 60 2020 No -\nElectricity Charges 500 500\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 1500\nTransport Yes\nFacilities(Y/N)\nMin Transport 8000\nCharges\nMax Transport 25000\nCharges\n273",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR. C. NATARAJAN"
+      ],
+      [
+        "Address",
+        "Valley Campus, Pollachi Highway,\nOthakkalmandapam post,"
+      ],
+      [
+        "Taluk",
+        "SOUTH"
+      ],
+      [
+        "District",
+        "Coimbatore"
+      ],
+      [
+        "Pincode",
+        "641032"
+      ],
+      [
+        "Phone/Fax",
+        "0422-4242477"
+      ],
+      [
+        "Email-Id",
+        "hitprincipal@hindusthan.net"
+      ],
+      [
+        "Website",
+        "www.hit.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9994630696"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "34109000090505"
+      ],
+      [
+        "Bank Name",
+        "CITY UNION BANK\nLIMITED"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "13"
+      ],
+      [
+        "Nearest Railway Station",
+        "COIMBATORE"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "13"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "60",
+        "2007",
+        "Yes",
+        "2022"
+      ],
+      [
+        "2",
+        "CS",
+        "120",
+        "2007",
+        "Yes",
+        "2022"
+      ],
+      [
+        "3",
+        "EC",
+        "120",
+        "2007",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "IT",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2009",
+        "Yes",
+        "2022"
+      ],
+      [
+        "6",
+        "PH",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "AD",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2800",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "1200",
+        "1100"
+      ],
+      [
+        "Electricity Charges",
+        "500",
+        "500"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "25000",
+        null
+      ]
+    ]
+  ]
+}

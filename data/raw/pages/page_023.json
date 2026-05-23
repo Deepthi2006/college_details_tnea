@@ -1,0 +1,164 @@
+{
+  "physical_page_num": 23,
+  "text": "CAPE Institute of Technology, Levingipuram, Tirunelveli District\n409 401\n4953 627114\nDr. Sivanthi Aditanar College of Engineering, Tiruchendur,\n410 402\n4954 Thoothukudi District 628215\nFrancis Xavier Engineering College (Autonomous), Vannarpettai,\n411 403\n4955 Tirunelveli District 627003\nJayamatha Engineering College, Aralvaimozhi, Kanyakumari District\n412 404\n4956 - 629301\nJayaraj Annapackiam CSI College of Engineering, Nazareth,\n413 405\n4957 Thoothukudi District 628617\nKamaraj College of Engineering and Technology (Autonomous),\n414 406\n4959 Virudhunagar District 626001\nMepco Schlenk Engineering College (Autonomous), Sivakasi,\n415 407\n4960 Virudhunagar District 626005\nNellai College of Engineering, Maruthakulam Post, Tirunelveli\n416 408\n4961 District 627151\nNational Engineering College (Autonomous), Kovilpatti,\n417 409\n4962 Thoothukudi District 628503\nP S N College of Engineering and Technology (Autonomous),\n418 410\n4964 Melathediyoor, Tirunelveli Dstrict 627152\nP S R Engineering College (Autonomous), Appayanaickenpatti,\n419 411\n4965 Sevalpatti, Virudhunagar District 626140\n420 PET Engineering College, Vallioor Post, Tirunelveli District 627117 412\n4966\nS Veerasamy Chettiar College of Engineering and Technology,\n421 413\n4967 Puliangudi Post, Tenkasi District 627855\nSardar Raja College of Engineering, Alangulam, Tenkasi District\n422 414\n4968 627808\nSCAD College of Engineering and Technology, Cheranmahadevi,\n423 415\n4969 Tirunelveli District 627414\nSree Sowdambiga College of Engineering, Aruppukkottai Taluk,\n424 416\n4970 Virudhunagar District 626134\nSt. Xavier Catholic College of Engineering, Chunkankadai, Nagercoil,\n425 417\n4971 Kanyakumari District 629807\nAMRITA College of Engineering and Technology, Erachakulam Post,\n426 418\n4972 Kanyakumari District 629902\nDr. G U Pope College of Engineering, Sawyerpuram, Thoothukudi\n427 420\n4975 District 628251\nInfant Jesus College of Engineering, Thoothukudi Highway (NH7/A),\n428 421\n4976 Thoothukudi District 628851\nNarayanaguru College of Engineering, Manjalumoodu, Kanyakumari\n429 422\n4977 District 629151\nUdaya School of Engineering, Ammandivilai Post, Kanyakumari\n430 423\n4978 District 629204\nV P Muthaiah Pillai Meenakshi Ammal Engineering College for\n431 424\n4979 Women, Srivilliputhur Taluk, Virudhunagar District 626190\nEinstein College of Engineering, Seethaparpanallur, Tirunelveli\n432 425\n4980 District 627012\nPonjesly College of Engineering, Vettornimadam Post, Nagercoil,\n433 426\n4981 Kanyakumari District 629003\nVins Christian College of Engineering, Chunkankadai Post, Nagercoil,\n434 427\n4982 Kanyakumari District 629807\nxxii",
+  "tables": [
+    [
+      [
+        "409",
+        "4953",
+        "CAPE Institute of Technology, Levingipuram, Tirunelveli District\n627114",
+        "401"
+      ],
+      [
+        "410",
+        "4954",
+        "Dr. Sivanthi Aditanar College of Engineering, Tiruchendur,\nThoothukudi District 628215",
+        "402"
+      ],
+      [
+        "411",
+        "4955",
+        "Francis Xavier Engineering College (Autonomous), Vannarpettai,\nTirunelveli District 627003",
+        "403"
+      ],
+      [
+        "412",
+        "4956",
+        "Jayamatha Engineering College, Aralvaimozhi, Kanyakumari District\n- 629301",
+        "404"
+      ],
+      [
+        "413",
+        "4957",
+        "Jayaraj Annapackiam CSI College of Engineering, Nazareth,\nThoothukudi District 628617",
+        "405"
+      ],
+      [
+        "414",
+        "4959",
+        "Kamaraj College of Engineering and Technology (Autonomous),\nVirudhunagar District 626001",
+        "406"
+      ],
+      [
+        "415",
+        "4960",
+        "Mepco Schlenk Engineering College (Autonomous), Sivakasi,\nVirudhunagar District 626005",
+        "407"
+      ],
+      [
+        "416",
+        "4961",
+        "Nellai College of Engineering, Maruthakulam Post, Tirunelveli\nDistrict 627151",
+        "408"
+      ],
+      [
+        "417",
+        "4962",
+        "National Engineering College (Autonomous), Kovilpatti,\nThoothukudi District 628503",
+        "409"
+      ],
+      [
+        "418",
+        "4964",
+        "P S N College of Engineering and Technology (Autonomous),\nMelathediyoor, Tirunelveli Dstrict 627152",
+        "410"
+      ],
+      [
+        "419",
+        "4965",
+        "P S R Engineering College (Autonomous), Appayanaickenpatti,\nSevalpatti, Virudhunagar District 626140",
+        "411"
+      ],
+      [
+        "420",
+        "4966",
+        "PET Engineering College, Vallioor Post, Tirunelveli District 627117",
+        "412"
+      ],
+      [
+        "421",
+        "4967",
+        "S Veerasamy Chettiar College of Engineering and Technology,\nPuliangudi Post, Tenkasi District 627855",
+        "413"
+      ],
+      [
+        "422",
+        "4968",
+        "Sardar Raja College of Engineering, Alangulam, Tenkasi District\n627808",
+        "414"
+      ],
+      [
+        "423",
+        "4969",
+        "SCAD College of Engineering and Technology, Cheranmahadevi,\nTirunelveli District 627414",
+        "415"
+      ],
+      [
+        "424",
+        "4970",
+        "Sree Sowdambiga College of Engineering, Aruppukkottai Taluk,\nVirudhunagar District 626134",
+        "416"
+      ],
+      [
+        "425",
+        "4971",
+        "St. Xavier Catholic College of Engineering, Chunkankadai, Nagercoil,\nKanyakumari District 629807",
+        "417"
+      ],
+      [
+        "426",
+        "4972",
+        "AMRITA College of Engineering and Technology, Erachakulam Post,\nKanyakumari District 629902",
+        "418"
+      ],
+      [
+        "427",
+        "4975",
+        "Dr. G U Pope College of Engineering, Sawyerpuram, Thoothukudi\nDistrict 628251",
+        "420"
+      ],
+      [
+        "428",
+        "4976",
+        "Infant Jesus College of Engineering, Thoothukudi Highway (NH7/A),\nThoothukudi District 628851",
+        "421"
+      ],
+      [
+        "429",
+        "4977",
+        "Narayanaguru College of Engineering, Manjalumoodu, Kanyakumari\nDistrict 629151",
+        "422"
+      ],
+      [
+        "430",
+        "4978",
+        "Udaya School of Engineering, Ammandivilai Post, Kanyakumari\nDistrict 629204",
+        "423"
+      ],
+      [
+        "431",
+        "4979",
+        "V P Muthaiah Pillai Meenakshi Ammal Engineering College for\nWomen, Srivilliputhur Taluk, Virudhunagar District 626190",
+        "424"
+      ],
+      [
+        "432",
+        "4980",
+        "Einstein College of Engineering, Seethaparpanallur, Tirunelveli\nDistrict 627012",
+        "425"
+      ],
+      [
+        "433",
+        "4981",
+        "Ponjesly College of Engineering, Vettornimadam Post, Nagercoil,\nKanyakumari District 629003",
+        "426"
+      ],
+      [
+        "434",
+        "4982",
+        "Vins Christian College of Engineering, Chunkankadai Post, Nagercoil,\nKanyakumari District 629807",
+        "427"
+      ]
+    ]
+  ]
+}

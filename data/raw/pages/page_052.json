@@ -1,0 +1,247 @@
+{
+  "physical_page_num": 52,
+  "text": "0005 Annamalai University Faculty of Engineering and Technology,Annamalai\nnagar,Cuddalore 608002\nName of the Dr. A. MURUGAPPAN Bank A/c No. 511290198\nPrincipal/Dean\nAddress Dean, Faculty of Engineering and Bank Name INDIAN BANK\nTechnology, Annamalai University,\nAnnamalainagar - 608002 Distance in KM from 42\nDist.HQ\nNearest Railway Station CHIDAMBARAM\nTaluk Chidambaram\nDistrict Cuddalore Distance in KM from 2\nNearest Railway Station\nPincode 608002\nMinority Status No\nPhone/Fax 4144238275\nAutonomous Status Yes\nEmail-Id aufeatdean@gmail.com\nWebsite https://annamalaiuniversity.ac.in\nAntiphone 4144238275\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AM 60 2019 No -\nPermanent or Permanent Permanent\n2 CS 120 1988 No -\nRental (P/R)\n3 CE 60 1945 Yes 2022\nType of Both Both\n4 CZ 60 1977 Yes 2022\nMess(Veg/NV)\n5 EC 60 2002 Yes 2022\nMess Bill 2000 2000\n6 EE 120 1945 No -\nRoom Rent 700 700\n7 EI 60 1977 No -\nElectricity Charges 300 300 8 ME 120 1945 Yes 2022\n9 MM 60 1977 No -\nCaution Deposit 5000\n10 CH 120 1945 No -\nEstablishment 10500\n11 IT 120 1999 No -\nCharges\n12 BD 60 2019 No -\nAdmission Fee 500\nTransport No\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n5",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. A. MURUGAPPAN"
+      ],
+      [
+        "Address",
+        "Dean, Faculty of Engineering and\nTechnology, Annamalai University,\nAnnamalainagar - 608002"
+      ],
+      [
+        "Taluk",
+        "Chidambaram"
+      ],
+      [
+        "District",
+        "Cuddalore"
+      ],
+      [
+        "Pincode",
+        "608002"
+      ],
+      [
+        "Phone/Fax",
+        "4144238275"
+      ],
+      [
+        "Email-Id",
+        "aufeatdean@gmail.com"
+      ],
+      [
+        "Website",
+        "https://annamalaiuniversity.ac.in"
+      ],
+      [
+        "Antiphone",
+        "4144238275"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "511290198"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "42"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHIDAMBARAM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "2"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AM",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "120",
+        "1988",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CE",
+        "60",
+        "1945",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "CZ",
+        "60",
+        "1977",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "EC",
+        "60",
+        "2002",
+        "Yes",
+        "2022"
+      ],
+      [
+        "6",
+        "EE",
+        "120",
+        "1945",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "EI",
+        "60",
+        "1977",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "ME",
+        "120",
+        "1945",
+        "Yes",
+        "2022"
+      ],
+      [
+        "9",
+        "MM",
+        "60",
+        "1977",
+        "No",
+        "-"
+      ],
+      [
+        "10",
+        "CH",
+        "120",
+        "1945",
+        "No",
+        "-"
+      ],
+      [
+        "11",
+        "IT",
+        "120",
+        "1999",
+        "No",
+        "-"
+      ],
+      [
+        "12",
+        "BD",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2000",
+        "2000"
+      ],
+      [
+        "Room Rent",
+        "700",
+        "700"
+      ],
+      [
+        "Electricity Charges",
+        "300",
+        "300"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "10500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

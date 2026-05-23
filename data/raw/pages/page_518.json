@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 518,
+  "text": "5921 Syed Ammal Engineering College, Achunthanvayal Post, Ramanathapuram District-\n623502\nName of the Dr.M.Periyasamy Bank A/c No. 2808201000422\nPrincipal/Dean\nAddress Dr.E.M.Abdullah Bank Name Canara Bank\nCampus,Lanthai,Achunthanvayal\nPost,Ramanathapuram Distance in KM from 8\nDist.HQ\nNearest Railway Station Ramanathapuram\nTaluk Ramanathapuram\nDistrict Ramanathapuram Distance in KM from 8\nNearest Railway Station\nPincode 623502\nMinority Status Yes\nPhone/Fax 04567-222234\nAutonomous Status No\nEmail-Id office@syedengg.ac.in\nWebsite www.syedengg.ac.in\nAntiphone 7868821984\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2011 No -\nPermanent or Permanent Permanent\n2 CS 60 1998 Yes 2024\nRental (P/R)\n3 EC 60 1998 No -\nType of Both Both\n4 EE 60 1998 No -\nMess(Veg/NV)\n5 ME 60 2009 Yes 2024\nMess Bill 2750 2750\n6 AD 30 2021 No -\nRoom Rent 250 250\n7 CB 30 2021 No -\nElectricity Charges 600 600\nCaution Deposit 5000\nEstablishment 10800\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 6200\nCharges\nMax Transport 28500\nCharges\n471",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.M.Periyasamy"
+      ],
+      [
+        "Address",
+        "Dr.E.M.Abdullah\nCampus,Lanthai,Achunthanvayal\nPost,Ramanathapuram"
+      ],
+      [
+        "Taluk",
+        "Ramanathapuram"
+      ],
+      [
+        "District",
+        "Ramanathapuram"
+      ],
+      [
+        "Pincode",
+        "623502"
+      ],
+      [
+        "Phone/Fax",
+        "04567-222234"
+      ],
+      [
+        "Email-Id",
+        "office@syedengg.ac.in"
+      ],
+      [
+        "Website",
+        "www.syedengg.ac.in"
+      ],
+      [
+        "Antiphone",
+        "7868821984"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "2808201000422"
+      ],
+      [
+        "Bank Name",
+        "Canara Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "8"
+      ],
+      [
+        "Nearest Railway Station",
+        "Ramanathapuram"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "8"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "1998",
+        "Yes",
+        "2024"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "60",
+        "1998",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2009",
+        "Yes",
+        "2024"
+      ],
+      [
+        "6",
+        "AD",
+        "30",
+        "2021",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "CB",
+        "30",
+        "2021",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2750",
+        "2750"
+      ],
+      [
+        "Room Rent",
+        "250",
+        "250"
+      ],
+      [
+        "Electricity Charges",
+        "600",
+        "600"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "10800",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6200",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "28500",
+        null
+      ]
+    ]
+  ]
+}

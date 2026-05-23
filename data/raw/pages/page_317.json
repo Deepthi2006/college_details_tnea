@@ -1,0 +1,215 @@
+{
+  "physical_page_num": 317,
+  "text": "2736 Dr. N G P Institute of Technology, Kalapatti Road, Coimbatore District 641035\nName of the DR.S.U.PRABHA Bank A/c No. 755056034\nPrincipal/Dean\nAddress Dr.N.G.P.- Kalapatti Road Bank Name INDIAN BANK\nDistance in KM from 8\nDist.HQ\nNearest Railway Station COIMBATORE\nTaluk Coimbatore North\nDistrict Coimbatore Distance in KM from 8\nNearest Railway Station\nPincode 641048\nMinority Status No\nPhone/Fax 8754955886\nAutonomous Status No\nEmail-Id principal@drngpit.ac.in\nWebsite www.drngpit.ac.in\nAntiphone 9025286806\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BM 120 2012 Yes 2022\nPermanent or Permanent Permanent\n2 CE 30 2011 No -\nRental (P/R)\n3 CS 120 2007 Yes 2022\nType of Both Both\n4 EC 120 2007 Yes 2022\nMess(Veg/NV)\n5 EE 60 2007 Yes 2022\nMess Bill 4000 4000\n6 ME 60 2009 Yes 2022\nRoom Rent 3200 3000\n7 IT 60 2007 No -\nElectricity Charges 0 0 8 AD 60 2021 No -\nCaution Deposit 0\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 9000\nCharges\nMax Transport 38000\nCharges\n270",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR.S.U.PRABHA"
+      ],
+      [
+        "Address",
+        "Dr.N.G.P.- Kalapatti Road"
+      ],
+      [
+        "Taluk",
+        "Coimbatore North"
+      ],
+      [
+        "District",
+        "Coimbatore"
+      ],
+      [
+        "Pincode",
+        "641048"
+      ],
+      [
+        "Phone/Fax",
+        "8754955886"
+      ],
+      [
+        "Email-Id",
+        "principal@drngpit.ac.in"
+      ],
+      [
+        "Website",
+        "www.drngpit.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9025286806"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "755056034"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "8"
+      ],
+      [
+        "Nearest Railway Station",
+        "COIMBATORE"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "8"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BM",
+        "120",
+        "2012",
+        "Yes",
+        "2022"
+      ],
+      [
+        "2",
+        "CE",
+        "30",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "120",
+        "2007",
+        "Yes",
+        "2022"
+      ],
+      [
+        "4",
+        "EC",
+        "120",
+        "2007",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "EE",
+        "60",
+        "2007",
+        "Yes",
+        "2022"
+      ],
+      [
+        "6",
+        "ME",
+        "60",
+        "2009",
+        "Yes",
+        "2022"
+      ],
+      [
+        "7",
+        "IT",
+        "60",
+        "2007",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "AD",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4000",
+        "4000"
+      ],
+      [
+        "Room Rent",
+        "3200",
+        "3000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "9000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "38000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 470,
+  "text": "4976 Infant Jesus College of Engineering, Thoothukudi Highway (NH7/A), Thoothukudi\nDistrict 628851\nName of the DR ANTONY ARUL PRAKASH M D Bank A/c No. 827020110000237\nPrincipal/Dean\nAddress KAMARAJAR NAGAR, TIRUNELVELI- Bank Name BANK OF INDIA\nTHOOTHUKUDI HIGHWAY (NH 7 A),\nKEELAVALLANADU, THOOTHUKUDI Distance in KM from 38\nDist.HQ\nNearest Railway Station TIRUNELVELI\nTaluk SRIVAIKUNDAM\nDistrict Thoothukudi Distance in KM from 18\nNearest Railway Station\nPincode 628851\nMinority Status Yes\nPhone/Fax 9444446699\nAutonomous Status No\nEmail-Id contact@ijce.ac.in\nWebsite www.ijce.ac.in\nAntiphone 9445983383\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 60 2005 No -\nPermanent or Permanent Permanent\n2 AG 60 2020 No -\nRental (P/R)\n3 CS 60 2002 No -\nType of Both Both\n4 EC 60 2002 No -\nMess(Veg/NV)\n5 ME 60 2005 No -\nMess Bill 3600 3000\nRoom Rent 900 900\nElectricity Charges 300 300\nCaution Deposit 1500\nEstablishment 3000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 14000\nCharges\nMax Transport 28000\nCharges\n423",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR ANTONY ARUL PRAKASH M D"
+      ],
+      [
+        "Address",
+        "KAMARAJAR NAGAR, TIRUNELVELI-\nTHOOTHUKUDI HIGHWAY (NH 7 A),\nKEELAVALLANADU, THOOTHUKUDI"
+      ],
+      [
+        "Taluk",
+        "SRIVAIKUNDAM"
+      ],
+      [
+        "District",
+        "Thoothukudi"
+      ],
+      [
+        "Pincode",
+        "628851"
+      ],
+      [
+        "Phone/Fax",
+        "9444446699"
+      ],
+      [
+        "Email-Id",
+        "contact@ijce.ac.in"
+      ],
+      [
+        "Website",
+        "www.ijce.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9445983383"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "827020110000237"
+      ],
+      [
+        "Bank Name",
+        "BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "38"
+      ],
+      [
+        "Nearest Railway Station",
+        "TIRUNELVELI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "18"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "60",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "AG",
+        "60",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2005",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3600",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "900",
+        "900"
+      ],
+      [
+        "Electricity Charges",
+        "300",
+        "300"
+      ],
+      [
+        "Caution Deposit",
+        "1500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "3000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "14000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "28000",
+        null
+      ]
+    ]
+  ]
+}

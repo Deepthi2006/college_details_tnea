@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 522,
+  "text": "5942 Ultra College of Engineering & Technology , Kodikulam, 1 Bit Village, Madurai-Chennai\nHighway, Madurai District 625104\nName of the DR.KR.RAMELA Bank A/c No. 75220200000234\nPrincipal/Dean\nAddress 69/1 - Bit Village, Ultra Nagar, Bank Name BANK OF BARODA\nKodikulam, Madurai - Chennai\nhighway, Madurai Distance in KM from 6\nDist.HQ\nNearest Railway Station Madurai Railway Station\nTaluk Madurai\nDistrict Madurai Distance in KM from 13\nNearest Railway Station\nPincode 625104\nMinority Status No\nPhone/Fax 0452-2422056\nAutonomous Status No\nEmail-Id principal@ucetw.ac.in\nWebsite http://ucetw.ac.in\nAntiphone 9443799966\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 EC 34 2009 No -\nPermanent or Permanent Permanent\n2 CS 34 2009 No -\nRental (P/R)\n3 EE 30 2009 No -\nType of Veg Veg\n4 ME 30 2009 No -\nMess(Veg/NV)\n5 IT 30 2011 No -\nMess Bill 4500 4500\n6 CE 35 2013 No -\nRoom Rent 1100 1100\nElectricity Charges 400 400\nCaution Deposit 4000\nEstablishment 8000\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 20000\nCharges\nMax Transport 20000\nCharges\n475",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR.KR.RAMELA"
+      ],
+      [
+        "Address",
+        "69/1 - Bit Village, Ultra Nagar,\nKodikulam, Madurai - Chennai\nhighway, Madurai"
+      ],
+      [
+        "Taluk",
+        "Madurai"
+      ],
+      [
+        "District",
+        "Madurai"
+      ],
+      [
+        "Pincode",
+        "625104"
+      ],
+      [
+        "Phone/Fax",
+        "0452-2422056"
+      ],
+      [
+        "Email-Id",
+        "principal@ucetw.ac.in"
+      ],
+      [
+        "Website",
+        "http://ucetw.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9443799966"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "75220200000234"
+      ],
+      [
+        "Bank Name",
+        "BANK OF BARODA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "6"
+      ],
+      [
+        "Nearest Railway Station",
+        "Madurai Railway Station"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "13"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "EC",
+        "34",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "34",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "IT",
+        "30",
+        "2011",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CE",
+        "35",
+        "2013",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "4500",
+        "4500"
+      ],
+      [
+        "Room Rent",
+        "1100",
+        "1100"
+      ],
+      [
+        "Electricity Charges",
+        "400",
+        "400"
+      ],
+      [
+        "Caution Deposit",
+        "4000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "8000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "20000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "20000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 476,
+  "text": "4982 Vins Christian College of Engineering, Chunkankadai Post, Nagercoil, Kanyakumari\nDistrict 629807\nName of the Dr.K.John Peter Bank A/c No. 929475200\nPrincipal/Dean\nAddress Vins Nagar, Chunkankadai, Nagercoil Bank Name INDIAN BANK\nDistance in KM from 4\nDist.HQ\nNearest Railway Station Aloor\nTaluk Kalkulam\nDistrict Kanyakumari Distance in KM from 2\nNearest Railway Station\nPincode 629003\nMinority Status Yes\nPhone/Fax 4651231500\nAutonomous Status No\nEmail-Id vinsengg@gmail.com\nWebsite http://www.vinsengineeringcollege.\norg/\nAntiphone 9787747080\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c\ne\nn\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nA\nB N\nr e h t e h W\nd\ne t id e r c c A\nn\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2013 No -\nPermanent or Permanent Permanent\n2 CS 60 2004 No -\nRental (P/R)\n3 EC 60 2004 No -\nType of Both Both\n4 EE 30 2004 No -\nMess(Veg/NV)\n5 ME 150 2004 No -\nMess Bill 4200 4200\nRoom Rent 500 500\nElectricity Charges 50 50\nCaution Deposit 1000\nEstablishment 300\nCharges\nAdmission Fee 400\nTransport Yes\nFacilities(Y/N)\nMin Transport 5000\nCharges\nMax Transport 14000\nCharges\n429",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.K.John Peter"
+      ],
+      [
+        "Address",
+        "Vins Nagar, Chunkankadai, Nagercoil"
+      ],
+      [
+        "Taluk",
+        "Kalkulam"
+      ],
+      [
+        "District",
+        "Kanyakumari"
+      ],
+      [
+        "Pincode",
+        "629003"
+      ],
+      [
+        "Phone/Fax",
+        "4651231500"
+      ],
+      [
+        "Email-Id",
+        "vinsengg@gmail.com"
+      ],
+      [
+        "Website",
+        "http://www.vinsengineeringcollege.\norg/"
+      ],
+      [
+        "Antiphone",
+        "9787747080"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "929475200"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "4"
+      ],
+      [
+        "Nearest Railway Station",
+        "Aloor"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "2"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2013",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "2004",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "150",
+        "2004",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4200",
+        "4200"
+      ],
+      [
+        "Room Rent",
+        "500",
+        "500"
+      ],
+      [
+        "Electricity Charges",
+        "50",
+        "50"
+      ],
+      [
+        "Caution Deposit",
+        "1000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "300",
+        null
+      ],
+      [
+        "Admission Fee",
+        "400",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "5000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "14000",
+        null
+      ]
+    ]
+  ]
+}

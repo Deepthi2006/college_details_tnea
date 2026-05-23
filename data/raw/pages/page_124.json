@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 124,
+  "text": "1309 Meenakshi Sundararajan Engineering College, Kodambakkam, Chennai 600024\nName of the Dr.P.K.SURESH Bank A/c No. 10710433057\nPrincipal/Dean\nAddress 363, ARCOT ROAD, KODAMBAKKAM, Bank Name STATE BANK OF INDIA\nCHENNAI 600024\nDistance in KM from 10\nDist.HQ\nNearest Railway Station KODAMBAKKAM\nTaluk EGMORE\nDistrict Chennai Distance in KM from 0.5\nNearest Railway Station\nPincode 600024\nMinority Status No\nPhone/Fax 9841070913\nAutonomous Status No\nEmail-Id principal@msec.edu.in\nWebsite www.msec.edu.in\nAntiphone 9841070913\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G N ir o ls o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\nPermanent or Permanent 1 CS 60 2001 Yes 2023\nRental (P/R) 2 EE 60 2003 No -\nType of Veg 3 EC 120 2001 Yes 2023\nMess(Veg/NV) 4 ME 60 2010 Yes 2023\nMess Bill 2400 5 IT 60 2001 No -\nRoom Rent 800\n6 AD 60 2021 No -\n7 CE 60 2002 Yes 2023\nElectricity Charges 0\nCaution Deposit 7000\nEstablishment 0\nCharges\nAdmission Fee 0\nTransport No\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n77",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.P.K.SURESH"
+      ],
+      [
+        "Address",
+        "363, ARCOT ROAD, KODAMBAKKAM,\nCHENNAI 600024"
+      ],
+      [
+        "Taluk",
+        "EGMORE"
+      ],
+      [
+        "District",
+        "Chennai"
+      ],
+      [
+        "Pincode",
+        "600024"
+      ],
+      [
+        "Phone/Fax",
+        "9841070913"
+      ],
+      [
+        "Email-Id",
+        "principal@msec.edu.in"
+      ],
+      [
+        "Website",
+        "www.msec.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9841070913"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "10710433057"
+      ],
+      [
+        "Bank Name",
+        "STATE BANK OF INDIA"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "10"
+      ],
+      [
+        "Nearest Railway Station",
+        "KODAMBAKKAM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "0.5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2001",
+        "Yes",
+        "2023"
+      ],
+      [
+        "2",
+        "EE",
+        "60",
+        "2003",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "120",
+        "2001",
+        "Yes",
+        "2023"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2010",
+        "Yes",
+        "2023"
+      ],
+      [
+        "5",
+        "IT",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "AD",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "CE",
+        "60",
+        "2002",
+        "Yes",
+        "2023"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "No"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        ""
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        ""
+      ],
+      [
+        "Mess Bill",
+        "2400",
+        ""
+      ],
+      [
+        "Room Rent",
+        "800",
+        ""
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "7000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

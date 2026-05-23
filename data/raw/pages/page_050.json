@@ -1,0 +1,159 @@
+{
+  "physical_page_num": 50,
+  "text": "0003 University Departments of Anna University, Chennai - SAP Campus, Sardar Patel Road,\nGuindy, Chennai 600 025\nName of the Dr.Ranee Vedamuthu Bank A/c No. 37289561509\nPrincipal/Dean\nAddress Sardar Patel Road, Anna University, Bank Name State Bank of India\nChennai\nDistance in KM from 9\nDist.HQ\nNearest Railway Station Guindy / Kasturibai Nagar\nTaluk Guindy\nDistrict Chennai Distance in KM from 3\nNearest Railway Station\nPincode 600025\nMinority Status No\nPhone/Fax 4422359294\nAutonomous Status Yes\nEmail-Id deansap@annauniv.edu\nWebsite www.annauniv.edu/sap\nAntiphone 4422359295\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AR 80 1957 No -\nPermanent or Permanent Permanent\nRental (P/R)\nType of Both Both\nMess(Veg/NV)\nMess Bill 3000 3000\nRoom Rent 600 600\nElectricity Charges 135 135\nCaution Deposit 1500\nEstablishment 11000\nCharges\nAdmission Fee 1200\nTransport No\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n3",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.Ranee Vedamuthu"
+      ],
+      [
+        "Address",
+        "Sardar Patel Road, Anna University,\nChennai"
+      ],
+      [
+        "Taluk",
+        "Guindy"
+      ],
+      [
+        "District",
+        "Chennai"
+      ],
+      [
+        "Pincode",
+        "600025"
+      ],
+      [
+        "Phone/Fax",
+        "4422359294"
+      ],
+      [
+        "Email-Id",
+        "deansap@annauniv.edu"
+      ],
+      [
+        "Website",
+        "www.annauniv.edu/sap"
+      ],
+      [
+        "Antiphone",
+        "4422359295"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "37289561509"
+      ],
+      [
+        "Bank Name",
+        "State Bank of India"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "9"
+      ],
+      [
+        "Nearest Railway Station",
+        "Guindy / Kasturibai Nagar"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AR",
+        "80",
+        "1957",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "600",
+        "600"
+      ],
+      [
+        "Electricity Charges",
+        "135",
+        "135"
+      ],
+      [
+        "Caution Deposit",
+        "1500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "11000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1200",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

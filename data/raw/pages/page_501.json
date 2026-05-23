@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 501,
+  "text": "5720 Sri Subramanya College of Engineering and Technology, Sukkamanaickanpatti, Palani,\nDindigul District 624615\nName of the Dr. N. MARISAMI Bank A/c No. 4391002100006440\nPrincipal/Dean\nAddress Sukkamanaickanpatti, NH - 209, Bank Name PUNJAB NATIONAL BANK\nPalani - Pollachi Highways, Palani -\n624 615, Dindigul District, Tamil Distance in KM from 68\nNadu. Dist.HQ\nNearest Railway Station PALANI\nTaluk PALANI\nDistrict Dindigul Distance in KM from 12\nNearest Railway Station\nPincode 624615\nMinority Status No\nPhone/Fax 9655207011\nAutonomous Status No\nEmail-Id principal@subramanya.org\nWebsite http://sscet.org.in/\nAntiphone 9443350511\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 60 2010 No -\nPermanent or Permanent Permanent\n2 EE 60 2000 No -\nRental (P/R)\n3 EC 60 2000 No -\nType of Both Both\n4 CS 60 2000 No -\nMess(Veg/NV)\n5 ME 60 2008 No -\nMess Bill 3500 3500\nRoom Rent 1000 1000\nElectricity Charges 0 0\nCaution Deposit 5000\nEstablishment 0\nCharges\nAdmission Fee 2000\nTransport Yes\nFacilities(Y/N)\nMin Transport 2500\nCharges\nMax Transport 15000\nCharges\n454",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. N. MARISAMI"
+      ],
+      [
+        "Address",
+        "Sukkamanaickanpatti, NH - 209,\nPalani - Pollachi Highways, Palani -\n624 615, Dindigul District, Tamil\nNadu."
+      ],
+      [
+        "Taluk",
+        "PALANI"
+      ],
+      [
+        "District",
+        "Dindigul"
+      ],
+      [
+        "Pincode",
+        "624615"
+      ],
+      [
+        "Phone/Fax",
+        "9655207011"
+      ],
+      [
+        "Email-Id",
+        "principal@subramanya.org"
+      ],
+      [
+        "Website",
+        "http://sscet.org.in/"
+      ],
+      [
+        "Antiphone",
+        "9443350511"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "4391002100006440"
+      ],
+      [
+        "Bank Name",
+        "PUNJAB NATIONAL BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "68"
+      ],
+      [
+        "Nearest Railway Station",
+        "PALANI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "12"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EE",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CS",
+        "60",
+        "2000",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3500",
+        "3500"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "0",
+        null
+      ],
+      [
+        "Admission Fee",
+        "2000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "2500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "15000",
+        null
+      ]
+    ]
+  ]
+}

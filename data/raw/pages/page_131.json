@@ -1,0 +1,199 @@
+{
+  "physical_page_num": 131,
+  "text": "1318 TJ Institute of Technology, Karapakkam, Chennai - 600097\nName of the Dr.N.KULASEKHARAN M.E.,Ph.D Bank A/c No. 942201002707\nPrincipal/Dean\nAddress RAJIVGANDHI SALAI (OMR), Bank Name CANARA BANK, ADYAR,\nKARAPAKKAM, CHENNAI-600097 CHENNAI -600020\nDistance in KM from 15\nDist.HQ\nNearest Railway Station PERUNGUDI\nTaluk Sholinganallur\nDistrict Chennai Distance in KM from 5\nNearest Railway Station\nPincode 600097\nMinority Status No\nPhone/Fax 4.4295219528939799E+19\nAutonomous Status No\nEmail-Id admin@tjit.edu.in\nWebsite www.tjit.edu.in\nAntiphone 9841114834\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 120 2001 No -\nPermanent or Permanent Permanent\n2 EC 120 2001 No -\nRental (P/R)\n3 IT 60 2001 No -\nType of Both Both\n4 EE 120 2003 No -\nMess(Veg/NV)\n5 ME 120 2002 No -\nMess Bill 4000 4000\n6 CE 120 2012 No -\nRoom Rent 1000 1000\nElectricity Charges 200 200\nCaution Deposit 2000\nEstablishment 2000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 15000\nCharges\nMax Transport 30000\nCharges\n84",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.N.KULASEKHARAN M.E.,Ph.D"
+      ],
+      [
+        "Address",
+        "RAJIVGANDHI SALAI (OMR),\nKARAPAKKAM, CHENNAI-600097"
+      ],
+      [
+        "Taluk",
+        "Sholinganallur"
+      ],
+      [
+        "District",
+        "Chennai"
+      ],
+      [
+        "Pincode",
+        "600097"
+      ],
+      [
+        "Phone/Fax",
+        "4.4295219528939799E+19"
+      ],
+      [
+        "Email-Id",
+        "admin@tjit.edu.in"
+      ],
+      [
+        "Website",
+        "www.tjit.edu.in"
+      ],
+      [
+        "Antiphone",
+        "9841114834"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "942201002707"
+      ],
+      [
+        "Bank Name",
+        "CANARA BANK, ADYAR,\nCHENNAI -600020"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "15"
+      ],
+      [
+        "Nearest Railway Station",
+        "PERUNGUDI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "5"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "IT",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "120",
+        "2003",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "120",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "CE",
+        "120",
+        "2012",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4000",
+        "4000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "200",
+        "200"
+      ],
+      [
+        "Caution Deposit",
+        "2000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "15000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "30000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "physical_page_num": 322,
+  "text": "2743 Dhanalakshmi Srinivasan College of Engineering, NH47, Palakkad Main Road,\nNavakkarai Post, Near Nandhi Temple, Coimbatore District 641105\nName of the Dr.P.Malathi Bank A/c No. 271502000000444\nPrincipal/Dean\nAddress NH 47, Palakkad main road, Bank Name Indian Overseas Bank\nNavakkarai, Coimbatore\nDistance in KM from 21\nDist.HQ\nNearest Railway Station Amirtha\nTaluk Madukkarai\nDistrict Coimbatore Distance in KM from 8\nNearest Railway Station\nPincode 641105\nMinority Status No\nPhone/Fax 4222935353\nAutonomous Status No\nEmail-Id dscollegecbe@gmail.com\nWebsite www.dsce.ac.in\nAntiphone 9944773755\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AG 60 2021 No -\nPermanent or Permanent Permanent\n2 AD 120 2020 No -\nRental (P/R)\n3 BM 60 2019 No -\nType of Both Both\n4 CS 60 2008 Yes 2022\nMess(Veg/NV)\n5 CE 60 2012 Yes 2023\nMess Bill 2750 2750\n6 EC 90 2008 Yes 2023\nRoom Rent 3000 3000\n7 FD 60 2019 No -\nElectricity Charges 0 0 8 ME 120 2009 Yes 2023\n9 EE 60 2008 Yes 2022\nCaution Deposit 0\nEstablishment 5000\nCharges\nAdmission Fee 0\nTransport Yes\nFacilities(Y/N)\nMin Transport 4000\nCharges\nMax Transport 16000\nCharges\n275",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.P.Malathi"
+      ],
+      [
+        "Address",
+        "NH 47, Palakkad main road,\nNavakkarai, Coimbatore"
+      ],
+      [
+        "Taluk",
+        "Madukkarai"
+      ],
+      [
+        "District",
+        "Coimbatore"
+      ],
+      [
+        "Pincode",
+        "641105"
+      ],
+      [
+        "Phone/Fax",
+        "4222935353"
+      ],
+      [
+        "Email-Id",
+        "dscollegecbe@gmail.com"
+      ],
+      [
+        "Website",
+        "www.dsce.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9944773755"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "271502000000444"
+      ],
+      [
+        "Bank Name",
+        "Indian Overseas Bank"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "21"
+      ],
+      [
+        "Nearest Railway Station",
+        "Amirtha"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "8"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AG",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "AD",
+        "120",
+        "2020",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "BM",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "CS",
+        "60",
+        "2008",
+        "Yes",
+        "2022"
+      ],
+      [
+        "5",
+        "CE",
+        "60",
+        "2012",
+        "Yes",
+        "2023"
+      ],
+      [
+        "6",
+        "EC",
+        "90",
+        "2008",
+        "Yes",
+        "2023"
+      ],
+      [
+        "7",
+        "FD",
+        "60",
+        "2019",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "ME",
+        "120",
+        "2009",
+        "Yes",
+        "2023"
+      ],
+      [
+        "9",
+        "EE",
+        "60",
+        "2008",
+        "Yes",
+        "2022"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2750",
+        "2750"
+      ],
+      [
+        "Room Rent",
+        "3000",
+        "3000"
+      ],
+      [
+        "Electricity Charges",
+        "0",
+        "0"
+      ],
+      [
+        "Caution Deposit",
+        "0",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "5000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "0",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "4000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "16000",
+        null
+      ]
+    ]
+  ]
+}

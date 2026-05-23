@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 127,
+  "text": "1313 SMK Fomra Institute of Technology,Fomra Nagar, OMR,(IT Express\nHighway),Kelambakkam,Chennai- 603103\nName of the Dr.A.SARAVANAN., Ph.D Bank A/c No. 4622000100958200\nPrincipal/Dean\nAddress FOMRA Bank Name THE KARNATAKA BANK\nNAGAR,OMR,KELAMBAKKAM LTD\nCHENNAI - 603 103 Distance in KM from 63\nDist.HQ\nNearest Railway Station TAMBARAM\nTaluk Chennai\nDistrict Chennai Distance in KM from 19\nNearest Railway Station\nPincode 603103\nMinority Status Yes\nPhone/Fax 9381569688\nAutonomous Status No\nEmail-Id principal@smkfomra.net\nWebsite www.smkfomra.net\nAntiphone 9383355000\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BM 60 2005 No -\nPermanent or Permanent Permanent\n2 CS 60 2001 No -\nRental (P/R)\n3 EC 60 2001 No -\nType of Veg Veg\n4 EE 30 2002 No -\nMess(Veg/NV)\n5 ME 30 2009 No -\nMess Bill 3000 3000\nRoom Rent 2000 2000\nElectricity Charges 450 450\nCaution Deposit 5000\nEstablishment\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 14000\nCharges\nMax Transport 28000\nCharges\n80",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr.A.SARAVANAN., Ph.D"
+      ],
+      [
+        "Address",
+        "FOMRA\nNAGAR,OMR,KELAMBAKKAM\nCHENNAI - 603 103"
+      ],
+      [
+        "Taluk",
+        "Chennai"
+      ],
+      [
+        "District",
+        "Chennai"
+      ],
+      [
+        "Pincode",
+        "603103"
+      ],
+      [
+        "Phone/Fax",
+        "9381569688"
+      ],
+      [
+        "Email-Id",
+        "principal@smkfomra.net"
+      ],
+      [
+        "Website",
+        "www.smkfomra.net"
+      ],
+      [
+        "Antiphone",
+        "9383355000"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "4622000100958200"
+      ],
+      [
+        "Bank Name",
+        "THE KARNATAKA BANK\nLTD"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "63"
+      ],
+      [
+        "Nearest Railway Station",
+        "TAMBARAM"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "19"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BM",
+        "60",
+        "2005",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "60",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EE",
+        "30",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Veg",
+        "Veg"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "2000",
+        "2000"
+      ],
+      [
+        "Electricity Charges",
+        "450",
+        "450"
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "14000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "28000",
+        null
+      ]
+    ]
+  ]
+}

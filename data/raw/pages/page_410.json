@@ -1,0 +1,183 @@
+{
+  "physical_page_num": 410,
+  "text": "3860 St. Annes College of Engineering and Technology, Anguchettypalayam, Siruvathur\nPost, Panruti, Cuddalore District 607110\nName of the DR.R. AROKIADASS Bank A/c No. 195100710400623\nPrincipal/Dean\nAddress ST.ANNE'S COLLEGE OF Bank Name TAMILNADU MERCANTILE\nENGINEERING & TECHNOLOGY , BANK\nANGUCHETTYPALAYAM, Distance in KM from 28\nSIRUVATHUR POST Dist.HQ\nNearest Railway Station PANRUTI\nTaluk PANRUTI\nDistrict Cuddalore Distance in KM from 4\nNearest Railway Station\nPincode 607106\nMinority Status Yes\nPhone/Fax 9442389466\nAutonomous Status No\nEmail-Id stannescet@gmail.com\nWebsite www.stannescet.ac.in\nAntiphone 9442390739\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2009 No -\nPermanent or Permanent Permanent\n2 EC 60 2009 No -\nRental (P/R)\n3 EE 60 2009 No -\nType of Both Both\n4 ME 60 2009 No -\nMess(Veg/NV)\nMess Bill 1700 1250\nRoom Rent 4000 4000\nElectricity Charges 2500 2500\nCaution Deposit 1000\nEstablishment 7500\nCharges\nAdmission Fee 250\nTransport Yes\nFacilities(Y/N)\nMin Transport 2500\nCharges\nMax Transport 15500\nCharges\n363",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR.R. AROKIADASS"
+      ],
+      [
+        "Address",
+        "ST.ANNE'S COLLEGE OF\nENGINEERING & TECHNOLOGY ,\nANGUCHETTYPALAYAM,\nSIRUVATHUR POST"
+      ],
+      [
+        "Taluk",
+        "PANRUTI"
+      ],
+      [
+        "District",
+        "Cuddalore"
+      ],
+      [
+        "Pincode",
+        "607106"
+      ],
+      [
+        "Phone/Fax",
+        "9442389466"
+      ],
+      [
+        "Email-Id",
+        "stannescet@gmail.com"
+      ],
+      [
+        "Website",
+        "www.stannescet.ac.in"
+      ],
+      [
+        "Antiphone",
+        "9442390739"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "195100710400623"
+      ],
+      [
+        "Bank Name",
+        "TAMILNADU MERCANTILE\nBANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "28"
+      ],
+      [
+        "Nearest Railway Station",
+        "PANRUTI"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "4"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "EC",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "60",
+        "2009",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "1700",
+        "1250"
+      ],
+      [
+        "Room Rent",
+        "4000",
+        "4000"
+      ],
+      [
+        "Electricity Charges",
+        "2500",
+        "2500"
+      ],
+      [
+        "Caution Deposit",
+        "1000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "7500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "250",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "2500",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "15500",
+        null
+      ]
+    ]
+  ]
+}

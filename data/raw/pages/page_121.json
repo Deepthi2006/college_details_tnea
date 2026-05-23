@@ -1,0 +1,207 @@
+{
+  "physical_page_num": 121,
+  "text": "1306 Jeppiar Engineering College, Old Mahabalipuram Road (OMR), Chennai 600119\nName of the Dr. V. NATARAJAN Bank A/c No. 778652510\nPrincipal/Dean\nAddress Jeppiaar Nagar, Rajiv Gandhi Salai, Bank Name INDIAN BANK\nChennai - 600 119\nDistance in KM from 65\nDist.HQ\nNearest Railway Station Tambaram\nTaluk Sholinganallur\nDistrict Chengalpattu Distance in KM from 15\nNearest Railway Station\nPincode 600119\nMinority Status Yes\nPhone/Fax 8754415634\nAutonomous Status No\nEmail-Id principal@jeppiaarcollege.org\nWebsite www.jeppiaarcollege.org\nAntiphone 4424502429\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 AE 30 2008 No -\nPermanent or Permanent Permanent\n2 BT 30 2002 No -\nRental (P/R)\n3 CS 120 2001 No -\nType of Both Both\n4 EC 120 2001 No -\nMess(Veg/NV)\n5 ME 60 2002 No -\nMess Bill 4500 4500\n6 IT 120 2001 No -\nRoom Rent 3000 3000\n7 AD 60 2021 No -\nElectricity Charges\nCaution Deposit\nEstablishment\nCharges\nAdmission Fee\nTransport Yes\nFacilities(Y/N)\nMin Transport\nCharges\nMax Transport\nCharges\n74",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. V. NATARAJAN"
+      ],
+      [
+        "Address",
+        "Jeppiaar Nagar, Rajiv Gandhi Salai,\nChennai - 600 119"
+      ],
+      [
+        "Taluk",
+        "Sholinganallur"
+      ],
+      [
+        "District",
+        "Chengalpattu"
+      ],
+      [
+        "Pincode",
+        "600119"
+      ],
+      [
+        "Phone/Fax",
+        "8754415634"
+      ],
+      [
+        "Email-Id",
+        "principal@jeppiaarcollege.org"
+      ],
+      [
+        "Website",
+        "www.jeppiaarcollege.org"
+      ],
+      [
+        "Antiphone",
+        "4424502429"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "778652510"
+      ],
+      [
+        "Bank Name",
+        "INDIAN BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "65"
+      ],
+      [
+        "Nearest Railway Station",
+        "Tambaram"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "15"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "AE",
+        "30",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "BT",
+        "30",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "IT",
+        "120",
+        "2001",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "AD",
+        "60",
+        "2021",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4500",
+        "4500"
+      ],
+      [
+        "Room Rent",
+        "3000",
+        "3000"
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

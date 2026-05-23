@@ -1,0 +1,287 @@
+{
+  "physical_page_num": 48,
+  "text": "0001 University Departments of Anna University, Chennai - CEG Campus, Sardar Patel Road,\nGuindy, Chennai 600 025\nName of the Dr. L. SUGANTHI Bank A/c No. 0\nPrincipal/Dean\nAddress SARDAR PATEL ROAD, GUINDY, Bank Name NIL\nCHENNAI - 600 025.\nDistance in KM from 10\nDist.HQ\nNearest Railway Station KASTHURIBAI NAGAR /\nTaluk MAMBALAM / GUINDY\nGUINDY\nDistrict Chennai Distance in KM from 3\nNearest Railway Station\nPincode 600025\nMinority Status No\nPhone/Fax 044-2235 8491 / 90\nAutonomous Status Yes\nEmail-Id deanceg@annauniv.edu\nWebsite ceg.annauniv.edu\nAntiphone 4422358491\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 BY 60 2008 No -\nPermanent or Permanent Permanent\n2 CE 60 1859 No -\nRental (P/R)\n3 CS 60 1982 No -\nType of Both Both\n4 XC 30 2010 No -\nMess(Veg/NV)\n5 CM 120 2006 No -\nMess Bill 2500 2500\n6 EC 60 1946 No -\nRoom Rent 600 600\n7 EE 60 1930 No -\nElectricity Charges 1120 1120 8 EM 60 2006 No -\n9 GI 40 1993 No -\nCaution Deposit 4500\n10 IE 40 1981 No -\nEstablishment 15500\n11 IM 120 2006 No -\nCharges\n12 MA 30 2006 No -\nAdmission Fee 600 13 MI 30 1987 No -\nTransport No 14 MN 60 1980 No -\nFacilities(Y/N) 15 XM 30 2010 No -\nMin Transport 16 ME 120 1895 No -\nCharges 17 PT 40 1983 No -\nMax Transport\nCharges\n1",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "Dr. L. SUGANTHI"
+      ],
+      [
+        "Address",
+        "SARDAR PATEL ROAD, GUINDY,\nCHENNAI - 600 025."
+      ],
+      [
+        "Taluk",
+        "MAMBALAM / GUINDY"
+      ],
+      [
+        "District",
+        "Chennai"
+      ],
+      [
+        "Pincode",
+        "600025"
+      ],
+      [
+        "Phone/Fax",
+        "044-2235 8491 / 90"
+      ],
+      [
+        "Email-Id",
+        "deanceg@annauniv.edu"
+      ],
+      [
+        "Website",
+        "ceg.annauniv.edu"
+      ],
+      [
+        "Antiphone",
+        "4422358491"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "0"
+      ],
+      [
+        "Bank Name",
+        "NIL"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "10"
+      ],
+      [
+        "Nearest Railway Station",
+        "KASTHURIBAI NAGAR /\nGUINDY"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "BY",
+        "60",
+        "2008",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "1859",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "CS",
+        "60",
+        "1982",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "XC",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "CM",
+        "120",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "6",
+        "EC",
+        "60",
+        "1946",
+        "No",
+        "-"
+      ],
+      [
+        "7",
+        "EE",
+        "60",
+        "1930",
+        "No",
+        "-"
+      ],
+      [
+        "8",
+        "EM",
+        "60",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "9",
+        "GI",
+        "40",
+        "1993",
+        "No",
+        "-"
+      ],
+      [
+        "10",
+        "IE",
+        "40",
+        "1981",
+        "No",
+        "-"
+      ],
+      [
+        "11",
+        "IM",
+        "120",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "12",
+        "MA",
+        "30",
+        "2006",
+        "No",
+        "-"
+      ],
+      [
+        "13",
+        "MI",
+        "30",
+        "1987",
+        "No",
+        "-"
+      ],
+      [
+        "14",
+        "MN",
+        "60",
+        "1980",
+        "No",
+        "-"
+      ],
+      [
+        "15",
+        "XM",
+        "30",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "16",
+        "ME",
+        "120",
+        "1895",
+        "No",
+        "-"
+      ],
+      [
+        "17",
+        "PT",
+        "40",
+        "1983",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "2500",
+        "2500"
+      ],
+      [
+        "Room Rent",
+        "600",
+        "600"
+      ],
+      [
+        "Electricity Charges",
+        "1120",
+        "1120"
+      ],
+      [
+        "Caution Deposit",
+        "4500",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "15500",
+        null
+      ],
+      [
+        "Admission Fee",
+        "600",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "No",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "",
+        null
+      ]
+    ]
+  ]
+}

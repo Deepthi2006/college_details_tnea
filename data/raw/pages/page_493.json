@@ -1,0 +1,191 @@
+{
+  "physical_page_num": 493,
+  "text": "5502 Sree Raaja Raajan College of Engineering & Technology, Amaravathi Village,\nAmaravathi Pudur Post, Karaikudi, Sivagangai District 630301\nName of the AL MAYILVAHANAN Bank A/c No. 32600297537\nPrincipal/Dean\nAddress amaravadipudur,karaikudi-630301 Bank Name state bank of india\nDistance in KM from 50\nDist.HQ\nNearest Railway Station devakottai road\nTaluk karaikudi\nDistrict Sivaganga Distance in KM from 3\nNearest Railway Station\nPincode 630301\nMinority Status No\nPhone/Fax 4565234230\nAutonomous Status No\nEmail-Id srrcet2010@gmail.com\nWebsite www.sriraajaraajan.in\nAntiphone 7373711343\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I r a e f o Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CS 60 2010 No -\nPermanent or Permanent Permanent\n2 CE 60 2010 No -\nRental (P/R)\n3 EE 60 2010 No -\nType of Both Both\n4 EC 60 2010 No -\nMess(Veg/NV)\n5 ME 60 2010 No -\nMess Bill 3000 3000\nRoom Rent 5000 5000\nElectricity Charges\nCaution Deposit 5000\nEstablishment\nCharges\nAdmission Fee 1000\nTransport Yes\nFacilities(Y/N)\nMin Transport 6000\nCharges\nMax Transport 22000\nCharges\n446",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "AL MAYILVAHANAN"
+      ],
+      [
+        "Address",
+        "amaravadipudur,karaikudi-630301"
+      ],
+      [
+        "Taluk",
+        "karaikudi"
+      ],
+      [
+        "District",
+        "Sivaganga"
+      ],
+      [
+        "Pincode",
+        "630301"
+      ],
+      [
+        "Phone/Fax",
+        "4565234230"
+      ],
+      [
+        "Email-Id",
+        "srrcet2010@gmail.com"
+      ],
+      [
+        "Website",
+        "www.sriraajaraajan.in"
+      ],
+      [
+        "Antiphone",
+        "7373711343"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "32600297537"
+      ],
+      [
+        "Bank Name",
+        "state bank of india"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "50"
+      ],
+      [
+        "Nearest Railway Station",
+        "devakottai road"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "3"
+      ],
+      [
+        "Minority Status",
+        "No"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CS",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EE",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "EC",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ],
+      [
+        "5",
+        "ME",
+        "60",
+        "2010",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "3000",
+        "3000"
+      ],
+      [
+        "Room Rent",
+        "5000",
+        "5000"
+      ],
+      [
+        "Electricity Charges",
+        "",
+        ""
+      ],
+      [
+        "Caution Deposit",
+        "5000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "",
+        null
+      ],
+      [
+        "Admission Fee",
+        "1000",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "6000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "22000",
+        null
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "physical_page_num": 157,
+  "text": "1423 Asan Memorial College of Engineering Technology\nName of the DR.K. SRIDHARAN Bank A/c No. 16570200000630\nPrincipal/Dean\nAddress \"Asan Nagar\", 9th Km, Chengalpattu- Bank Name FEDERAL BANK\nMahabalipuram Highway,\nChengalpattu - 603 105 Distance in KM from 9\nDist.HQ\nNearest Railway Station CHENGALPATTU\nTaluk Thirukalukundram\nDistrict Chengalpattu Distance in KM from 9\nNearest Railway Station\nPincode 603105\nMinority Status Yes\nPhone/Fax 9994742601\nAutonomous Status No\nEmail-Id asanengg@yahoo.co.in\nWebsite www.amcet.co.in\nAntiphone 9994742601\ne A n\nA av c H a c o i o la s m t b e m le l o F f a d o c a r i t l U i i o t G i n e s B Y o e y s s G Y i e rl s s o N h c n\nd\na\no\nr B C\nd\ne v o r p p A e k a t n I f o r a e Y\nf o\ng n it r a t S e s r u o C\nB N\nr e h t e h W\nd\ne t id e r c c A\no it\na t id e r c c A d\no\ni t l p a U V\n1 CE 30 2009 No -\nPermanent or Permanent Permanent\n2 CS 30 2002 No -\nRental (P/R)\n3 EC 30 2002 No -\nType of Both Both\n4 ME 30 2004 No -\nMess(Veg/NV)\nMess Bill 4000 4000\nRoom Rent 1000 1000\nElectricity Charges 100 100\nCaution Deposit 3000\nEstablishment 2000\nCharges\nAdmission Fee 500\nTransport Yes\nFacilities(Y/N)\nMin Transport 15000\nCharges\nMax Transport 35000\nCharges\n110",
+  "tables": [
+    [
+      [
+        "Name of the\nPrincipal/Dean",
+        "DR.K. SRIDHARAN"
+      ],
+      [
+        "Address",
+        "\"Asan Nagar\", 9th Km, Chengalpattu-\nMahabalipuram Highway,\nChengalpattu - 603 105"
+      ],
+      [
+        "Taluk",
+        "Thirukalukundram"
+      ],
+      [
+        "District",
+        "Chengalpattu"
+      ],
+      [
+        "Pincode",
+        "603105"
+      ],
+      [
+        "Phone/Fax",
+        "9994742601"
+      ],
+      [
+        "Email-Id",
+        "asanengg@yahoo.co.in"
+      ],
+      [
+        "Website",
+        "www.amcet.co.in"
+      ],
+      [
+        "Antiphone",
+        "9994742601"
+      ]
+    ],
+    [
+      [
+        "Bank A/c No.",
+        "16570200000630"
+      ],
+      [
+        "Bank Name",
+        "FEDERAL BANK"
+      ],
+      [
+        "Distance in KM from\nDist.HQ",
+        "9"
+      ],
+      [
+        "Nearest Railway Station",
+        "CHENGALPATTU"
+      ],
+      [
+        "Distance in KM from\nNearest Railway Station",
+        "9"
+      ],
+      [
+        "Minority Status",
+        "Yes"
+      ],
+      [
+        "Autonomous Status",
+        "No"
+      ]
+    ],
+    [
+      [
+        "o\nN",
+        "e\nd\no\nC\nh\nc\nn\na\nr\nB",
+        "d\ne\nv\no e\nr k\np a\np t\nA n\nI",
+        "f\no\ng\nf o n e\nit s\nr a e r a t r u o\nY S C",
+        "A\nB\nNd\nr e h e t id\nte\ner\nhc\nWc\nA",
+        "n\no\nit o\na t\nt p\nid U\ne d\nr c ila\nc\nA V"
+      ],
+      [
+        "1",
+        "CE",
+        "30",
+        "2009",
+        "No",
+        "-"
+      ],
+      [
+        "2",
+        "CS",
+        "30",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "3",
+        "EC",
+        "30",
+        "2002",
+        "No",
+        "-"
+      ],
+      [
+        "4",
+        "ME",
+        "30",
+        "2004",
+        "No",
+        "-"
+      ]
+    ],
+    [
+      [
+        "Hostel Facilities",
+        "Boys",
+        "Girls"
+      ],
+      [
+        "Accommodation\navailable for UG",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Permanent or\nRental (P/R)",
+        "Permanent",
+        "Permanent"
+      ],
+      [
+        "Type of\nMess(Veg/NV)",
+        "Both",
+        "Both"
+      ],
+      [
+        "Mess Bill",
+        "4000",
+        "4000"
+      ],
+      [
+        "Room Rent",
+        "1000",
+        "1000"
+      ],
+      [
+        "Electricity Charges",
+        "100",
+        "100"
+      ],
+      [
+        "Caution Deposit",
+        "3000",
+        null
+      ],
+      [
+        "Establishment\nCharges",
+        "2000",
+        null
+      ],
+      [
+        "Admission Fee",
+        "500",
+        null
+      ],
+      [
+        "Transport\nFacilities(Y/N)",
+        "Yes",
+        null
+      ],
+      [
+        "Min Transport\nCharges",
+        "15000",
+        null
+      ],
+      [
+        "Max Transport\nCharges",
+        "35000",
+        null
+      ]
+    ]
+  ]
+}
